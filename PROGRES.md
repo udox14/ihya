@@ -1,18 +1,19 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-28 15:29 WIB_
+_Diperbarui build.py, 2026-11-28 19:03 WIB_
 
-- Unit berterjemah: **4 / 1221** · bersyarah: **4**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 30
-- File syarah unit: K01: 3 unit, K02: 1 unit
+- Unit berterjemah: **62 / 1221** · bersyarah: **62**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 210
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 1 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
 
-1. **Mulai garap berurutan (PANDUAN sudah TERKUNCI)**:
-   - Selesaikan **Kitab 0 (Muqaddimah al-Ghazali)**: `00-001`, `00-002`, dan `syarah/00/kitab.json`.
-   - Lanjutkan **Kitab 1 (Kitab Ilmu)**: `01-001`, `01-004`–`01-006`, `01-008`–`01-059` (bisa dibagi per batch ±6–10 bahasan, lalu cek `cek_mutu.py 1 --lengkap`).
+1. **Lanjut Jilid 1 (Kitab 0 & Kitab 1 sudah 100% tuntas & lulus `--lengkap`)**:
+   - **Kitab 2 (Kitab Pokok-Pokok Akidah)**: sisa 24 bahasan (`02-001`–`02-002`, `02-004`–`02-025`, dengan nukilan *Ithaf*).
+   - **Kitab 3 (Kitab Rahasia Bersuci)**: 18 bahasan (`03-001`–`03-018`, dengan nukilan *Ithaf*; `03-006` & `03-009` cari manual).
+   - **Kitab 4 (Kitab Rahasia Shalat)**: 48 bahasan (`04-001`–`04-048`, dengan nukilan *Ithaf*).
 2. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -72,4 +73,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 ## Log chat
 
 - 2026-11-27: Pembuatan alat (bukan sampel). Sumber OpenITI diambil; `parse.py`, `index_ithaf.py`, `koreksi.json`, `ambil.py`, `cek_mutu.py`, `build.py`, `template.html`, `style.css`, `jilid.json`, PANDUAN (draf), AGENTS, skill `syarah-ihya`. Uji alat memakai file sementara di luar folder proyek (tidak disimpan).
-- 2026-11-28: Konfirmasi Ithaf jilid 1 kosong di sumber; terapkan tema Marun *Jildah* Turats di `style.css`, ubah `jilid.json` ke 8 jilid (2 per Rubu'), susun sampel pertama 4 unit (`01-002`, `01-003`, `01-007`, `02-003`) + `01/kitab.json` & `02/kitab.json` dengan harakat Opsi B dan 2 kutipan Ithaf terverifikasi (`cek_mutu.py` 0 issues); terapkan masukan Udox: takhrij pindah ke popup `<dialog>` (hapus kewajiban `dk`/`tk`), pasangan paragraf Arab–Terjemah bergantian, serta tulis ulang bahasa sampel + label `template.html` menjadi natural, bebas jargon akademis, dan tanpa kata "unit"; push awal ke `udox14/ihya`; build ulang `dist/Ihya-01-Rub-al-Ibadat-1.html` (1,39 MB).
+- 2026-11-28: **Kitab 0 (2/2) & Kitab 1 (59/59) selesai 100%** + `kitab.json` untuk K0, K3, K4; seluruh 61 bahasan lulus `cek_mutu.py --lengkap` (0 issues, 210 takhrij diaudit, 0 temuan gaya bahasa/jargon/unit); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (2,97 MB) & push checkpoint ke GitHub. Lanjut Kitab 2.
