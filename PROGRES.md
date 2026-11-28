@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 05:44 WIB_
+_Diperbarui build.py, 2026-11-29 05:58 WIB_
 
-- Unit berterjemah: **203 / 1221** · bersyarah: **203**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 849
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit
+- Unit berterjemah: **219 / 1221** · bersyarah: **219**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 911
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -15,8 +15,8 @@ _Diperbarui build.py, 2026-11-29 05:44 WIB_
    - ~~Kitab 5 (*Asrar az-Zakah*, 20 bahasan)~~ — **SELESAI 100%** (20/20 bahasan, 65 takhrij diaudit, 51 kutipan *Ithaf*, 0 issues `--lengkap`)
    - ~~Kitab 6 (*Asrar ash-Shaum*, 6 bahasan)~~ — **SELESAI 100%** (6/6 bahasan, 40 takhrij diaudit, 20 kutipan *Ithaf*, 0 issues `--lengkap`)
    - ~~Kitab 7 (*Asrar al-Hajj*, 25 bahasan)~~ — **SELESAI 100%** (25/25 bahasan termasuk `07-007`, 97 takhrij diaudit, 73 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - Kitab 8 (*Adab Tilawat al-Qur'an*, 16 bahasan) — **sedang dikerjakan**
-   - Kitab 9 (*al-Adzkar wad-Da'awat*, 32 bahasan; `09-017` cari manual di Ithaf)
+   - ~~Kitab 8 (*Adab Tilawat al-Qur'an*, 16 bahasan)~~ — **SELESAI 100%** (16/16 bahasan, 62 takhrij diaudit, 46 kutipan *Ithaf*, 0 issues `--lengkap`)
+   - Kitab 9 (*al-Adzkar wad-Da'awat*, 32 bahasan; `09-017` menumpang rentang `5/66`–`5/67` di Ithaf) — **sedang dikerjakan**
    - Kitab 10 (*Tartib al-Awrad*, 21 bahasan)
 3. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
@@ -58,6 +58,8 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الصَّمَدِيَّةُ | ketidaktergantungan pada makan-minum (*ash-shamadiyyah*) | Penyerupaan sifat malaikat yang suci dari syahwat jasmani (dengan tetap menjaga kesucian akidah *tanzih*) |
 | الِاعْتِبَارُ بِالْمَشَاهِدِ | mengambil pelajaran batin dari tempat-tempat mulia | Menghayati setiap rukun dan tempat haji sebagai cermin perjalanan akhirat |
 | قَطْعُ الْعَلَائِقِ | memutus ikatan-ikatan duniawi | Menyelesaikan tanggungan, mengembalikan hak orang, dan taubat sebelum berangkat haji |
+| التَّخْصِيصُ / التَّأَثُّرُ / التَّرَقِّي / التَّبَرِّي | *takhshish* / *ta'atstsur* / *taraqqi* / *tabarri* | Empat puncak amalan batin tilawah: merasa ayat ditujukan ke diri sendiri, tergetar batin, seakan mendengar langsung dari Allah, dan lepas dari rasa bangga diri |
+| التَّفْسِيرُ بِالرَّأْيِ | menafsirkan Al-Qur'an dengan akal semata (*tafsir bi ar-ra'yi*) | Penafsiran tanpa bimbingan riwayat/kaidah ilmu atau dipaksakan mengikuti hawa nafsu |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -93,3 +95,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 5 (*Kitab Rahasia Zakat*, 20/20) selesai 100%** dengan 51 kutipan Arab *Ithaf* terverifikasi dan 65 takhrij diaudit; lulus `cek_mutu.py 5 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (1,53 MB) & push checkpoint ke GitHub. Lanjut Kitab 6.
 - 2026-11-29: **Kitab 6 (*Kitab Rahasia Puasa*, 6/6) selesai 100%** dengan 20 kutipan Arab *Ithaf* terverifikasi dan 40 takhrij diaudit; lulus `cek_mutu.py 6 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (1,75 MB) & push checkpoint ke GitHub. Lanjut Kitab 7.
 - 2026-11-29: **Kitab 7 (*Kitab Rahasia Haji*, 25/25) selesai 100%** termasuk `07-007` dengan 73 kutipan Arab *Ithaf* terverifikasi dan 97 takhrij diaudit; lulus `cek_mutu.py 7 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (2,50 MB) & push checkpoint ke GitHub. Lanjut Kitab 8.
+- 2026-11-29: **Kitab 8 (*Kitab Adab Membaca Al-Qur'an*, 16/16) selesai 100%** dengan 46 kutipan Arab *Ithaf* terverifikasi dan 62 takhrij diaudit; lulus `cek_mutu.py 8 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (3,03 MB) & push checkpoint ke GitHub. Lanjut Kitab 9.
