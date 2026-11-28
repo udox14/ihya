@@ -305,7 +305,11 @@ def check_unit(uid, S):
             bad('NT WEAK', 'butuh <section class="nb nb-k"> dengan >= %d .kr' % A['kr_nt'])
     # catatan kritis
     if A['kr_min'] and text_len(S.get('kr', '')) < A['kr_min']: bad('KR SHORT', 'jenis %s: catatan kritis >= %d huruf' % (jn, A['kr_min']))
-    # takhrij (opsional: tampil di popup nomor kecil, tidak wajib dk/tk)
+    # takhrij: audit derajat (dk) wajib agar badge popup akurat; catatan takhrij (tk) opsional
+    dk = S.get('dk') or {}
+    if u['fn']:
+        miss = [str(n['n']) for n in u['fn'] if str(n['n']) not in dk]
+        if miss: bad('DK MISSING', 'derajat belum diperiksa untuk takhrij %s (isi "dk": {"n": "kode"})' % ','.join(miss))
     # kutipan Ithaf
     nq = 0
     for f, h in S.items():

@@ -1,6 +1,6 @@
 # PANDUAN Syarah Ihya 'Ulumiddin
 
-> **Status: DRAF (2026-11-27).** Alat dan alur sudah jadi; sampel belum dibuat. Format isian (§4) dan ambang kedalaman (§5, `AMBANG` di `cek_mutu.py`) dikunci setelah sampel pertama disetujui Udox. Ubah panduan ini hanya bila Udox minta.
+> **Status: TERKUNCI (2026-11-28).** Sampel pertama (`01-002`, `01-003`, `01-007`, `02-003`, plus `01/kitab.json` & `02/kitab.json`) telah disetujui Udox. Format isian (§4), gaya bahasa (§8), ambang kedalaman (`AMBANG` di `cek_mutu.py`), tema Marun *Jildah* Turats, harakat sebagian (Opsi B), pasangan paragraf Arab–Terjemah, takhrij popup + audit `dk`, dan 8 jilid HTML telah dikunci. Ubah panduan ini hanya bila Udox minta.
 
 ## 1. Tujuan
 
@@ -13,7 +13,7 @@ Buku digital *Ihya 'Ulumiddin* (al-Ghazali) untuk pembaca web Maktabah/Kitabuna:
 
 Dikerjakan unit demi unit, lintas chat.
 
-## 2. Isi folder `C:\DATA\Codes\ihya` (di shell: `$HOME/mnt/ihya`)
+## 2. Isi folder `c:\DATA\ihya`
 
 | File | Fungsi | Diubah? |
 |---|---|---|
@@ -26,8 +26,8 @@ Dikerjakan unit demi unit, lintas chat.
 | `ambil.py` | menampilkan bahan kerja (kitab, unit, Ithaf) | tidak |
 | `cek_mutu.py` | gerbang mutu (harus `TOTAL ISSUES: 0`) | ambang `AMBANG` hanya bila Udox minta |
 | `build.py` | validasi + gabung → `dist/*.html` + ringkasan PROGRES | tidak |
-| `template.html`, `style.css` | pembaca (turunan Riyadh + komponen Ihya) | hanya bila perlu fitur baru |
-| `jilid.json` | pembagian file: sekarang 1 kitab = 1 jilid (Muqaddimah ikut Jilid 1) | bila ingin menggabung/memecah |
+| `template.html`, `style.css` | pembaca (tema Marun *Jildah* Turats, Arab–Terjemah bergantian, takhrij popup, kosakata collapsed) | hanya bila perlu fitur baru |
+| `jilid.json` | pembagian file: **8 jilid HTML** (2 jilid per *Rubu'*) | tidak (sudah dikunci) |
 | `sumber/` | teks sumber, pengurai, indeks, koreksi (lihat `sumber/README.md`) | sumber baru disimpan di sini |
 
 ## 3. Alur satu chat
@@ -81,25 +81,25 @@ Target per chat: kira-kira 3–6 unit (bergantung panjang). Akhir kitab: `python
 |---|---|---|
 | `title` | judul unit (juga di daftar isi) | 2–9 kata, tema unit |
 | `jn` | label jenis (opsional) | timpa tebakan jenis bila keliru: `fadhilah` / `hakikat` / `fiqh` / `kisah` (§5) |
-| `mt` | matan | **opsional**, matan berharakat. Penanda `<sup class="fn">n</sup>` dan `<span class="q">` wajib tetap sama. Keputusan harakat menunggu sampel (§11). |
-| `tr` | Terjemah | **utuh**, bukan ringkasan (≥ 95% panjang matan). Penanda takhrij `<sup class="fn">n</sup>` dipasang di tempat yang sama dengan matan. Ayat diberi rujukan (QS. 3:18). |
-| `rk` | Ringkasan Inti | 3–6 butir benang merah unit, ditaruh sebelum pembaca masuk detail |
-| `mf` + `mfn` | Kosakata | tabel 3 kolom (§9), terutama istilah tasawuf/kalam/fiqh |
-| `ex` | Penjelasan | `<h4>1. …</h4>` bernomor: peta argumen al-Ghazali, makna istilah, nukilan Ithaf, visual. **Bukan** parafrase matan. |
-| `tk` | Catatan Takhrij | wajib bila ada hadits dha'if/maudhu'/tanpa asal: siapa yang menilai, apa penggantinya yang shahih, bagaimana sikap ulama terhadap hadits lemah dalam fadha'il |
-| `dk` | label derajat | **wajib untuk setiap takhrij**: kode derajat yang sudah diperiksa (§6). Label yang sudah dikoreksi tampil tanpa tanda `*`. |
+| `mt` | matan | **harakat Opsi B (sebagian)**: ayat Al-Qur'an, hadits Nabi, syair, dan atsar salaf berharakat; prosa ulasan al-Ghazali tetap gundul. Paragraf panjang (> ±600 huruf Arab) dipecah `</p><p>` agar nyaman berpasangan dengan `tr`. Penanda `<sup class="fn">n</sup>` dan `<span class="q">` wajib tetap sama. |
+| `tr` | Terjemah | **utuh** (≥ 95% panjang matan), bahasa natural tidak kaku, dan **jumlah `<p>` wajib sama persis 1-ke-1 dengan `mt`** (tampil bergantian Arab → Terjemah). Penanda takhrij `<sup class="fn">n</sup>` dipasang di tempat yang sama dengan matan. Ayat diberi rujukan (QS. 3:18). |
+| `rk` | Ringkasan Inti | 3–6 butir benang merah bahasan, ditaruh sebelum pembaca masuk detail |
+| `mf` + `mfn` | Kosakata | tabel 3 kolom (§9), terutama istilah tasawuf/kalam/fiqh; di pembaca default tertutup (*collapsed*) |
+| `ex` | Penjelasan | `<h4>1. …</h4>` bernomor: peta argumen al-Ghazali, makna istilah, nukilan Ithaf, visual. **Bukan** parafrase matan, dan bebas jargon akademis. |
+| `tk` | Catatan Takhrij | **opsional** (tidak tampil di halaman utama; bila ada hadits lemah/kontroversial yang penting diingatkan, cukup singgung singkat di `kr`). |
+| `dk` | label derajat | **wajib untuk setiap takhrij**: kode derajat yang sudah diperiksa (§6) agar badge di popup takhrij akurat tanpa tanda `*`. |
 | `kr` | Catatan Kritis dan Konteks | kritik ulama atas bagian ini (Ibnul Jauzi, Ibnu Taimiyah, al-Maziri, ath-Thurthusyi, dll.) beserta jawabannya (al-Ghazali sendiri dalam *al-Imla'*, al-'Aidarus, az-Zabidi); perbedaan dengan mu'tamad Syafi'iyyah; istilah yang rawan disalahpahami. Pakai `.kr-box`. |
 | `is` | Pelajaran dan Amaliah | yang bisa dipraktikkan santri/guru/masyarakat kini; `.cards` / `.kasus` |
 | `nt` | Miskonsepsi | `<section class="nb nb-k">` berisi `.kr` (Keliru / Yang benar) |
 
 ## 5. Kedalaman: proporsional, menurut jenis (tanpa tier)
 
-Ambang dihitung dari **L** = panjang matan unit (huruf Arab, tanpa takhrij; terlihat di `ambil.py`). Angka pastinya ada di `AMBANG` (`cek_mutu.py`) dan **masih DRAF**.
+Ambang dihitung dari **L** = panjang matan unit (huruf Arab, tanpa takhrij; terlihat di `ambil.py`). Angka pastinya ada di `AMBANG` (`cek_mutu.py`) dan **telah dikunci**.
 
 | Jenis | Ciri | Fokus syarah | `ex` minimal | Wajib tambahan |
 |---|---|---|---|---|
-| **fadhilah** | kumpulan ayat, hadits, atsar (keutamaan, celaan) | takhrij + derajat, kosakata, benang merah dalil | 0,55 × L (min 1.800) | `tk` bila ada hadits lemah; tabel bila L ≥ 2.000 |
-| **hakikat** | definisi, pembagian, sebab penyakit hati, analisis | peta argumen, visual, istilah, kritik, miskonsepsi | 1,0 × L (min 2.600) | visual bila L ≥ 1.800; tabel bila L ≥ 3.200; `.cards`; ≥ 2 `.kr`; ≥ 2 kutipan Ithaf bila syarah Ithaf ≥ 4.000 huruf |
+| **fadhilah** | kumpulan ayat, hadits, atsar (keutamaan, celaan) | benang merah dalil, pesan utama, kosakata, audit `dk` | 0,55 × L (min 1.800) | tabel bila L ≥ 2.000; visual bila L ≥ 3.000 |
+| **hakikat** | definisi, pembagian, sebab penyakit hati, uraian | peta argumen, visual, istilah, catatan kritis, miskonsepsi | 1,0 × L (min 2.600) | visual bila L ≥ 1.800; tabel bila L ≥ 3.200; `.cards`; ≥ 2 `.kr`; ≥ 2 kutipan Ithaf bila syarah Ithaf ≥ 4.000 huruf |
 | **fiqh** | tata cara ibadah/adab praktis (banyak di Rub' 1–2) | tabel perbandingan dengan mu'tamad Syafi'iyyah, amaliah | 0,8 × L (min 2.200) | `kr` ≥ 300 huruf (posisi mu'tamad); tabel bila L ≥ 1.200; `.cards` |
 | **kisah** | hikayat salaf, kisah para nabi/sahabat | konteks tokoh, keabsahan kisah, pelajaran | 0,6 × L (min 1.600) | `.kisah`, catatan bila kisahnya tidak berdasar |
 
@@ -113,11 +113,11 @@ Jenis di `data.json` hanya tebakan mesin (dari judul dan kepadatan hadits). Timp
 
 ## 6. Takhrij dan derajat
 
-- Takhrij tampil otomatis dari al-'Iraqi (*al-Mughni 'an Haml al-Asfar*). Label derajat di `data.json` adalah **tebakan** dari kalimat al-'Iraqi (tampil bertanda `*`).
-- Kode: `sh` shahih · `hs` hasan · `df` dha'if · `mw` maudhu' · `la` tidak ditemukan asalnya · `mq` mauquf · `rj` merujuk takhrij sebelumnya · `tq` hanya penyebutan sumber.
-- **Setiap takhrij di unit yang dikerjakan wajib diperiksa** dan dicatat di `dk` (meskipun tebakannya sudah benar). Dasarnya kalimat al-'Iraqi. Penilaian ulama lain (az-Zabidi dalam Ithaf, Ibnu Hajar, as-Subki dalam *Thabaqat*, al-Albani) boleh ditambahkan di `tk` dengan atribusi. Kalau ragu, pakai penilaian al-'Iraqi.
+- Takhrij al-'Iraqi (*al-Mughni 'an Haml al-Asfar*) tidak ditampilkan sebagai daftar panjang di halaman utama, melainkan muncul sebagai **popup modal** ketika pembaca mengetuk angka kecil `<sup class="fn">n</sup>` di matan maupun terjemah.
+- Kode derajat: `sh` shahih · `hs` hasan · `df` dha'if · `mw` maudhu' · `la` tidak ditemukan asalnya · `mq` mauquf · `rj` merujuk takhrij sebelumnya · `tq` hanya penyebutan sumber.
+- **Setiap takhrij di unit yang dikerjakan tetap wajib diperiksa** dan dicatat di `dk` (meskipun tebakannya sudah benar) agar badge derajat di popup akurat tanpa tanda `*`. Dasarnya kalimat al-'Iraqi; kalau ragu, ikuti penilaian al-'Iraqi.
 - `tq`: al-'Iraqi hanya menyebut sumber tanpa menilai. Jangan dipaksa menjadi shahih/dha'if tanpa dasar.
-- Hadits yang dikritik keras (maudhu' / tanpa asal) disebut terus terang di `tk`, tanpa merendahkan al-Ghazali. Jelaskan konteksnya: al-Ghazali bukan ahli hadits, banyak mengambil dari *Qut al-Qulub* dan kitab-kitab raqa'iq, dan ulama berbeda sikap tentang hadits lemah dalam fadha'il.
+- Kolom `tk` **opsional** (tidak tampil di halaman utama). Bila ada hadits sangat lemah/maudhu'/populer disalahpahami yang penting diketahui pembaca, cukup singgung singkat dan proporsional di `kr` (Catatan Kritis), tanpa merendahkan al-Ghazali.
 
 ## 7. Rujukan dan aturan nukilan
 
@@ -134,13 +134,15 @@ Jenis di `data.json` hanya tebakan mesin (dari judul dan kepadatan hadits). Timp
 
 ## 8. Gaya bahasa
 
-- Bahasa Indonesia baku, mengalir, tidak kaku; sapaan netral. Konteks pembaca: santri, guru madrasah, masyarakat umum.
+- **Bahasa Indonesia baku yang natural, hangat, mengalir, dan mudah dibaca masyarakat umum (non-akademisi)** — seperti gaya mengaji kitab atau buku islami yang jernih, bukan terjemahan kaku ataupun makalah jurnal kampus.
+- **Dilarang memakai jargon akademis/filsafat Barat** (*epistemologis, ontologis, eksistensial, pedagogis, retoris, dialektis, thought experiment, kooptasi, anestesi, mobilitas sosial, ego sektoral*, dll.). Bila istilah Arab/tasawuf perlu dipakai, langsung beri arti sederhananya.
+- **Dilarang menyebut kata "unit" maupun kode internal (`01-002`, `01-008`)** dalam seluruh teks yang dibaca pengguna (`intro`, `ks`, `tr`, `rk`, `mf`, `ex`, `kr`, `is`, `nt`, SVG). Gunakan kata alami seperti **"bahasan"**, **"bagian"**, atau **"pembahasan berikutnya"**.
 - Transliterasi miring `<em>` gaya Riyadh/al-Kahfi: *'ain* = ', *hamzah* = ', *al-* bersambung (*al-Ghazali*, *az-Zabidi*), tanpa titik/garis diakritik. Nama yang sudah lazim pakai ejaan Indonesia.
 - Istilah tasawuf dibakukan di `PROGRES.md` (§ Istilah baku) saat pertama dipakai. Sesudahnya konsisten.
 - Arab di prosa: `<span lang="ar">…</span>`; lafaz yang dibahas di tabel: `<span class="ai" lang="ar">`.
 - ﷺ untuk Nabi; *radhiyallahu 'anhu/'anha/'anhuma* ditulis lengkap di terjemah; *rahimahullah* untuk ulama.
 - Selalu eja **taubat** (bukan "tobat").
-- Hormat kepada al-Ghazali, tetapi jujur: kritik ulama ditulis apa adanya beserta jawabannya. Hindari klaim berlebihan dan istilah teknis tanpa penjelasan.
+- Hormat kepada al-Ghazali, tetapi jujur: kritik ulama ditulis apa adanya beserta jawabannya. Hindari klaim berlebihan.
 
 ## 9. Katalog komponen (CSS sudah ada di `style.css`)
 
@@ -207,10 +209,11 @@ Hanya kelas resmi: kotak `sv-box sv-acc sv-q sv-gold sv-bad`; teks `sv-t sv-s sv
 - [ ] `PROGRES.md` diperbarui (unit selesai, posisi terakhir, istilah baku baru, tokoh yang diprofilkan, keputusan baru)
 - [ ] Lapor ke Udox: unit yang selesai, ukuran file, hal yang perlu keputusannya
 
-## 11. Keputusan yang masih terbuka (diputuskan saat sampel)
+## 11. Keputusan yang telah dikunci (2026-11-28)
 
-1. **Harakat matan**: penuh (`mt` ditulis ulang per unit, berat) / tidak (naskah gundul apa adanya, lafaz sulit diberi harakat di kosakata) / sebagian (ayat, hadits, dan atsar saja).
-2. **Kalibrasi `AMBANG`** setelah sampel disetujui (rasio `ex`, jumlah `<h4>`, syarat visual/tabel).
-3. **Pembagian jilid**: 1 kitab = 1 jilid (sekarang), atau beberapa kitab per jilid sampai mendekati 10 MB.
-4. **Model dan pembagian kerja** (satu model untuk semua, atau dibagi).
-5. **Warna tema**: sekarang hijau zaitun + tembaga.
+1. **Harakat matan (`mt`)**: **Opsi B (sebagian)** — ayat Al-Qur'an, hadits Nabi, syair, dan atsar salaf diberi harakat; prosa ulasan al-Ghazali tetap gundul. Paragraf panjang (> ±600 huruf) dipecah agar sepasang 1-ke-1 dengan `tr`.
+2. **Tampilan baca**: Matan dan terjemah tampil **bergantian per paragraf** (Arab → Terjemah → Arab → Terjemah) dengan filter yang otomatis menyatukan teks saat salah satunya dimatikan; **Kosakata** default tertutup (*collapsed*); **Takhrij** tampil di popup modal saat angka kecil `<sup class="fn">` diketuk (audit `dk` tetap wajib; `tk` opsional).
+3. **Gaya bahasa**: Natural, hangat, bebas jargon akademis, dan **tanpa kata "unit" / kode internal** di seluruh teks pembaca dan antarmuka.
+4. **Pembagian jilid**: **8 jilid HTML** (2 jilid per *Rubu'*, ~4–6,5 MB/jilid saat penuh — aman di bawah batas 10 MB Kitabuna).
+5. **Warna tema**: **Marun *Jildah* Turats + Emas Tua** (`#7A283B` / `#8C5E14` / `--bad:#B84420` / `--q:#1F5A58`) di `style.css` (terang & gelap).
+6. **Ambang kedalaman**: `AMBANG` di `cek_mutu.py` dikunci sesuai hasil sampel yang disetujui.

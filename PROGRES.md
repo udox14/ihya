@@ -1,7 +1,7 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-28 10:59 WIB_
+_Diperbarui build.py, 2026-11-28 15:29 WIB_
 
 - Unit berterjemah: **4 / 1221** · bersyarah: **4**
 - Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 30
@@ -10,9 +10,10 @@ _Diperbarui build.py, 2026-11-28 10:59 WIB_
 
 ## Langkah berikutnya
 
-1. **Review sampel oleh Udox**: buka `dist/Ihya-01-Rub-al-Ibadat-1.html` (memuat 4 unit sampel: `01-002`, `01-003`, `01-007`, `02-003` serta `01/kitab.json` dan `02/kitab.json`) untuk menilai warna Marun *Jildah* Turats, harakat sebagian (Opsi B), kedalaman syarah, SVG, takhrij, dan kotak kutipan Ithaf.
-2. Sesudah sampel disetujui: kunci `PANDUAN.md` (ubah status DRAF → TERKUNCI, catat keputusan warna/harakat/8 jilid), kalibrasi `AMBANG` di `cek_mutu.py` bila perlu, lalu lanjut garap berurutan (mulai Kitab 0 & Kitab 1).
-3. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan (lihat Catatan sumber; sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
+1. **Mulai garap berurutan (PANDUAN sudah TERKUNCI)**:
+   - Selesaikan **Kitab 0 (Muqaddimah al-Ghazali)**: `00-001`, `00-002`, dan `syarah/00/kitab.json`.
+   - Lanjutkan **Kitab 1 (Kitab Ilmu)**: `01-001`, `01-004`–`01-006`, `01-008`–`01-059` (bisa dibagi per batch ±6–10 bahasan, lalu cek `cek_mutu.py 1 --lengkap`).
+2. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
 
@@ -25,8 +26,9 @@ _Diperbarui build.py, 2026-11-28 10:59 WIB_
 - 2026-11-28: **Tema warna** diganti ke **Marun *Jildah* Turats + Emas Tua** (`--accent:#7A283B`, `--gold:#8C5E14`, `--bad:#B84420`, `--good:#2A6A46`, `--q:#1F5A58`, beserta padanan mode gelap) di `style.css`.
 - 2026-11-28: **Harakat matan (`mt`) = Opsi B (sebagian)**: ayat Al-Qur'an, hadits Nabi, syair, dan atsar salaf diberi harakat; prosa ulasan al-Ghazali tetap gundul (penanda `<sup class="fn">` dan `<span class="q">` dijaga persis sama).
 - 2026-11-28: **Pembagian jilid = 8 jilid HTML** (2 jilid per *Rubu'*) di `jilid.json`: J1 (K0–4), J2 (K5–10), J3 (K11–15), J4 (K16–20), J5 (K21–25), J6 (K26–30), J7 (K31–35), J8 (K36–40). Estimasi ukuran penuh 2,9–5,2 MB/jilid (aman di bawah batas 10 MB Kitabuna).
-- 2026-11-28: **Takhrij hadits pindah ke popup modal** (`<dialog id="fnDlg">`) saat angka kecil `<sup class="fn">` diketuk; bagian daftar takhrij dan catatan takhrij (`tk`) tidak lagi tampil di badan halaman, serta kewajiban `dk`/`tk` dihapus dari `cek_mutu.py` agar proyek fokus pada matan, terjemah, dan syarah.
+- 2026-11-28: **Takhrij hadits pindah ke popup modal** (`<dialog id="fnDlg">`) saat angka kecil `<sup class="fn">` diketuk; bagian daftar takhrij dan catatan takhrij (`tk`) tidak lagi tampil di badan halaman (`tk` opsional), sedangkan **audit manual derajat (`dk`) tetap wajib** di `cek_mutu.py` agar badge derajat di popup akurat tanpa tanda `*`. Kosakata (`<details class="mfd">`) default tertutup (collapsed).
 - 2026-11-28: **Tampilan Matan–Terjemah bergantian per paragraf** (Arab → Terjemah → Arab → Terjemah) dengan syarat `cek_mutu.py` jumlah `<p>` di `tr` sama dengan `mt` (1-ke-1), dan paragraf panjang dipecah di `mt`+`tr` agar nyaman dibaca. Filter `Teks Arab` / `Terjemah` otomatis menyatukan kembali teks saat salah satunya dimatikan.
+- 2026-11-28: **Gaya bahasa natural untuk pembaca umum (non-akademisi)**: hindari bahasa terjemah yang kaku, buang jargon akademis Barat (*epistemologis, ontologis, dialektis, pedagogis, retoris, thought experiment*, dll.), dan **jangan menyebut kata "unit" maupun kode internal (`01-008`)** di teks pembaca maupun antarmuka `template.html` (ganti dengan "bahasan" / "bagian").
 
 ## Istilah baku
 
@@ -70,4 +72,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 ## Log chat
 
 - 2026-11-27: Pembuatan alat (bukan sampel). Sumber OpenITI diambil; `parse.py`, `index_ithaf.py`, `koreksi.json`, `ambil.py`, `cek_mutu.py`, `build.py`, `template.html`, `style.css`, `jilid.json`, PANDUAN (draf), AGENTS, skill `syarah-ihya`. Uji alat memakai file sementara di luar folder proyek (tidak disimpan).
-- 2026-11-28: Konfirmasi Ithaf jilid 1 kosong di sumber; terapkan tema Marun *Jildah* Turats di `style.css`, ubah `jilid.json` ke 8 jilid (2 per Rubu'), susun sampel pertama 4 unit (`01-002`, `01-003`, `01-007`, `02-003`) + `01/kitab.json` & `02/kitab.json` dengan harakat Opsi B dan 2 kutipan Ithaf terverifikasi (`cek_mutu.py` 0 issues); terapkan masukan Udox: takhrij pindah ke popup `<dialog>` (hapus kewajiban `dk`/`tk` di `cek_mutu.py`) dan pasangan paragraf Arab–Terjemah bergantian (dengan pemecahan paragraf panjang 1-ke-1); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (1,40 MB).
+- 2026-11-28: Konfirmasi Ithaf jilid 1 kosong di sumber; terapkan tema Marun *Jildah* Turats di `style.css`, ubah `jilid.json` ke 8 jilid (2 per Rubu'), susun sampel pertama 4 unit (`01-002`, `01-003`, `01-007`, `02-003`) + `01/kitab.json` & `02/kitab.json` dengan harakat Opsi B dan 2 kutipan Ithaf terverifikasi (`cek_mutu.py` 0 issues); terapkan masukan Udox: takhrij pindah ke popup `<dialog>` (hapus kewajiban `dk`/`tk`), pasangan paragraf Arab–Terjemah bergantian, serta tulis ulang bahasa sampel + label `template.html` menjadi natural, bebas jargon akademis, dan tanpa kata "unit"; push awal ke `udox14/ihya`; build ulang `dist/Ihya-01-Rub-al-Ibadat-1.html` (1,39 MB).

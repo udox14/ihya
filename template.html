@@ -17,10 +17,10 @@
       </button>
     </div>
     <p class="brand-lat">Ihya 'Ulumiddin</p>
-    <p class="brand-sub">Imam al-Ghazali · matan, takhrij al-'Iraqi, dan syarah bertahap</p>
+    <p class="brand-sub">Imam al-Ghazali · matan, terjemah, dan penjelasan</p>
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Cari kata Arab, istilah, atau nomor unit (01-002)" aria-label="Cari di seluruh kitab" autocomplete="off">
+      <input id="q" type="search" placeholder="Cari kata Arab, istilah, atau bahasan..." aria-label="Cari di seluruh kitab" autocomplete="off">
     </div>
     <div class="modes" role="group" aria-label="Mode baca" id="modes"><span class="modes-label">Mode baca</span></div>
     <div class="filters" role="group" aria-label="Tampilkan bagian" id="filters">
@@ -90,7 +90,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 const strip=h=>String(h||'').replace(/<sup[^>]*>.*?<\/sup>/g,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
 const SK='ihya-';
 const DJ={sh:'Shahih',hs:'Hasan',df:"Dha'if",mw:"Maudhu'",la:'Tidak ditemukan asalnya',mq:'Mauquf',rj:'Lihat takhrij sebelumnya',tq:'Sumber saja'};
-const JN={fadhilah:'Fadhilah & dalil',hakikat:'Hakikat & analisis',fiqh:'Fiqh & adab',kisah:'Kisah salaf'};
+const JN={fadhilah:'Keutamaan & Dalil',hakikat:'Uraian & Renungan',fiqh:'Fiqh & Adab',kisah:'Kisah Salaf'};
 const djOf=n=>n.dk||n.d;
 const rubuOf=k=>RUBU[k.rb-1];
 const pgTxt=p=>{if(!p)return'';const m=String(p).split('–');const a=m[0].split('/'),b=(m[1]||m[0]).split('/');return 'Jilid '+a[0]+', hlm. '+a[1]+(m[1]?(a[0]===b[0]?'–'+b[1]:' – '+b[0]+'/'+b[1]):'');};
@@ -109,8 +109,8 @@ function headPath(k,hp){ // jalur judul: dari bab sampai bayan
   for(let i=hp-1;i>=0&&lv>1;i--){if(k.heads[i].lv<lv){out.unshift(k.heads[i]);lv=k.heads[i].lv;}}
   return out;
 }
-const uTitle=(u)=>u.title||('Unit '+u.id);
-function unitName(x){if(!x)return'';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Unit '+u.id;}
+const uTitle=(u)=>u.title||('Bagian '+u.id.slice(3));
+function unitName(x){if(!x)return'';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Bagian '+u.id.slice(3);}
 
 // ---------- daftar isi ----------
 const toc=$('toc'),hitsEl=$('hits');
@@ -122,7 +122,7 @@ function uItem(u){
 let th='',lastRb=-1;
 KITAB.forEach((k,ki)=>{
   if(k.rb!==lastRb&&k.rb>0){const r=RUBU[k.rb-1];th+=`<div class="rubu-h"><span>${esc(r.id)}</span><span class="ar" lang="ar">${esc(r.ar)}</span></div>`;lastRb=k.rb;}
-  th+=`<div class="kit" id="kit${ki}"><div class="kit-h"><a href="#k${k.kn}" data-key="k${k.kn}"><span class="kar" lang="ar">${esc(k.ar)}</span><span class="kid">${esc(k.id)}</span><span class="kn">${k.u.length} unit</span></a><button class="ktog" aria-label="Buka-tutup ${esc(k.id)}" data-kit="${ki}">${chev}</button></div><div class="kit-b" data-k="${ki}"></div></div>`;
+  th+=`<div class="kit" id="kit${ki}"><div class="kit-h"><a href="#k${k.kn}" data-key="k${k.kn}"><span class="kar" lang="ar">${esc(k.ar)}</span><span class="kid">${esc(k.id)}</span><span class="kn">${k.u.length} bahasan</span></a><button class="ktog" aria-label="Buka-tutup ${esc(k.id)}" data-kit="${ki}">${chev}</button></div><div class="kit-b" data-k="${ki}"></div></div>`;
 });
 toc.insertAdjacentHTML('beforeend',th);
 const built={};
@@ -135,7 +135,7 @@ function buildKit(ki){
   k.heads.forEach(hd=>{
     const us=by[hd.i]||[];
     const first=us[0]||k.u.find(u=>u.hp!=null&&u.hp>hd.i);
-    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length?us.length+' unit':''}</span></a>${us.length?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
+    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length?us.length+' bahasan':''}</span></a>${us.length?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
   });
   box.innerHTML=h;
 }
@@ -217,13 +217,13 @@ function render(i,push){
   const x=UNITS[cur],k=KITAB[x.k];let h='',crumb='';curFnMap={};
   const r=rubuOf(k);
   if(x.t==='k'){
-    const nfn=k.u.reduce((a,u)=>a+u.fn.length,0),done=k.u.filter(hasSyarah).length;
+    const done=k.u.filter(hasSyarah).length;
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id):'Muqaddimah'}</p><p class="babttl" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(k.id)}</h1>`+
-      `<div class="stat"><span>${k.u.length} unit</span><span>${k.heads.length} judul bab/bayan</span><span>${done} unit bersyarah</span></div>`+
-      (k.intro?pr('p-ex','Pengantar Kitab',k.intro):`<div class="pending">${clock}<div><b>Pengantar kitab menyusul.</b> Kedudukan kitab ini dalam susunan Ihya, peta isi, dan pokok-pokok bahasannya akan ditambahkan bersama syarah.</div></div>`)+
+      `<div class="stat"><span>${k.u.length} bahasan</span><span>${k.heads.length} bab &amp; pasal</span><span>${done} sudah dibahas</span></div>`+
+      (k.intro?pr('p-ex','Pengantar Kitab',k.intro):`<div class="pending">${clock}<div><b>Pengantar kitab menyusul.</b> Kedudukan kitab ini dalam susunan Ihya, peta isi, dan pokok-pokok bahasannya akan ditambahkan bersama penjelasan.</div></div>`)+
       `<section class="part"><h2 class="part-h">Isi kitab</h2><ul class="secgrid babs heads">`+
       (()=>{let s='';const by={};k.u.forEach(u=>{const hh=u.hp==null?'x':u.hp;(by[hh]=by[hh]||[]).push(u);});
-        const li=u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="uid">${u.id}</span>${u.title?`<span>${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`}</a></li>`;
+        const li=u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="uid">${u.id.slice(3)}</span>${u.title?`<span>${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`}</a></li>`;
         (by.x||[]).forEach(u=>s+=li(u));
         k.heads.forEach(hd=>{s+=`<li class="lv${hd.lv}"><a href="#${(by[hd.i]||[{id:'k'+k.kn}])[0].id}" data-key="${(by[hd.i]||[{id:'k'+k.kn}])[0].id}"><span class="tar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span>${esc(hd.id)}</span>`:''}<span class="cnt">${(by[hd.i]||[]).length||''}</span></a></li>`;});
         return s;})()+`</ul></section>`+
@@ -232,13 +232,13 @@ function render(i,push){
   }else{
     const u=k.u[x.u],P=headPath(k,u.hp);
     (u.fn||[]).forEach(n=>{curFnMap[String(n.n)]=n;});
-    h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)} · Unit ${esc(u.id)}</p>`+
+    h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)}</p>`+
       (P.length?`<p class="path" lang="ar">${P.map(p=>`<span>${esc(p.ar)}</span>`).join('')}</p>`+(P.some(p=>p.id)?`<p class="path-id">${P.map(p=>esc(p.id||'')).filter(Boolean).join(' · ')}</p>`:''):'')+
       `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
       `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
       renderMatanTr(u)+
       (u.rk?part('p-rk','Ringkasan Inti',u.rk):'')+
-      (u.mf?part('p-mf','Kosakata',`<details class="mfd" open><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
+      (u.mf?part('p-mf','Kosakata',`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
       pr('p-ex','Penjelasan',u.ex)+
       pr('p-kr','Catatan Kritis dan Konteks',u.kr)+
       pr('p-ex p-is','Pelajaran dan Amaliah',u.is)+
@@ -291,7 +291,7 @@ function search(v){
   if(q.length<2){toc.classList.remove('searching');hitsEl.innerHTML='';return;}
   toc.classList.add('searching');
   let top='';
-  if(/^\d{2}-\d{3}$/.test(q)&&KEYIDX[q]!=null){top=`<a class="hit" href="#${q}" data-key="${q}"><b>Unit ${q}</b><small>${esc(unitName(UNITS[KEYIDX[q]]))}</small></a>`;}
+  if(/^\d{2}-\d{3}$/.test(q)&&KEYIDX[q]!=null){top=`<a class="hit" href="#${q}" data-key="${q}"><b>Bahasan ${q}</b><small>${esc(unitName(UNITS[KEYIDX[q]]))}</small></a>`;}
   const out=[];
   for(const [ui,txt,n] of IDXN){
     const p=n.indexOf(q);if(p<0)continue;
