@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 05:17 WIB_
+_Diperbarui build.py, 2026-11-29 05:26 WIB_
 
-- Unit berterjemah: **172 / 1221** · bersyarah: **172**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 712
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit
+- Unit berterjemah: **178 / 1221** · bersyarah: **178**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 752
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -13,8 +13,8 @@ _Diperbarui build.py, 2026-11-29 05:17 WIB_
 1. **Jilid 1 (*Rub' al-'Ibadat* I: Kitab 0–4) SELESAI 100%** (152/152 bahasan, 5 `kitab.json`, 647 takhrij diaudit, 205 kutipan *Ithaf*, 121 SVG, 0 issues `--lengkap`, `dist/Ihya-01-Rub-al-Ibadat-1.html` 5,39 MB).
 2. **Lanjut Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10, total 120 bahasan)**:
    - ~~Kitab 5 (*Asrar az-Zakah*, 20 bahasan)~~ — **SELESAI 100%** (20/20 bahasan, 65 takhrij diaudit, 51 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - Kitab 6 (*Asrar ash-Shaum*, 6 bahasan) — **sedang dikerjakan**
-   - Kitab 7 (*Asrar al-Hajj*, 25 bahasan; `07-007` cari manual di Ithaf)
+   - ~~Kitab 6 (*Asrar ash-Shaum*, 6 bahasan)~~ — **SELESAI 100%** (6/6 bahasan, 40 takhrij diaudit, 20 kutipan *Ithaf*, 0 issues `--lengkap`)
+   - Kitab 7 (*Asrar al-Hajj*, 25 bahasan; `07-007` menumpang rentang `4/289`–`4/304` di Ithaf) — **sedang dikerjakan**
    - Kitab 8 (*Adab Tilawat al-Qur'an*, 16 bahasan)
    - Kitab 9 (*al-Adzkar wad-Da'awat*, 32 bahasan; `09-017` cari manual di Ithaf)
    - Kitab 10 (*Tartib al-Awrad*, 21 bahasan)
@@ -54,6 +54,8 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْمَنُّ وَالْأَذَى | mengungkit (*mann*) dan menyakiti (*adza*) | Dua perusak pahala zakat dan sedekah |
 | التَّجَمُّلُ | menjaga kehormatan diri (*tajammul*) | Menahan diri dari mengemis dan menampakkan kesusahan |
 | كِفَايَةُ الْعُمْرِ | kecukupan seumur hidup | Ukuran batas pemberian zakat kepada fakir miskin menurut pendapat masyhur Syafi'iyyah |
+| صَوْمُ الْعُمُومِ / الْخُصُوصِ / خُصُوصِ الْخُصُوصِ | puasa orang awam / orang khusus / orang paling khusus | Tiga tingkatan puasa menurut al-Ghazali (perut, panca indera, hingga hati) |
+| الصَّمَدِيَّةُ | ketidaktergantungan pada makan-minum (*ash-shamadiyyah*) | Penyerupaan sifat malaikat yang suci dari syahwat jasmani (dengan tetap menjaga kesucian akidah *tanzih*) |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -87,3 +89,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-28: **Kitab 4 Bagian A (`04-001`–`04-024`, 24/48) selesai 100%** dengan 56 kutipan Arab *Ithaf* terverifikasi; lulus `cek_mutu.py 4` (0 issues, total 128 bahasan & 458 takhrij diaudit, 0 temuan gaya bahasa); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (4,72 MB) & push checkpoint ke GitHub. Lanjut Kitab 4 Bagian B (`04-025`–`04-048`).
 - 2026-11-28: **JILID 1 SELESAI 100% (Kitab 0–4: 152/152 bahasan)** — Kitab 4 Bagian B (`04-025`–`04-048`) tuntas; audit penuh `cek_mutu.py 0..4 --lengkap` = **0 issues**, 647 takhrij diaudit, 205 kutipan *Ithaf* terverifikasi, 121 SVG, 0 temuan gaya bahasa/jargon/unit; build final `dist/Ihya-01-Rub-al-Ibadat-1.html` (**5,39 MB**) & push ke GitHub. Siap lanjut Jilid 2 (Kitab 5–10).
 - 2026-11-29: **Kitab 5 (*Kitab Rahasia Zakat*, 20/20) selesai 100%** dengan 51 kutipan Arab *Ithaf* terverifikasi dan 65 takhrij diaudit; lulus `cek_mutu.py 5 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (1,53 MB) & push checkpoint ke GitHub. Lanjut Kitab 6.
+- 2026-11-29: **Kitab 6 (*Kitab Rahasia Puasa*, 6/6) selesai 100%** dengan 20 kutipan Arab *Ithaf* terverifikasi dan 40 takhrij diaudit; lulus `cek_mutu.py 6 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (1,75 MB) & push checkpoint ke GitHub. Lanjut Kitab 7.
