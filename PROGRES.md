@@ -1,18 +1,23 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-28 21:55 WIB_
+_Diperbarui build.py, 2026-11-28 23:01 WIB_
 
-- Unit berterjemah: **128 / 1221** · bersyarah: **128**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 458
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 24 unit
+- Unit berterjemah: **152 / 1221** · bersyarah: **152**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 647
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
 
-1. **Tuntaskan Jilid 1 (128/152 bahasan selesai — tinggal 24 bahasan terakhir!)**:
-   - **Kitab 4 Bagian B (Kitab Rahasia Shalat)**: sisa 24 bahasan (`04-025`–`04-048`, dengan nukilan *Ithaf*).
-2. Audit penuh Jilid 1 (`cek_mutu.py 0..4 --lengkap`), build final `dist/Ihya-01-Rub-al-Ibadat-1.html`, dan push ke GitHub.
+1. **Jilid 1 (*Rub' al-'Ibadat* I: Kitab 0–4) SELESAI 100%** (152/152 bahasan, 5 `kitab.json`, 647 takhrij diaudit, 205 kutipan *Ithaf*, 121 SVG, 0 issues `--lengkap`, `dist/Ihya-01-Rub-al-Ibadat-1.html` 5,39 MB).
+2. **Lanjut Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10, total 120 bahasan)**:
+   - Kitab 5 (*Asrar az-Zakah*, 20 bahasan)
+   - Kitab 6 (*Asrar ash-Shaum*, 6 bahasan)
+   - Kitab 7 (*Asrar al-Hajj*, 25 bahasan; `07-007` cari manual di Ithaf)
+   - Kitab 8 (*Adab Tilawat al-Qur'an*, 16 bahasan)
+   - Kitab 9 (*al-Adzkar wad-Da'awat*, 32 bahasan; `09-017` cari manual di Ithaf)
+   - Kitab 10 (*Tartib al-Awrad*, 21 bahasan)
 3. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -76,3 +81,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-28: **Kitab 2 (Pokok-Pokok Akidah, 25/25) selesai 100%** dengan 54 kutipan Arab *Ithaf* terverifikasi; lulus `cek_mutu.py 2 --lengkap` (0 issues, total 86 bahasan & 277 takhrij diaudit, 0 temuan gaya bahasa); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (3,65 MB) & push checkpoint ke GitHub. Lanjut Kitab 3.
 - 2026-11-28: **Kitab 3 (Rahasia Bersuci, 18/18) selesai 100%** dengan 42 kutipan Arab *Ithaf* terverifikasi (termasuk `03-006` & `03-009`); lulus `cek_mutu.py 3 --lengkap` (0 issues, total 104 bahasan & 357 takhrij diaudit, 0 temuan gaya bahasa); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (4,13 MB) & push checkpoint ke GitHub. Lanjut Kitab 4.
 - 2026-11-28: **Kitab 4 Bagian A (`04-001`–`04-024`, 24/48) selesai 100%** dengan 56 kutipan Arab *Ithaf* terverifikasi; lulus `cek_mutu.py 4` (0 issues, total 128 bahasan & 458 takhrij diaudit, 0 temuan gaya bahasa); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (4,72 MB) & push checkpoint ke GitHub. Lanjut Kitab 4 Bagian B (`04-025`–`04-048`).
+- 2026-11-28: **JILID 1 SELESAI 100% (Kitab 0–4: 152/152 bahasan)** — Kitab 4 Bagian B (`04-025`–`04-048`) tuntas; audit penuh `cek_mutu.py 0..4 --lengkap` = **0 issues**, 647 takhrij diaudit, 205 kutipan *Ithaf* terverifikasi, 121 SVG, 0 temuan gaya bahasa/jargon/unit; build final `dist/Ihya-01-Rub-al-Ibadat-1.html` (**5,39 MB**) & push ke GitHub. Siap lanjut Jilid 2 (Kitab 5–10).
