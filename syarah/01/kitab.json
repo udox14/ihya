@@ -1,0 +1,29 @@
+{
+  "kn": 1,
+  "id": "Kitab Ilmu (Kitab al-'Ilm)",
+  "intro": "<p><em>Kitab al-'Ilm</em> adalah gerbang seluruh bangunan <em>Ihya' 'Ulum ad-Din</em>. Sebelum berbicara tentang thaharah, shalat, zakat, atau ibadah apa pun, Imam al-Ghazali menempatkan pembahasan ilmu di urutan pertama dari 40 kitab. Alasannya mendasar: ibadah tanpa ilmu mudah jatuh pada formalitas hampa atau penyimpangan, sementara seluruh proyek <em>ihya'</em> (menghidupkan kembali ilmu-ilmu agama) bertumpu pada pemulihan makna ilmu yang pada masanya telah menyempit menjadi alat debat dan jalan mencari jabatan.</p><p>Dalam kitab ini, al-Ghazali membongkar tiga krisis keilmuan abad ke-5 H yang ternyata tetap relevan hingga hari ini: pertama, kaburnya batas antara ilmu <em>fardhu 'ain</em> (yang wajib dipelajari setiap muslim sesuai keadaannya) dan ilmu <em>fardhu kifayah</em>; kedua, pergeseran makna lima istilah kunci agama (<em>fiqh</em>, <em>'ilm</em>, <em>tauhid</em>, <em>dzikr</em>, dan <em>hikmah</em>) dari makna akhirat di era salaf menjadi istilah teknis-duniawi; ketiga, merajalelanya budaya <em>munazharah</em> (debat kusir demi gengsi) yang memicu sepuluh penyakit hati di kalangan penuntut ilmu.</p><p>Sebagai gantinya, al-Ghazali menawarkan peta jalan lengkap: keutamaan ilmu yang sejati (Bab 1), klasifikasi ilmu terpuji dan tercela (Bab 2–3), anatomi bahaya debat (Bab 4), kode etik murid dan guru (Bab 5), kriteria ulama akhirat dibanding ulama dunia (Bab 6), serta hakikat dan kemuliaan akal sebagai wadah ilmu (Bab 7). Pembaca perlu mencatat bahwa naskah induk <em>Ithaf as-Sadah al-Muttaqin</em> (az-Zabidi) yang tersedia di korpus digital tidak memuat jilid 1, sehingga rujukan syarah di Kitab 1 disajikan berupa parafrase berimbang dari khazanah syarah dan pendamping (<em>al-Imla'</em>, <em>Qut al-Qulub</em>, <em>Minhaj al-Qashidin</em>, dan lainnya).</p><div class=\"peta\"><div class=\"c1s\"><b>Bab 1 · Keutamaan Ilmu</b><small>Dalil Al-Qur'an, hadits, atsar salaf, dan argumen akal tentang ilmu, belajar, dan mengajar (unit 01-001–01-006)</small></div><div class=\"c2s\"><b>Bab 2–3 · Peta Ilmu</b><small>Fardhu 'ain, fardhu kifayah, ilmu tercela, pergeseran 5 istilah agama, dan batas kadar ilmu (unit 01-007–01-026)</small></div><div class=\"c3s\"><b>Bab 4–5 · Debat &amp; Adab</b><small>Sebab maraknya khilaf, 10 penyakit debat, serta 10 adab murid dan 8 tugas guru (unit 01-027–01-038)</small></div><div class=\"c4s\"><b>Bab 6 · Ulama Akhirat</b><small>Bencana ilmu duniawi dan tanda-tanda ulama akhirat dibanding ulama su' (unit 01-039–01-055)</small></div><div class=\"c5s\"><b>Bab 7 · Hakikat Akal</b><small>Kemuliaan akal, empat makna istilah akal, dan perbedaan daya akal manusia (unit 01-056–01-059)</small></div></div>",
+  "ks": "<ol class=\"ksl\"><li><strong>Ilmu adalah syarat sah dan ruh ibadah:</strong> seluruh ibadah dalam <em>Rub' al-'Ibadat</em> baru bernilai bila berdiri di atas ilmu yang meluruskan niat, tata cara, dan tujuan akhirat.</li><li><strong>Fardhu 'ain bersifat dinamis dan personal:</strong> kewajiban belajar setiap muslim dimulai dari syahadat, lalu berkembang bertahap mengikuti kewajiban ibadah, larangan, dan kondisi hati yang sedang ia hadapi.</li><li><strong>Ukuran kemuliaan ilmu adalah buahnya bagi akhirat:</strong> ilmu sejati melahirkan rasa takut kepada Allah (<em>khasyyah</em>), kesadaran atas aib diri, dan kezuhudan terhadap pamer jabatan, bukan sekadar menang berdebat.</li><li><strong>Adab mendahului kepandaian:</strong> menyucikan hati, menghormati guru, bertahap dalam belajar, dan memilih ilmu yang paling utama merupakan syarat agar ilmu menjadi cahaya, bukan hujah yang memberatkan di akhirat.</li><li><strong>Kritis terhadap riwayat sekaligus adil kepada penulis:</strong> banyak hadits lemah dalam bab keutamaan ilmu di <em>Ihya'</em> yang telah dikoreksi al-'Iraqi, namun pokok ajarannya tetap kokoh di atas ayat Al-Qur'an dan hadits-hadits shahih.</li></ol>",
+  "hd": {
+    "0": "Bab 1: Keutamaan Ilmu, Mengajar, dan Belajar beserta Dalil Naqli dan Aqli",
+    "1": "Keutamaan Ilmu",
+    "2": "Keutamaan Belajar",
+    "3": "Keutamaan Mengajar",
+    "4": "Dalil-Dalil Aqli tentang Keutamaan Ilmu",
+    "5": "Bab 2: Ilmu Terpuji dan Tercela, Pembagian, serta Hukum-Hukumnya",
+    "6": "Penjelasan tentang Ilmu Fardhu Kifayah",
+    "7": "Bab 3: Ilmu yang Dianggap Terpuji oleh Orang Awam Padahal Tidak Termasuk di Dalamnya",
+    "8": "Penjelasan tentang Istilah-Istilah Ilmu yang Bergeser Maknanya",
+    "9": "Penjelasan tentang Kadar yang Terpuji dari Ilmu-Ilmu yang Terpuji",
+    "10": "Bab 4: Sebab Kegemaran Orang pada Ilmu Khilaf, Rincian Bahaya Debat, dan Syarat Kebolehannya",
+    "11": "Penjelasan tentang Kerancuan Menyamakan Debat Modern dengan Musyawarah Sahabat dan Salaf",
+    "12": "Penjelasan tentang Bahaya Debat dan Akhlak Membinasakan yang Lahir Darinya",
+    "13": "Bab 5: Adab Pelajar dan Pengajar",
+    "14": "Penjelasan tentang Tugas-Tugas Guru Pembimbing",
+    "15": "Bab 6: Bencana Ilmu serta Tanda-Tanda Ulama Akhirat dan Ulama Dunia (Ulama Su')",
+    "16": "Bab 7: Akal, Kemuliaannya, Hakikatnya, dan Pembagiannya",
+    "17": "Penjelasan tentang Kemuliaan Akal",
+    "18": "Penjelasan tentang Hakikat Akal dan Pembagiannya",
+    "19": "Penjelasan tentang Perbedaan Daya Akal Antarmanusia"
+  },
+  "catatan": "Sampel awal Kitab 1 (Kitab al-'Ilm), tema Marun Jildah Turats, harakat opsi B."
+}

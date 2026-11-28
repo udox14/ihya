@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Ihya 'Ulumiddin</title><meta name="kitabuna-adapter" content="taqrib"><meta name="description" content="Ihya 'Ulumiddin karya Imam al-Ghazali: matan, takhrij al-'Iraqi, terjemah, dan syarah bertahap dengan merujuk Ithaf as-Sadah al-Muttaqin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Scheherazade+New:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+{{STYLE}}
+</style>
+</head><body><nav class="nav" id="nav" aria-label="Daftar isi">
+  <div class="nav-head">
+    <div class="brand-row">
+      <button class="icon-btn home-btn" id="homeBtn" title="Kembali ke Maktabah" aria-label="Kembali ke Maktabah" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg>
+      </button>
+      <div class="brand-ar" lang="ar">إِحْيَاءُ عُلُومِ الدِّينِ</div>
+      <button class="icon-btn close-nav" id="closeNav" aria-label="Tutup daftar isi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="brand-lat">Ihya 'Ulumiddin</p>
+    <p class="brand-sub">Imam al-Ghazali · matan, takhrij al-'Iraqi, dan syarah bertahap</p>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Cari kata Arab, istilah, atau nomor unit (01-002)" aria-label="Cari di seluruh kitab" autocomplete="off">
+    </div>
+    <div class="modes" role="group" aria-label="Mode baca" id="modes"><span class="modes-label">Mode baca</span></div>
+    <div class="filters" role="group" aria-label="Tampilkan bagian" id="filters">
+      <span class="filters-label">Tampilkan</span>
+    </div>
+  </div>
+  <div class="toc" id="toc"><div class="hits" id="hits"></div></div>
+</nav>
+<div class="scrim" id="scrim"></div>
+
+<div class="main">
+  <header class="topbar">
+    <div class="topbar-in">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Buka daftar isi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="crumb" id="crumb"></div>
+      <div class="tools">
+        <button class="icon-btn" id="fsDown" aria-label="Perkecil huruf" title="Perkecil huruf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18l5-12 5 12M5.8 14h6.4M17 12h5"/></svg></button>
+        <button class="icon-btn" id="fsUp" aria-label="Perbesar huruf" title="Perbesar huruf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18l5-12 5 12M4.8 14h6.4M19.5 9.5v5M17 12h5"/></svg></button>
+        <button class="icon-btn" id="themeBtn" aria-label="Ganti tema terang/gelap" title="Ganti tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      </div>
+    </div>
+    <div class="progress"><span id="bar"></span></div>
+  </header>
+  <div class="wrap"><div id="view"></div></div>
+  <div class="foot">Ihya 'Ulumiddin karya Hujjatul Islam Abu Hamid Muhammad bin Muhammad al-Ghazali (w. 505 H). Matan dan nomor halaman mengikuti cetakan Dar al-Ma'rifah, Beirut (4 jilid) melalui al-Maktabah asy-Syamilah dan korpus OpenITI; takhrij hadits dari al-Mughni 'an Haml al-Asfar karya al-Hafizh Zainuddin al-'Iraqi (w. 806 H) yang tercetak bersama matan. Label derajat bertanda bintang adalah tebakan otomatis dari kalimat al-'Iraqi. Terjemah dan syarah ditambahkan bertahap dengan merujuk Ithaf as-Sadah al-Muttaqin karya Murtadha az-Zabidi (w. 1205 H) dan kitab-kitab lainnya. Buku ini alat bantu, bukan pengganti talaqqi kepada guru.</div>
+</div>
+
+<div class="dock">
+  <div class="dock-in">
+    <button class="navbtn prev" id="prevBtn" aria-label="Sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg><span id="prevT"></span></button>
+    <div class="pos" id="pos"></div>
+    <button class="navbtn next" id="nextBtn" aria-label="Selanjutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg><span id="nextT"></span></button>
+  </div>
+</div>
+
+<dialog id="fnDlg" class="fndlg" closedby="any" aria-labelledby="fnDlgTitle">
+  <div class="fndlg-in">
+    <div class="fndlg-head">
+      <div class="fndlg-meta">
+        <h1 id="fnDlgTitle">Takhrij Hadits</h1>
+        <span id="fnDlgBadge"></span>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="icon-btn" aria-label="Tutup takhrij" autofocus>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </form>
+    </div>
+    <p class="fndlg-ar" id="fnDlgAr" lang="ar" dir="rtl"></p>
+    <p class="fnsrc">Takhrij al-Hafizh al-'Iraqi, <i>al-Mughni 'an Haml al-Asfar</i>.</p>
+  </div>
+</dialog>
+
+<script>
+/* RUBU: empat rubu'. KITAB: kitab dalam file ini (kn 0 = muqaddimah al-Ghazali).
+   Kitab: kn, rb, ar, id, heads[{i,lv,ar,id}], intro, ks, u[].
+   Unit: id ("01-002"), hp (indeks judul terdekat di heads, null = pembuka kitab), pg, mt (matan), fn (takhrij al-'Iraqi:
+   n, h, d tebakan derajat, dk koreksi), jn (jenis), tar (cuplikan). Syarah (bertahap): title, tr, rk, mf+mfn, ex, tk, kr, is, nt. */
+const RUBU={{RUBU}};
+const KITAB={{KITAB}};
+(function(){
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const strip=h=>String(h||'').replace(/<sup[^>]*>.*?<\/sup>/g,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
+const SK='ihya-';
+const DJ={sh:'Shahih',hs:'Hasan',df:"Dha'if",mw:"Maudhu'",la:'Tidak ditemukan asalnya',mq:'Mauquf',rj:'Lihat takhrij sebelumnya',tq:'Sumber saja'};
+const JN={fadhilah:'Fadhilah & dalil',hakikat:'Hakikat & analisis',fiqh:'Fiqh & adab',kisah:'Kisah salaf'};
+const djOf=n=>n.dk||n.d;
+const rubuOf=k=>RUBU[k.rb-1];
+const pgTxt=p=>{if(!p)return'';const m=String(p).split('–');const a=m[0].split('/'),b=(m[1]||m[0]).split('/');return 'Jilid '+a[0]+', hlm. '+a[1]+(m[1]?(a[0]===b[0]?'–'+b[1]:' – '+b[0]+'/'+b[1]):'');};
+
+// ---------- unit navigasi ----------
+const UNITS=[],KEYIDX={};
+KITAB.forEach((k,ki)=>{
+  UNITS.push({t:'k',k:ki,key:'k'+k.kn});
+  k.u.forEach((u,ui)=>UNITS.push({t:'u',k:ki,u:ui,key:u.id}));
+});
+UNITS.forEach((x,i)=>KEYIDX[x.key]=i);
+const hasSyarah=u=>!!(u.tr||u.ex);
+function headPath(k,hp){ // jalur judul: dari bab sampai bayan
+  if(hp==null)return[];
+  const out=[k.heads[hp]];let lv=k.heads[hp].lv;
+  for(let i=hp-1;i>=0&&lv>1;i--){if(k.heads[i].lv<lv){out.unshift(k.heads[i]);lv=k.heads[i].lv;}}
+  return out;
+}
+const uTitle=(u)=>u.title||('Unit '+u.id);
+function unitName(x){if(!x)return'';const k=KITAB[x.k];if(x.t==='k')return k.id;const u=k.u[x.u];return u.title?u.title:'Unit '+u.id;}
+
+// ---------- daftar isi ----------
+const toc=$('toc'),hitsEl=$('hits');
+const chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>';
+function uItem(u){
+  const txt=u.title?`<span>${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`;
+  return `<li><a href="#${u.id}" data-key="${u.id}"><span class="sl">${esc(u.id.slice(3))}</span>${txt}<span class="pd${hasSyarah(u)?' ok':''}" title="${hasSyarah(u)?'Syarah tersedia':'Syarah menyusul'}"></span></a></li>`;
+}
+let th='',lastRb=-1;
+KITAB.forEach((k,ki)=>{
+  if(k.rb!==lastRb&&k.rb>0){const r=RUBU[k.rb-1];th+=`<div class="rubu-h"><span>${esc(r.id)}</span><span class="ar" lang="ar">${esc(r.ar)}</span></div>`;lastRb=k.rb;}
+  th+=`<div class="kit" id="kit${ki}"><div class="kit-h"><a href="#k${k.kn}" data-key="k${k.kn}"><span class="kar" lang="ar">${esc(k.ar)}</span><span class="kid">${esc(k.id)}</span><span class="kn">${k.u.length} unit</span></a><button class="ktog" aria-label="Buka-tutup ${esc(k.id)}" data-kit="${ki}">${chev}</button></div><div class="kit-b" data-k="${ki}"></div></div>`;
+});
+toc.insertAdjacentHTML('beforeend',th);
+const built={};
+function buildKit(ki){
+  if(built[ki])return;built[ki]=1;
+  const k=KITAB[ki],box=toc.querySelector(`.kit-b[data-k="${ki}"]`);if(!box)return;
+  const by={};k.u.forEach(u=>{const h=u.hp==null?'x':u.hp;(by[h]=by[h]||[]).push(u);});
+  let h='';
+  if(by.x)h+=`<div class="kgroup open" id="kg${ki}-x"><div class="khead"><a href="#${by.x[0].id}" data-key="${by.x[0].id}"><span class="kid">Pembuka kitab</span></a><button class="ktog" data-g="${ki}-x">${chev}</button></div><ul class="slist">${by.x.map(uItem).join('')}</ul></div>`;
+  k.heads.forEach(hd=>{
+    const us=by[hd.i]||[];
+    const first=us[0]||k.u.find(u=>u.hp!=null&&u.hp>hd.i);
+    h+=`<div class="kgroup" id="kg${ki}-${hd.i}"><div class="khead lv${hd.lv}"><a href="#${first?first.id:'k'+k.kn}" data-key="${first?first.id:'k'+k.kn}"><span class="kar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="kid">${esc(hd.id)}</span>`:''}<span class="kn">${us.length?us.length+' unit':''}</span></a>${us.length?`<button class="ktog" aria-label="Buka-tutup" data-g="${ki}-${hd.i}">${chev}</button>`:''}</div>${us.length?`<ul class="slist">${us.map(uItem).join('')}</ul>`:''}</div>`;
+  });
+  box.innerHTML=h;
+}
+function openKit(ki){const el=$('kit'+ki);if(!el)return;buildKit(ki);el.classList.add('open');}
+toc.addEventListener('click',e=>{
+  const t=e.target.closest('.ktog');
+  if(t){if(t.dataset.kit!=null){buildKit(+t.dataset.kit);$('kit'+t.dataset.kit).classList.toggle('open');}else{const g=$('kg'+t.dataset.g);if(g)g.classList.toggle('open');}return;}
+  const a=e.target.closest('a[data-key]');
+  if(a){e.preventDefault();go(KEYIDX[a.dataset.key]);closeNav();}
+});
+
+// ---------- filter & mode baca ----------
+const ALLU=[];KITAB.forEach(k=>k.u.forEach(u=>ALLU.push(u)));
+const FDEF=[['ar','Teks Arab',u=>u.mt],['tr','Terjemah',u=>u.tr],['rk','Ringkasan',u=>u.rk],['mf','Kosakata',u=>u.mf],['ex','Penjelasan',u=>u.ex||u.is],['kr','Catatan Kritis',u=>u.kr],['nt','Miskonsepsi',u=>u.nt]];
+const F=FDEF.filter(f=>ALLU.some(f[2])).map(f=>f[0]);
+$('filters').insertAdjacentHTML('beforeend',FDEF.filter(f=>F.includes(f[0])).map(f=>`<button class="chip" data-f="${f[0]}" aria-pressed="true">${f[1]}</button>`).join(''));
+const MODES=[['matan','Matan',['ar']],['mt','Matan + Terjemah',['ar','tr']],['ringkas','Ringkas',['tr','rk']],['lengkap','Lengkap',null]];
+$('modes').insertAdjacentHTML('beforeend',MODES.map(m=>`<button data-m="${m[0]}" aria-pressed="false">${m[1]}</button>`).join(''));
+let filt={};try{filt=JSON.parse(store.get(SK+'filter')||'{}')}catch(e){filt={}}
+function syncMttrHead(){
+  const mh=$('mttrHead');if(!mh)return;
+  const arOn=filt.ar!==false,trOn=filt.tr!==false;
+  mh.textContent=(arOn&&trOn)?'Matan dan Terjemah':(arOn?'Matan':'Terjemah');
+}
+function applyFilt(){
+  F.forEach(f=>{const on=filt[f]!==false;document.body.classList.toggle('hide-'+f,!on);const c=document.querySelector(`.chip[data-f="${f}"]`);if(c)c.setAttribute('aria-pressed',on);});
+  syncMttrHead();
+  MODES.forEach(m=>{const on=F.every(f=>(m[2]?m[2].includes(f):true)===(filt[f]!==false));const b=document.querySelector(`.modes button[data-m="${m[0]}"]`);if(b)b.setAttribute('aria-pressed',on);});
+}
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{const f=c.dataset.f;filt[f]=filt[f]===false;store.set(SK+'filter',JSON.stringify(filt));applyFilt();}));
+document.querySelectorAll('.modes button').forEach(b=>b.addEventListener('click',()=>{const m=MODES.find(x=>x[0]===b.dataset.m);filt={};F.forEach(f=>{filt[f]=m[2]?m[2].includes(f):true;});store.set(SK+'filter',JSON.stringify(filt));applyFilt();}));
+applyFilt();
+
+// ---------- skala & tema ----------
+let scale=parseFloat(store.get(SK+'scale')||'1');if(!(scale>=.85&&scale<=1.4))scale=1;
+function applyScale(){document.documentElement.style.setProperty('--scale',scale);}
+$('fsUp').onclick=()=>{scale=Math.min(1.4,+(scale+.08).toFixed(2));store.set(SK+'scale',scale);applyScale();};
+$('fsDown').onclick=()=>{scale=Math.max(.85,+(scale-.08).toFixed(2));store.set(SK+'scale',scale);applyScale();};
+applyScale();
+const savedTheme=store.get(SK+'theme');if(savedTheme==='light'||savedTheme==='dark')document.documentElement.dataset.theme=savedTheme;
+$('themeBtn').onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const nx=cur==='dark'?'light':'dark';document.documentElement.dataset.theme=nx;store.set(SK+'theme',nx);};
+
+// ---------- render ----------
+const view=$('view');let cur=0;let curFnMap={};
+const part=(cls,label,html,hid)=>`<section class="part ${cls}"><h2 class="part-h"${hid?` id="${hid}"`:''}>${label}</h2>${html}</section>`;
+const pr=(cls,lab,v)=>v?part(cls,lab,`<div class="prose">${v}</div>`):'';
+const clock='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+const djBadge=(n)=>{const d=djOf(n);return `<span class="dj dj-${d}${n.dk?'':' auto'}" title="${n.dk?'Derajat diperiksa penyusun':'Tebakan otomatis dari kalimat al-\'Iraqi'}">${esc(DJ[d]||d)}</span>`;};
+const fnDlg=$('fnDlg');
+if(fnDlg&&!('closedBy' in HTMLDialogElement.prototype)){
+  const outside=(e,d)=>{const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;};
+  let pressedOut=false;
+  fnDlg.addEventListener('pointerdown',e=>{pressedOut=outside(e,fnDlg);});
+  fnDlg.addEventListener('pointerup',e=>{if(pressedOut&&outside(e,fnDlg))fnDlg.close();});
+}
+function openFn(num){
+  const n=curFnMap[String(num)];if(!n||!fnDlg)return;
+  $('fnDlgTitle').textContent='Takhrij Hadits #'+n.n;
+  $('fnDlgBadge').innerHTML=djBadge(n);
+  $('fnDlgAr').textContent=n.h;
+  fnDlg.showModal();
+}
+function splitParas(html){
+  const m=String(html||'').match(/<p\b[^>]*>[\s\S]*?<\/p>/gi);
+  return m||[];
+}
+function renderMatanTr(u){
+  if(!u.tr)return part('p-ar','Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`);
+  const arPs=splitParas(u.mt),trPs=splitParas(u.tr);
+  if(arPs.length&&arPs.length===trPs.length){
+    const body=arPs.map((a,idx)=>`<div class="pair"><div class="pair-ar matan ihya" lang="ar" dir="rtl">${a}</div><div class="pair-tr prose tr">${trPs[idx]}</div></div>`).join('');
+    const note=u.fn&&u.fn.length?'<p class="fn-hint">Ketuk angka kecil di teks untuk melihat takhrij al-Hafizh al-\'Iraqi.</p>':'';
+    return part('p-mttr','Matan dan Terjemah',`<div class="pairs">${body}</div>${note}`,'mttrHead');
+  }
+  return part('p-ar','Matan',`<div class="matan ihya" lang="ar" dir="rtl">${u.mt}</div>`)+part('p-tr','Terjemah',`<div class="prose tr">${u.tr}</div>`);
+}
+function render(i,push){
+  cur=Math.max(0,Math.min(UNITS.length-1,i));
+  const x=UNITS[cur],k=KITAB[x.k];let h='',crumb='';curFnMap={};
+  const r=rubuOf(k);
+  if(x.t==='k'){
+    const nfn=k.u.reduce((a,u)=>a+u.fn.length,0),done=k.u.filter(hasSyarah).length;
+    h=`<article class="page"><p class="eyebrow">${r?esc(r.id):'Muqaddimah'}</p><p class="babttl" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(k.id)}</h1>`+
+      `<div class="stat"><span>${k.u.length} unit</span><span>${k.heads.length} judul bab/bayan</span><span>${done} unit bersyarah</span></div>`+
+      (k.intro?pr('p-ex','Pengantar Kitab',k.intro):`<div class="pending">${clock}<div><b>Pengantar kitab menyusul.</b> Kedudukan kitab ini dalam susunan Ihya, peta isi, dan pokok-pokok bahasannya akan ditambahkan bersama syarah.</div></div>`)+
+      `<section class="part"><h2 class="part-h">Isi kitab</h2><ul class="secgrid babs heads">`+
+      (()=>{let s='';const by={};k.u.forEach(u=>{const hh=u.hp==null?'x':u.hp;(by[hh]=by[hh]||[]).push(u);});
+        const li=u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="uid">${u.id}</span>${u.title?`<span>${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`}</a></li>`;
+        (by.x||[]).forEach(u=>s+=li(u));
+        k.heads.forEach(hd=>{s+=`<li class="lv${hd.lv}"><a href="#${(by[hd.i]||[{id:'k'+k.kn}])[0].id}" data-key="${(by[hd.i]||[{id:'k'+k.kn}])[0].id}"><span class="tar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span>${esc(hd.id)}</span>`:''}<span class="cnt">${(by[hd.i]||[]).length||''}</span></a></li>`;});
+        return s;})()+`</ul></section>`+
+      pr('p-ex p-ks','Kesimpulan Kitab',k.ks)+`</article>`;
+    crumb=`<b>${esc(k.id)}</b>`;
+  }else{
+    const u=k.u[x.u],P=headPath(k,u.hp);
+    (u.fn||[]).forEach(n=>{curFnMap[String(n.n)]=n;});
+    h=`<article class="page"><p class="eyebrow">${r?esc(r.id)+' · ':''}${esc(k.id)} · Unit ${esc(u.id)}</p>`+
+      (P.length?`<p class="path" lang="ar">${P.map(p=>`<span>${esc(p.ar)}</span>`).join('')}</p>`+(P.some(p=>p.id)?`<p class="path-id">${P.map(p=>esc(p.id||'')).filter(Boolean).join(' · ')}</p>`:''):'')+
+      `<h1 class="ttl">${esc(uTitle(u))}</h1>`+
+      `<div class="meta">${u.jn&&JN[u.jn]?`<span class="b-jn">${esc(JN[u.jn])}</span>`:''}${u.pg?`<span>${esc(pgTxt(u.pg))}</span>`:''}</div>`+
+      renderMatanTr(u)+
+      (u.rk?part('p-rk','Ringkasan Inti',u.rk):'')+
+      (u.mf?part('p-mf','Kosakata',`<details class="mfd" open><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
+      pr('p-ex','Penjelasan',u.ex)+
+      pr('p-kr','Catatan Kritis dan Konteks',u.kr)+
+      pr('p-ex p-is','Pelajaran dan Amaliah',u.is)+
+      (u.nt?part('p-nt','Miskonsepsi dan Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
+      (!hasSyarah(u)?`<div class="pending">${clock}<div><b>Terjemah dan syarah menyusul.</b> Halaman ini baru memuat matan${u.fn&&u.fn.length?" (ketuk angka kecil untuk takhrij al-'Iraqi)":''}.</div></div>`:'')+
+      `<p class="allhidden">Semua bagian sedang disembunyikan. Aktifkan salah satu pilihan "Tampilkan" di daftar isi.</p></article>`;
+    crumb=`<b>${esc(k.id)}</b> · ${esc(unitName(x))}`;
+  }
+  view.innerHTML=h;$('crumb').innerHTML=crumb;syncMttrHead();
+  view.querySelectorAll('a[data-key]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(KEYIDX[a.dataset.key]);}));
+  view.querySelectorAll('sup.fn').forEach(s=>{
+    const num=s.textContent.trim();
+    s.setAttribute('role','button');s.setAttribute('tabindex','0');s.setAttribute('title',"Lihat takhrij al-'Iraqi #"+num);
+    s.addEventListener('click',()=>openFn(num));
+    s.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openFn(num);}});
+  });
+  const pv=UNITS[cur-1],nx=UNITS[cur+1];
+  $('prevBtn').disabled=!pv;$('nextBtn').disabled=!nx;$('prevT').textContent=unitName(pv);$('nextT').textContent=unitName(nx);
+  $('pos').textContent=(cur+1)+' / '+UNITS.length;$('bar').style.width=((cur+1)/UNITS.length*100)+'%';
+  toc.querySelectorAll('.cur').forEach(a=>a.classList.remove('cur'));
+  openKit(x.k);
+  if(x.t==='u'){const u=k.u[x.u];const g=$('kg'+x.k+'-'+(u.hp==null?'x':u.hp));if(g)g.classList.add('open');}
+  const link=toc.querySelector(`a[data-key="${x.key}"]`);
+  if(link){link.classList.add('cur');const rr=link.getBoundingClientRect(),tr=toc.getBoundingClientRect();if(rr.top<tr.top+40||rr.bottom>tr.bottom-20)toc.scrollTop+=rr.top-tr.top-tr.height/3;}
+  if(push!==false){try{history.replaceState(null,'','#'+x.key)}catch(e){location.hash=x.key}}
+  store.set(SK+'pos',x.key);window.scrollTo(0,0);
+  document.title=unitName(x)+" · Ihya 'Ulumiddin";
+}
+function go(i){if(i==null||isNaN(i))return;render(i);}
+$('prevBtn').onclick=()=>go(cur-1);$('nextBtn').onclick=()=>go(cur+1);
+
+// ---------- laci navigasi ----------
+function openNav(){document.body.classList.add('nav-open');}
+function closeNav(){document.body.classList.remove('nav-open');}
+$('menuBtn').onclick=openNav;$('closeNav').onclick=closeNav;$('scrim').onclick=closeNav;
+
+// ---------- pencarian ----------
+const NORM=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ًͯ-ٰٟـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[’‘`]/g,"'");
+const IDX=[];
+UNITS.forEach((x,i)=>{
+  const k=KITAB[x.k];
+  if(x.t==='k')IDX.push([i,k.id+' '+k.ar+' '+strip(k.intro)+' '+strip(k.ks)+' '+k.heads.map(h=>h.ar+' '+(h.id||'')).join(' ')]);
+  else{const u=k.u[x.u];IDX.push([i,[u.title||'',strip(u.mt),...u.fn.map(n=>n.h),...['tr','rk','mf','ex','tk','kr','is','nt'].map(f=>strip(u[f]))].join(' ')]);}
+});
+const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
+const AR=/[؀-ۿ]/;
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>search(e.target.value),180);});
+function search(v){
+  v=v.trim();const q=NORM(v);
+  if(q.length<2){toc.classList.remove('searching');hitsEl.innerHTML='';return;}
+  toc.classList.add('searching');
+  let top='';
+  if(/^\d{2}-\d{3}$/.test(q)&&KEYIDX[q]!=null){top=`<a class="hit" href="#${q}" data-key="${q}"><b>Unit ${q}</b><small>${esc(unitName(UNITS[KEYIDX[q]]))}</small></a>`;}
+  const out=[];
+  for(const [ui,txt,n] of IDXN){
+    const p=n.indexOf(q);if(p<0)continue;
+    let c=0,y=p;while(y>=0&&c<50){c++;y=n.indexOf(q,y+q.length);}
+    const a=Math.max(0,p-50),bb=Math.min(txt.length,p+q.length+70);
+    const snip=(a>0?'…':'')+esc(txt.slice(a,p))+'<mark>'+esc(txt.slice(p,p+q.length))+'</mark>'+esc(txt.slice(p+q.length,bb))+(bb<txt.length?'…':'');
+    const x=UNITS[ui];
+    out.push({c,html:`<a class="hit" href="#${x.key}" data-key="${x.key}"><b>${esc(unitName(x))}${x.t==='u'?' · '+esc(x.key):''}</b><small${AR.test(v)?' class="ar" lang="ar"':''}>${snip}</small></a>`});
+  }
+  out.sort((a,b)=>b.c-a.c);
+  hitsEl.innerHTML=top+`<div class="hits-n">${out.length?out.length+' halaman memuat kata ini'+(out.length>100?' (100 teratas)':''):(top?'':'Tidak ditemukan. Ketik tanpa harakat, misalnya "الاخلاص".')}</div>`+out.slice(0,100).map(o=>o.html).join('');
+}
+hitsEl.addEventListener('click',e=>{const a=e.target.closest('a[data-key]');if(a){e.preventDefault();go(KEYIDX[a.dataset.key]);closeNav();}});
+
+// ---------- keyboard & geser ----------
+document.addEventListener('keydown',e=>{if((fnDlg&&fnDlg.open)||/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key==='Escape')closeNav();});
+let sx=0,sy=0,st=0,ok=false;
+document.addEventListener('touchstart',e=>{if(e.touches.length!==1||document.body.classList.contains('nav-open')||e.target.closest('.tbl,.nav,input,.viz-x')){ok=false;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();ok=true;},{passive:true});
+document.addEventListener('touchend',e=>{if(!ok)return;ok=false;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy,dt=Date.now()-st;if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*2&&dt<600){go(dx<0?cur+1:cur-1);}},{passive:true});
+
+// ---------- kembali ke Maktabah ----------
+(function(){
+  let show=false;
+  try{if(window.parent!==window&&typeof window.parent.closeReader==='function')show=true;}catch(e){}
+  if(window.parent===window&&location.protocol==='file:')show=true;
+  const b=$('homeBtn');b.hidden=!show;
+  b.onclick=e=>{e.preventDefault();try{if(window.parent!==window&&typeof window.parent.closeReader==='function'){window.parent.closeReader();return;}}catch(err){}location.href='index.html';};
+})();
+
+// ---------- mulai ----------
+function fromHash(){const h=decodeURIComponent((location.hash||'').slice(1));if(h in KEYIDX)return KEYIDX[h];return -1;}
+let start=fromHash();
+if(start<0){const p=store.get(SK+'pos');start=(p&&p in KEYIDX)?KEYIDX[p]:0;}
+render(start,false);
+window.addEventListener('hashchange',()=>{const i=fromHash();if(i>=0&&i!==cur)render(i,false);});
+})();
+</script>
+</body></html>

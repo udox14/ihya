@@ -1,0 +1,50 @@
+[
+ {
+  "nama": "Jilid 1 · Rub' al-'Ibadat I (Muqaddimah & Kitab 1–4)",
+  "file": "Ihya-01-Rub-al-Ibadat-1.html",
+  "dari": 0,
+  "sampai": 4
+ },
+ {
+  "nama": "Jilid 2 · Rub' al-'Ibadat II (Kitab 5–10)",
+  "file": "Ihya-02-Rub-al-Ibadat-2.html",
+  "dari": 5,
+  "sampai": 10
+ },
+ {
+  "nama": "Jilid 3 · Rub' al-'Adat I (Kitab 11–15)",
+  "file": "Ihya-03-Rub-al-Adat-1.html",
+  "dari": 11,
+  "sampai": 15
+ },
+ {
+  "nama": "Jilid 4 · Rub' al-'Adat II (Kitab 16–20)",
+  "file": "Ihya-04-Rub-al-Adat-2.html",
+  "dari": 16,
+  "sampai": 20
+ },
+ {
+  "nama": "Jilid 5 · Rub' al-Muhlikat I (Kitab 21–25)",
+  "file": "Ihya-05-Rub-al-Muhlikat-1.html",
+  "dari": 21,
+  "sampai": 25
+ },
+ {
+  "nama": "Jilid 6 · Rub' al-Muhlikat II (Kitab 26–30)",
+  "file": "Ihya-06-Rub-al-Muhlikat-2.html",
+  "dari": 26,
+  "sampai": 30
+ },
+ {
+  "nama": "Jilid 7 · Rub' al-Munjiyat I (Kitab 31–35)",
+  "file": "Ihya-07-Rub-al-Munjiyat-1.html",
+  "dari": 31,
+  "sampai": 35
+ },
+ {
+  "nama": "Jilid 8 · Rub' al-Munjiyat II (Kitab 36–40)",
+  "file": "Ihya-08-Rub-al-Munjiyat-2.html",
+  "dari": 36,
+  "sampai": 40
+ }
+]

@@ -1,0 +1,73 @@
+# PROGRES Syarah Ihya 'Ulumiddin
+
+<!-- OTOMATIS:MULAI -->
+_Diperbarui build.py, 2026-11-28 10:59 WIB_
+
+- Unit berterjemah: **4 / 1221** · bersyarah: **4**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 30
+- File syarah unit: K01: 3 unit, K02: 1 unit
+<!-- OTOMATIS:SELESAI -->
+
+## Langkah berikutnya
+
+1. **Review sampel oleh Udox**: buka `dist/Ihya-01-Rub-al-Ibadat-1.html` (memuat 4 unit sampel: `01-002`, `01-003`, `01-007`, `02-003` serta `01/kitab.json` dan `02/kitab.json`) untuk menilai warna Marun *Jildah* Turats, harakat sebagian (Opsi B), kedalaman syarah, SVG, takhrij, dan kotak kutipan Ithaf.
+2. Sesudah sampel disetujui: kunci `PANDUAN.md` (ubah status DRAF → TERKUNCI, catat keputusan warna/harakat/8 jilid), kalibrasi `AMBANG` di `cek_mutu.py` bila perlu, lalu lanjut garap berurutan (mulai Kitab 0 & Kitab 1).
+3. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan (lihat Catatan sumber; sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
+
+## Keputusan yang sudah diambil
+
+- 2026-11-27: Struktur proyek mengikuti Riyadh (kerangka → `ambil.py` → syarah per file → `cek_mutu.py` → `build.py`), dikerjakan lokal di `c:\DATA\ihya`.
+- 2026-11-27: **Tanpa tier A/B/C.** Kedalaman proporsional terhadap panjang matan dan ditentukan jenis bayan (fadhilah / hakikat / fiqh / kisah).
+- 2026-11-27: Unit kerja = bayan/fasal; bayan panjang dipecah otomatis (target ±4.000 huruf). Satu file JSON per unit.
+- 2026-11-27: Takhrij al-'Iraqi tampil inline dengan label derajat. Semua label wajib diperiksa (`dk`) saat unit digarap.
+- 2026-11-27: Syarah induk Ithaf as-Sadah al-Muttaqin; kotak kutipan Arab hanya dari Ithaf.
+- 2026-11-28: **Ithaf Jilid 1** terkonfirmasi tidak ada di `sumber/ithaf.txt` (catatan resmi tim Syamilah di baris 8); Kitab 0–1 dikerjakan tanpa kotak kutipan Arab Ithaf, mulai Kitab 2–40 penuh dengan Ithaf.
+- 2026-11-28: **Tema warna** diganti ke **Marun *Jildah* Turats + Emas Tua** (`--accent:#7A283B`, `--gold:#8C5E14`, `--bad:#B84420`, `--good:#2A6A46`, `--q:#1F5A58`, beserta padanan mode gelap) di `style.css`.
+- 2026-11-28: **Harakat matan (`mt`) = Opsi B (sebagian)**: ayat Al-Qur'an, hadits Nabi, syair, dan atsar salaf diberi harakat; prosa ulasan al-Ghazali tetap gundul (penanda `<sup class="fn">` dan `<span class="q">` dijaga persis sama).
+- 2026-11-28: **Pembagian jilid = 8 jilid HTML** (2 jilid per *Rubu'*) di `jilid.json`: J1 (K0–4), J2 (K5–10), J3 (K11–15), J4 (K16–20), J5 (K21–25), J6 (K26–30), J7 (K31–35), J8 (K36–40). Estimasi ukuran penuh 2,9–5,2 MB/jilid (aman di bawah batas 10 MB Kitabuna).
+- 2026-11-28: **Takhrij hadits pindah ke popup modal** (`<dialog id="fnDlg">`) saat angka kecil `<sup class="fn">` diketuk; bagian daftar takhrij dan catatan takhrij (`tk`) tidak lagi tampil di badan halaman, serta kewajiban `dk`/`tk` dihapus dari `cek_mutu.py` agar proyek fokus pada matan, terjemah, dan syarah.
+- 2026-11-28: **Tampilan Matan–Terjemah bergantian per paragraf** (Arab → Terjemah → Arab → Terjemah) dengan syarat `cek_mutu.py` jumlah `<p>` di `tr` sama dengan `mt` (1-ke-1), dan paragraf panjang dipecah di `mt`+`tr` agar nyaman dibaca. Filter `Teks Arab` / `Terjemah` otomatis menyatukan kembali teks saat salah satunya dimatikan.
+
+## Istilah baku
+
+Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
+
+| Arab | Baku dalam terjemah | Catatan |
+|---|---|---|
+| عِلْمُ الْمُعَامَلَةِ | ilmu mu'amalah | Ilmu perilaku lahir dan batin yang wajib diamalkan (bukan sekadar fiqh dagang) |
+| عِلْمُ الْمُكَاشَفَةِ | ilmu mukasyafah | Ilmu penyingkapan hakikat batin (puncak suluk, bukan fardhu 'ain) |
+| فَرْضُ عَيْنٍ / كِفَايَةٍ | fardhu 'ain / fardhu kifayah | Kewajiban individual / kolektif |
+| التَّدْرِيجُ | pentahapan (*tadrij*) | Metode bertahap dalam belajar dan menanamkan akidah |
+| الْعَوَارِضُ | keadaan yang menyusul (*'awaridh*) | Kondisi hidup yang memicu kewajiban belajar baru |
+| التَّلْقِينُ / التَّقْلِيدُ | *talqin* / *taqlid* | Pengajaran lisan langsung / menerima keyakinan tanpa dalil kalam |
+| الْمُجَاهَدَةُ / الرِّيَاضَةُ | *mujahadah* / *riyadhah* | Perjuangan menundukkan nafsu / latihan jiwa |
+| الْخَشْيَةُ | *khasyyah* | Rasa takut yang disertai takzim karena mengenal keagungan Allah |
+| الْقِسْطُ / الِاسْتِنْبَاطُ | keadilan / *istinbath* | Istinbath = menggali hukum dari nash |
+
+## Tokoh yang sudah diprofilkan
+
+Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU".
+
+| Tokoh | Unit |
+|---|---|
+| Fath al-Maushili | 01-003 (konteks ucapan nutrisi hati) |
+| Abu Thalib al-Makki | 01-007 (pengarang *Qut al-Qulub*) |
+| Hafsh al-Fard | 02-003 (tokoh kalam Mu'tazilah, latar kecaman Imam asy-Syafi'i) |
+
+## Catatan sumber
+
+- **Matan + takhrij:** OpenITI `0505Ghazali.IhyaCulumDin.JK000001` (takhrij al-'Iraqi inline, dipisah tanda `+`). **Judul bab/bayan:** OpenITI `…Shamela0009472` (Dar al-Ma'rifah). Keduanya cetakan yang sama (penanda halaman V01P001–V04P547 identik). 659/659 judul (40 kitab + 619 bab/bayan) berhasil dicocokkan.
+- **Takhrij:** 4.528 segmen. 396 dipotong otomatis karena ikut menelan matan. 20 dipotong manual lewat `sumber/koreksi.json` (2026-11-27). 2 sisa di `laporan-parse.txt` (04-026 no. 10, 40-046 no. 3) sudah diperiksa: memang takhrij panjang yang sah.
+- **Judul yang tidak ada di Syamilah:** "بيان كلام القبر للميت" (Kitab 40, unit 40-036) tampil sebagai teks biasa di matan karena halaman itu bolong di versi Syamilah.
+- **Tebakan derajat** (sebelum diperiksa): sh 1.629 · df 970 · tq 669 · rj 559 · hs 487 · la 170 · mq 35 · mw 9. Tebakan saja; `dk` wajib.
+- **Ithaf:** OpenITI `1205MurtadaZabidi.IthafSada.ShamAY0035035` (cet. 1414 H, 10 jilid).
+  - **Jilid 1 tidak ada** (mukadimah az-Zabidi + syarah khutbah + Kitab al-'Ilm). File dimulai dari jilid 2 = Kitab Qawa'id al-'Aqa'id.
+  - Nomor halaman direkonstruksi: di tiap jilid penanda Syamilah berganti ke V02/V03 sesudah halaman 500, jadi halaman = 500 × urutan + p. Perlu dicek sampel ke cetakan.
+  - 1.154 dari 1.160 unit (Kitab 2–40) terpetakan otomatis. Tidak terpetakan: 03-006, 03-009, 07-007, 09-017, 18-005, 18-006 (rentangnya menumpang unit sebelumnya; cari manual).
+  - Banyak salah ketik (huruf/hamzah hilang). Jilid 9 hampir tidak memakai kurung untuk matan.
+- **Penjaga unit:** `parse.py` menolak menulis `data.json` bila unit yang sudah punya file syarah bergeser (bandingkan cuplikan awal + jumlah takhrij). `--paksa` hanya bila Udox setuju.
+
+## Log chat
+
+- 2026-11-27: Pembuatan alat (bukan sampel). Sumber OpenITI diambil; `parse.py`, `index_ithaf.py`, `koreksi.json`, `ambil.py`, `cek_mutu.py`, `build.py`, `template.html`, `style.css`, `jilid.json`, PANDUAN (draf), AGENTS, skill `syarah-ihya`. Uji alat memakai file sementara di luar folder proyek (tidak disimpan).
+- 2026-11-28: Konfirmasi Ithaf jilid 1 kosong di sumber; terapkan tema Marun *Jildah* Turats di `style.css`, ubah `jilid.json` ke 8 jilid (2 per Rubu'), susun sampel pertama 4 unit (`01-002`, `01-003`, `01-007`, `02-003`) + `01/kitab.json` & `02/kitab.json` dengan harakat Opsi B dan 2 kutipan Ithaf terverifikasi (`cek_mutu.py` 0 issues); terapkan masukan Udox: takhrij pindah ke popup `<dialog>` (hapus kewajiban `dk`/`tk` di `cek_mutu.py`) dan pasangan paragraf Arab–Terjemah bergantian (dengan pemecahan paragraf panjang 1-ke-1); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (1,40 MB).
