@@ -1,24 +1,24 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 06:20 WIB_
+_Diperbarui build.py, 2026-11-29 06:37 WIB_
 
-- Unit berterjemah: **251 / 1221** · bersyarah: **251**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1154
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit
+- Unit berterjemah: **272 / 1221** · bersyarah: **272**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1288
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
 
 1. **Jilid 1 (*Rub' al-'Ibadat* I: Kitab 0–4) SELESAI 100%** (152/152 bahasan, 5 `kitab.json`, 647 takhrij diaudit, 205 kutipan *Ithaf*, 121 SVG, 0 issues `--lengkap`, `dist/Ihya-01-Rub-al-Ibadat-1.html` 5,39 MB).
-2. **Lanjut Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10, total 120 bahasan)**:
-   - ~~Kitab 5 (*Asrar az-Zakah*, 20 bahasan)~~ — **SELESAI 100%** (20/20 bahasan, 65 takhrij diaudit, 51 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - ~~Kitab 6 (*Asrar ash-Shaum*, 6 bahasan)~~ — **SELESAI 100%** (6/6 bahasan, 40 takhrij diaudit, 20 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - ~~Kitab 7 (*Asrar al-Hajj*, 25 bahasan)~~ — **SELESAI 100%** (25/25 bahasan termasuk `07-007`, 97 takhrij diaudit, 73 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - ~~Kitab 8 (*Adab Tilawat al-Qur'an*, 16 bahasan)~~ — **SELESAI 100%** (16/16 bahasan, 62 takhrij diaudit, 46 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - ~~Kitab 9 (*al-Adzkar wad-Da'awat*, 32 bahasan)~~ — **SELESAI 100%** (32/32 bahasan termasuk `09-017`, 243 takhrij diaudit, 71 kutipan *Ithaf*, 0 issues `--lengkap`)
-   - Kitab 10 (*Tartib al-Awrad*, 21 bahasan) — **sedang dikerjakan**
-3. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
+2. **Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10) SELESAI 100%** (120/120 bahasan, 6 `kitab.json`, 641 takhrij diaudit, 322 kutipan *Ithaf*, 97 SVG, 0 issues `--lengkap` & lintas-kitab, `dist/Ihya-02-Rub-al-Ibadat-2.html` **4,46 MB**). Seluruh *Rub' al-'Ibadat* (Kitab 0–10: 272 bahasan) tuntas 100%!
+3. **Lanjut Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15, total 153 bahasan)**:
+   - Kitab 11 (*Adab al-Akl*, 12 bahasan)
+   - Kitab 12 (*Adab an-Nikah*, 24 bahasan)
+   - Kitab 13 (*Adab al-Kasb wal-Ma'asy*, 23 bahasan)
+   - Kitab 14 (*al-Halal wal-Haram*, 53 bahasan)
+   - Kitab 15 (*Adab al-Ulfah wal-Ukhuwwah*, 41 bahasan)
+4. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
 
@@ -62,6 +62,9 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | التَّفْسِيرُ بِالرَّأْيِ | menafsirkan Al-Qur'an dengan akal semata (*tafsir bi ar-ra'yi*) | Penafsiran tanpa bimbingan riwayat/kaidah ilmu atau dipaksakan mengikuti hawa nafsu |
 | الْأُنْسُ | rasa akrab dan tenteram bersama Allah (*uns*) | Buah dzikir yang mendalam sehingga hati merasa betah bersama Allah melebihi makhluk |
 | الِاسْتِعَاذَةُ | permohonan perlindungan kepada Allah (*isti'adzah*) | Meminta penjagaan Allah dari keburukan lahir, batin, dan fitnah kehidupan |
+| الْأَوْرَادُ | wirid-wirid harian (*awrad*) | Jadwal amalan ibadah yang dibagi tertib pada blok-blok waktu siang dan malam |
+| التَّغْلِيسُ | menyegerakan Subuh di awal waktu (*taghlis*) | Melaksanakan shalat Subuh saat langit fajar masih agak gelap |
+| الْقَيْلُولَةُ | tidur siang sejenak (*qailulah*) | Istirahat singkat menjelang atau sesudah Zuhur untuk membantu bangun malam |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -99,3 +102,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 7 (*Kitab Rahasia Haji*, 25/25) selesai 100%** termasuk `07-007` dengan 73 kutipan Arab *Ithaf* terverifikasi dan 97 takhrij diaudit; lulus `cek_mutu.py 7 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (2,50 MB) & push checkpoint ke GitHub. Lanjut Kitab 8.
 - 2026-11-29: **Kitab 8 (*Kitab Adab Membaca Al-Qur'an*, 16/16) selesai 100%** dengan 46 kutipan Arab *Ithaf* terverifikasi dan 62 takhrij diaudit; lulus `cek_mutu.py 8 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (3,03 MB) & push checkpoint ke GitHub. Lanjut Kitab 9.
 - 2026-11-29: **Kitab 9 (*Kitab Dzikir dan Doa*, 32/32) selesai 100%** termasuk `09-017` dengan 71 kutipan Arab *Ithaf* terverifikasi dan 243 takhrij diaudit; lulus `cek_mutu.py 9 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (3,83 MB) & push checkpoint ke GitHub. Lanjut Kitab 10 (penutup Jilid 2).
+- 2026-11-29: **JILID 2 SELESAI 100% (Kitab 5–10: 120/120 bahasan; seluruh *Rub' al-'Ibadat* K0–K10: 272/272 bahasan tuntas)** — Kitab 10 (*Kitab Tertib Wirid dan Menghidupkan Malam*, 21/21, 134 takhrij, 61 kutipan *Ithaf*, 21 SVG) tuntas; audit penuh `cek_mutu.py 5..10 --lengkap` & lintas-kitab `05-001..10-021` = **0 issues**, 641 takhrij diaudit, 322 kutipan *Ithaf* terverifikasi, 97 SVG, 0 temuan gaya bahasa/jargon/unit; build final `dist/Ihya-02-Rub-al-Ibadat-2.html` (**4,46 MB**) & push ke GitHub. Siap lanjut Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15).
