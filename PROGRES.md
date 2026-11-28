@@ -1,17 +1,16 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-28 19:03 WIB_
+_Diperbarui build.py, 2026-11-28 19:53 WIB_
 
-- Unit berterjemah: **62 / 1221** · bersyarah: **62**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 210
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 1 unit
+- Unit berterjemah: **86 / 1221** · bersyarah: **86**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 277
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
 
-1. **Lanjut Jilid 1 (Kitab 0 & Kitab 1 sudah 100% tuntas & lulus `--lengkap`)**:
-   - **Kitab 2 (Kitab Pokok-Pokok Akidah)**: sisa 24 bahasan (`02-001`–`02-002`, `02-004`–`02-025`, dengan nukilan *Ithaf*).
+1. **Lanjut Jilid 1 (Kitab 0, Kitab 1, dan Kitab 2 sudah 100% tuntas & lulus `--lengkap`)**:
    - **Kitab 3 (Kitab Rahasia Bersuci)**: 18 bahasan (`03-001`–`03-018`, dengan nukilan *Ithaf*; `03-006` & `03-009` cari manual).
    - **Kitab 4 (Kitab Rahasia Shalat)**: 48 bahasan (`04-001`–`04-048`, dengan nukilan *Ithaf*).
 2. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
@@ -74,3 +73,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 
 - 2026-11-27: Pembuatan alat (bukan sampel). Sumber OpenITI diambil; `parse.py`, `index_ithaf.py`, `koreksi.json`, `ambil.py`, `cek_mutu.py`, `build.py`, `template.html`, `style.css`, `jilid.json`, PANDUAN (draf), AGENTS, skill `syarah-ihya`. Uji alat memakai file sementara di luar folder proyek (tidak disimpan).
 - 2026-11-28: **Kitab 0 (2/2) & Kitab 1 (59/59) selesai 100%** + `kitab.json` untuk K0, K3, K4; seluruh 61 bahasan lulus `cek_mutu.py --lengkap` (0 issues, 210 takhrij diaudit, 0 temuan gaya bahasa/jargon/unit); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (2,97 MB) & push checkpoint ke GitHub. Lanjut Kitab 2.
+- 2026-11-28: **Kitab 2 (Pokok-Pokok Akidah, 25/25) selesai 100%** dengan 54 kutipan Arab *Ithaf* terverifikasi; lulus `cek_mutu.py 2 --lengkap` (0 issues, total 86 bahasan & 277 takhrij diaudit, 0 temuan gaya bahasa); build `dist/Ihya-01-Rub-al-Ibadat-1.html` (3,65 MB) & push checkpoint ke GitHub. Lanjut Kitab 3.
