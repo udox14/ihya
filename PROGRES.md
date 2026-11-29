@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 22:41 WIB_
+_Diperbarui build.py, 2026-11-30 04:33 WIB_
 
-- Unit berterjemah: **776 / 1221** · bersyarah: **776**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3426
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit
+- Unit berterjemah: **807 / 1221** · bersyarah: **807**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3527
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -19,8 +19,8 @@ _Diperbarui build.py, 2026-11-29 22:41 WIB_
    - Kitab 26 (*Dzamm ad-Dunya*, 20/20 bahasan) — **SELESAI 100%**
    - Kitab 27 (*Dzamm al-Bukhl wa Hubb al-Mal*, 28/28 bahasan) — **SELESAI 100%**
    - Kitab 28 (*Dzamm al-Jah war-Riya'*, 48/48 bahasan) — **SELESAI 100%**
-   - Kitab 29 (*Dzamm al-Kibr wal-'Ujb*, 31 bahasan) — *berikutnya*
-   - Kitab 30 (*Dzamm al-Ghurur*, 26 bahasan)
+   - Kitab 29 (*Dzamm al-Kibr wal-'Ujb*, 31/31 bahasan) — **SELESAI 100%**
+   - Kitab 30 (*Dzamm al-Ghurur*, 26 bahasan) — *penutup Jilid 6*
 7. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -149,6 +149,10 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الرِّيَاءُ / السُّمْعَةُ / الشِّرْكُ الْأَصْغَرُ | *riya'* / *sum'ah* / syirik kecil (*asy-syirk al-ashghar*) | Mencari tempat di hati makhluk lewat penampakan atau pemberitaan amal ibadah, dari yang terang-terangan hingga sehalus langkah semut (*dabib an-naml*) |
 | مَحَلُّ الْقُدْوَةِ / مِحَكُّ الْإِخْلَاصِ | kedudukan panutan (*mahall al-qudwah*) / batu uji keikhlasan (*mihakk*) | Syarat menampakkan ibadah demi teladan serta ujian batin apakah hati tetap rela bila orang lain yang diteladani |
 | هَتْكُ السِّتْرِ / الْقَنَاعَةُ بِعِلْمِ اللَّهِ | penyingkapan tirai aib (*hatk as-sitr*) / merasa cukup dengan pengetahuan Allah | Alasan syar'i menyembunyikan dosa (bukan *riya'*) serta obat batin merasa lega karena Allah Maha Mengetahui setiap amal |
+| الْكِبْرُ / التَّكَبُّرُ / بَطَرُ الْحَقِّ وَغَمْطُ النَّاسِ | sombong batin (*kibr*) / perilaku angkuh (*takabbur*) / menolak kebenaran dan meremehkan manusia | Sifat congkak merasa lebih tinggi daripada orang lain versus buah lahirnya, serta dua unsur pokok definisi nabawi atas kesombongan |
+| التَّوَاضُعُ / الضَّعَةُ وَالتَّمَلُّقُ | rendah hati (*tawadhu'*) / merendahkan diri secara hina (*dha'ah*) dan menjilat (*tamalluq*) | Titik tengah keluhuran akhlak menempatkan setiap orang secara adil tanpa sombong dan tanpa mengorbankan martabat agama |
+| الْعُجْبُ / الْإِدْلَالُ | bangga diri (*'ujb*) / merasa berjasa kepada Allah (*idlal*) | Mengagumi nikmat atau amal sendiri sembari lupa menyandarkannya kepada Allah hingga merasa berhak menuntut balasan |
+| خَطَرُ الْخَاتِمَةِ / الْإِشْفَاقُ | bahaya akhir hayat (*khatimah*) / rasa gentar penuh kehati-hatian (*isyfaq*) | Kesadaran bahwa nasib penutup usia masih rahasia Allah sehingga menjaga orang alim dan ahli ibadah tetap rendah hati |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -205,3 +209,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 26 (*Kitab Celaan terhadap Dunia / Dzamm ad-Dunya*, 20/20) selesai 100%** dengan 52 kutipan Arab *Ithaf* terverifikasi, 51 takhrij diaudit, dan 20 SVG; lulus `cek_mutu.py 26 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-06-Rub-al-Muhlikat-2.html` (1,88 MB) & push checkpoint ke GitHub. Lanjut Kitab 27.
 - 2026-11-29: **Kitab 27 (*Kitab Celaan Kikir dan Cinta Harta / Dzamm al-Bukhl wa Hubb al-Mal*, 28/28) selesai 100%** dengan 71 kutipan Arab *Ithaf* terverifikasi, 118 takhrij diaudit, dan 28 SVG; lulus `cek_mutu.py 27 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-06-Rub-al-Muhlikat-2.html` (2,73 MB) & push checkpoint ke GitHub. Lanjut Kitab 28.
 - 2026-11-29: **Kitab 28 (*Kitab Celaan Cinta Kedudukan dan Riya / Dzamm al-Jah war-Riya'*, 48/48) selesai 100%** dengan 112 kutipan Arab *Ithaf* terverifikasi, 82 takhrij diaudit, dan 48 SVG; lulus `cek_mutu.py 28 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-06-Rub-al-Muhlikat-2.html` (4,08 MB) & push checkpoint ke GitHub. Lanjut Kitab 29.
+- 2026-11-30: **Kitab 29 (*Kitab Celaan Sombong dan Ujub / Dzamm al-Kibr wal-'Ujb*, 31/31) selesai 100%** dengan 79 kutipan Arab *Ithaf* terverifikasi, 101 takhrij diaudit, dan 31 SVG; lulus `cek_mutu.py 29 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-06-Rub-al-Muhlikat-2.html` (4,99 MB) & push checkpoint ke GitHub. Lanjut Kitab 30 (penutup Jilid 6).
