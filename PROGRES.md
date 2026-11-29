@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 07:57 WIB_
+_Diperbarui build.py, 2026-11-29 08:48 WIB_
 
-- Unit berterjemah: **331 / 1221** · bersyarah: **331**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1634
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit
+- Unit berterjemah: **384 / 1221** · bersyarah: **384**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1738
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -16,8 +16,8 @@ _Diperbarui build.py, 2026-11-29 07:57 WIB_
    - ~~Kitab 11 (*Adab al-Akl*, 12 bahasan)~~ ✅ SELESAI (12/12, 81 takhrij, 34 kutipan *Ithaf*, 12 SVG)
    - ~~Kitab 12 (*Adab an-Nikah*, 24 bahasan)~~ ✅ SELESAI (24/24, 195 takhrij, 69 kutipan *Ithaf*, 24 SVG)
    - ~~Kitab 13 (*Adab al-Kasb wal-Ma'asy*, 23 bahasan)~~ ✅ SELESAI (23/23, 70 takhrij, 58 kutipan *Ithaf*, 23 SVG)
-   - Kitab 14 (*al-Halal wal-Haram*, 53 bahasan) — lanjut berikutnya
-   - Kitab 15 (*Adab al-Ulfah wal-Ukhuwwah*, 41 bahasan)
+   - ~~Kitab 14 (*al-Halal wal-Haram*, 53 bahasan)~~ ✅ SELESAI (53/53, 104 takhrij, 130 kutipan *Ithaf*, 53 SVG)
+   - Kitab 15 (*Adab al-Ulfah wal-Ukhuwwah*, 41 bahasan) — penutup Jilid 3, sedang berjalan
 4. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -82,6 +82,11 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | التَّطْفِيفُ | kecurangan takaran dan timbangan (*tathfif*) | Mengurangi hak orang lain saat menimbang/menakar dan menuntut penuh saat menerima |
 | النَّجَشُ | penawaran palsu pemancing harga (*najasy*) | Menaikkan tawaran harga tanpa niat membeli demi menipu calon pembeli lain |
 | الْمُسْتَرْسِلُ | pembeli polos (*mustarsil*) | Pembeli yang tidak mengetahui harga pasar lalu menyerahkan sepenuhnya pada kejujuran penjual |
+| الْوَرَعُ | sikap hati-hati menjaga agama (*wara'*) | Empat tangga kehati-hatian: *wara' al-'udul*, *wara' ash-shalihin*, *wara' al-muttaqin*, dan *wara' ash-shiddiqin* |
+| الِاسْتِصْحَابُ | memberlakukan hukum asal (*istishhab*) | Tetap berpegang pada status hukum asal (halal atau haram) sampai ada dalil atau tanda kuat yang mengubahnya |
+| التَّحَرِّي | meneliti dengan saksama (*taharri*) | Upaya jujur memperkirakan dan mencari kebenaran saat menghadapi harta bercampur atau samar |
+| السُّحْتُ | harta haram yang keji (*suht*) | Harta yang diperoleh dari jalur keji seperti suap, perampasan, dan pengkhianatan amanah |
+| الْمُدَاهَنَةُ | sikap lunak mengorbankan agama (*mudahanah*) | Mendiamkan kemungkaran atau menjilat penguasa demi kepentingan duniawi, berbeda dari *mudarah* yang menjaga maslahat agama |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -123,3 +128,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 11 (*Kitab Adab Makan*, 12/12) selesai 100%** dengan 34 kutipan Arab *Ithaf* terverifikasi, 81 takhrij diaudit, dan 12 SVG; lulus `cek_mutu.py 11 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (1,75 MB) & push checkpoint ke GitHub. Lanjut Kitab 12.
 - 2026-11-29: **Kitab 12 (*Kitab Adab Nikah*, 24/24) selesai 100%** dengan 69 kutipan Arab *Ithaf* terverifikasi, 195 takhrij diaudit, dan 24 SVG; lulus `cek_mutu.py 12 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (2,58 MB) & push checkpoint ke GitHub. Lanjut Kitab 13.
 - 2026-11-29: **Kitab 13 (*Kitab Adab Mencari Nafkah dan Penghidupan*, 23/23) selesai 100%** dengan 58 kutipan Arab *Ithaf* terverifikasi, 70 takhrij diaudit, dan 23 SVG; lulus `cek_mutu.py 13 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (3,30 MB) & push checkpoint ke GitHub. Lanjut Kitab 14.
+- 2026-11-29: **Kitab 14 (*Kitab Halal dan Haram*, 53/53) selesai 100%** dengan 130 kutipan Arab *Ithaf* terverifikasi, 104 takhrij diaudit, dan 53 SVG; lulus `cek_mutu.py 14 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (4,93 MB) & push checkpoint ke GitHub. Lanjut Kitab 15 (penutup Jilid 3).
