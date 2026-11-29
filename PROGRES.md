@@ -1,24 +1,25 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 08:48 WIB_
+_Diperbarui build.py, 2026-11-29 09:52 WIB_
 
-- Unit berterjemah: **384 / 1221** · bersyarah: **384**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1738
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit
+- Unit berterjemah: **425 / 1221** · bersyarah: **425**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 2064
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
 
 1. **Jilid 1 (*Rub' al-'Ibadat* I: Kitab 0–4) SELESAI 100%** (152/152 bahasan, 5 `kitab.json`, 647 takhrij diaudit, 205 kutipan *Ithaf*, 121 SVG, 0 issues `--lengkap`, `dist/Ihya-01-Rub-al-Ibadat-1.html` 5,39 MB).
 2. **Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10) SELESAI 100%** (120/120 bahasan, 6 `kitab.json`, 641 takhrij diaudit, 322 kutipan *Ithaf*, 97 SVG, 0 issues `--lengkap` & lintas-kitab, `dist/Ihya-02-Rub-al-Ibadat-2.html` **4,46 MB**). Seluruh *Rub' al-'Ibadat* (Kitab 0–10: 272 bahasan) tuntas 100%!
-3. **Sedang berjalan — Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15, total 153 bahasan)**:
-   - ~~Kitab 11 (*Adab al-Akl*, 12 bahasan)~~ ✅ SELESAI (12/12, 81 takhrij, 34 kutipan *Ithaf*, 12 SVG)
-   - ~~Kitab 12 (*Adab an-Nikah*, 24 bahasan)~~ ✅ SELESAI (24/24, 195 takhrij, 69 kutipan *Ithaf*, 24 SVG)
-   - ~~Kitab 13 (*Adab al-Kasb wal-Ma'asy*, 23 bahasan)~~ ✅ SELESAI (23/23, 70 takhrij, 58 kutipan *Ithaf*, 23 SVG)
-   - ~~Kitab 14 (*al-Halal wal-Haram*, 53 bahasan)~~ ✅ SELESAI (53/53, 104 takhrij, 130 kutipan *Ithaf*, 53 SVG)
-   - Kitab 15 (*Adab al-Ulfah wal-Ukhuwwah*, 41 bahasan) — penutup Jilid 3, sedang berjalan
-4. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
+3. **Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15) SELESAI 100%** (153/153 bahasan, 5 `kitab.json`, 776 takhrij diaudit, 401 kutipan *Ithaf*, 153 SVG, 0 issues `--lengkap` & lintas-kitab `11-001..15-041`, `dist/Ihya-03-Rub-al-Adat-1.html` **6,26 MB**).
+4. **Lanjut Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20, total 118 bahasan)**:
+   - Kitab 16 (*Adab al-'Uzlah*, 22 bahasan)
+   - Kitab 17 (*Adab as-Safar*, 16 bahasan)
+   - Kitab 18 (*Adab as-Sama' wal-Wajd*, 26 bahasan; catatan: `18-005` & `18-006` cari manual di *Ithaf*)
+   - Kitab 19 (*al-Amr bil-Ma'ruf wan-Nahy 'anil-Munkar*, 39 bahasan)
+   - Kitab 20 (*Adab al-Ma'isyah wa Akhlaq an-Nubuwwah*, 15 bahasan)
+5. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
 
@@ -87,6 +88,12 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | التَّحَرِّي | meneliti dengan saksama (*taharri*) | Upaya jujur memperkirakan dan mencari kebenaran saat menghadapi harta bercampur atau samar |
 | السُّحْتُ | harta haram yang keji (*suht*) | Harta yang diperoleh dari jalur keji seperti suap, perampasan, dan pengkhianatan amanah |
 | الْمُدَاهَنَةُ | sikap lunak mengorbankan agama (*mudahanah*) | Mendiamkan kemungkaran atau menjilat penguasa demi kepentingan duniawi, berbeda dari *mudarah* yang menjaga maslahat agama |
+| الْأُلْفَةُ / الْأُخُوَّةُ | keakraban hati (*ulfah*) / persaudaraan (*ukhuwwah*) | Ikatan kasih sayang tulus karena Allah yang tumbuh dari akhlak mulia |
+| الْإِيثَارُ | mendahulukan saudara (*itsar*) | Tingkat tertinggi berbagi harta dan tenaga dengan mengutamakan kebutuhan saudara di atas diri sendiri |
+| التَّغَافُلُ | mengabaikan kekeliruan kecil (*taghaful*) | Sengaja melupakan khilaf ringan sahabat demi menjaga kelestarian persaudaraan |
+| الْمِرَاءُ | debat kusir (*mira'*) | Berdebat semata-mata untuk mengalahkan lawan bicara dan melampiaskan ego, bukan mencari kebenaran |
+| التَّشْمِيتُ | mendoakan orang bersin (*tasymit*) | Mengucapkan *yarhamukallah* kepada muslim yang bersin dan memuji Allah |
+| الْخِذْلَانُ | menelantarkan saudara (*khidzlan*) | Membiarkan saudara muslim dizalimi atau dijatuhkan kehormatannya padahal mampu membelanya |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -129,3 +136,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 12 (*Kitab Adab Nikah*, 24/24) selesai 100%** dengan 69 kutipan Arab *Ithaf* terverifikasi, 195 takhrij diaudit, dan 24 SVG; lulus `cek_mutu.py 12 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (2,58 MB) & push checkpoint ke GitHub. Lanjut Kitab 13.
 - 2026-11-29: **Kitab 13 (*Kitab Adab Mencari Nafkah dan Penghidupan*, 23/23) selesai 100%** dengan 58 kutipan Arab *Ithaf* terverifikasi, 70 takhrij diaudit, dan 23 SVG; lulus `cek_mutu.py 13 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (3,30 MB) & push checkpoint ke GitHub. Lanjut Kitab 14.
 - 2026-11-29: **Kitab 14 (*Kitab Halal dan Haram*, 53/53) selesai 100%** dengan 130 kutipan Arab *Ithaf* terverifikasi, 104 takhrij diaudit, dan 53 SVG; lulus `cek_mutu.py 14 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (4,93 MB) & push checkpoint ke GitHub. Lanjut Kitab 15 (penutup Jilid 3).
+- 2026-11-29: **JILID 3 SELESAI 100% (Kitab 11–15: 153/153 bahasan; total kumulatif K0–K15: 425/1.221 bahasan)** — Kitab 15 (*Kitab Adab Kasih Sayang, Persaudaraan, dan Pergaulan*, 41/41, 326 takhrij, 110 kutipan *Ithaf*, 41 SVG) tuntas; audit penuh `cek_mutu.py 15 --lengkap` & lintas-kitab `11-001..15-041` = **0 issues**, total Jilid 3: **776 takhrij diaudit**, **401 kutipan *Ithaf*** terverifikasi, **153 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-03-Rub-al-Adat-1.html` (**6,26 MB**) & push ke GitHub. Siap lanjut Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20).
