@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 14:34 WIB_
+_Diperbarui build.py, 2026-11-29 15:06 WIB_
 
-- Unit berterjemah: **615 / 1221** · bersyarah: **615**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 2796
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit
+- Unit berterjemah: **653 / 1221** · bersyarah: **653**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3063
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -18,8 +18,8 @@ _Diperbarui build.py, 2026-11-29 14:34 WIB_
    - Kitab 21 (*Syarh 'Aja'ib al-Qalb*, 32/32 bahasan) — **SELESAI** (108 takhrij, 95 kutipan *Ithaf*, 32 SVG, `dist/Ihya-05-Rub-al-Muhlikat-1.html` 2,18 MB)
    - Kitab 22 (*Riyadhat an-Nafs*, 21/21 bahasan) — **SELESAI** (62 takhrij, 58 kutipan *Ithaf*, 21 SVG, `dist/Ihya-05-Rub-al-Muhlikat-1.html` 2,82 MB)
    - Kitab 23 (*Kasr asy-Syahwatain*, 19/19 bahasan) — **SELESAI** (70 takhrij, 55 kutipan *Ithaf*, 19 SVG, `dist/Ihya-05-Rub-al-Muhlikat-1.html` 3,43 MB)
-   - Kitab 24 (*Afat al-Lisan*, 38 bahasan) — **sedang dikerjakan**
-   - Kitab 25 (*Dzamm al-Ghadhab wal-Hiqd wal-Hasad*, 27 bahasan)
+   - Kitab 24 (*Afat al-Lisan*, 38/38 bahasan) — **SELESAI** (267 takhrij, 99 kutipan *Ithaf*, 38 SVG, `dist/Ihya-05-Rub-al-Muhlikat-1.html` 4,54 MB)
+   - Kitab 25 (*Dzamm al-Ghadhab wal-Hiqd wal-Hasad*, 27 bahasan) — **sedang dikerjakan**
 6. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -127,6 +127,11 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْبِطْنَةُ / الْبَطَرُ | kekenyangan berlebihan (*bithnah*) / lupa daratan (*bathar*) | Pangkal penyakit perut yang mengeraskan hati dan melemahkan ketaatan |
 | الزُّهْدُ فِي الزُّهْدِ / الشَّهْوَةُ الْخَفِيَّةُ | menyembunyikan kesederhanaan (*zuhd fi az-zuhd*) / syahwat tersembunyi | Menjaga diri dari riya saat menyedikitkan makan agar tidak mencari pujian manusia |
 | الْعِشْقُ | mabuk cinta terlarang (*'isyq*) | Keterikatan hati berlebihan akibat membiarkan pandangan dan syahwat lepas kendali |
+| فُضُولُ الْكَلَامِ / الْخَوْضُ فِي الْبَاطِلِ | berlebih-lebihan dalam bicara (*fudhul al-kalam*) / tenggelam dalam kebatilan | Dua pangkal bahaya lisan berupa obrolan tak perlu dan bincang maksiat |
+| التَّقَعُّرُ / التَّشَدُّقُ | memaksakan gaya bahasa (*taqa''ur*) / berbicara pongah dibuat-buat (*tasyadduq*) | Gaya bertutur yang mengada-ada demi pamer kefasihan |
+| التَّوْرِيَةُ / الْمَعَارِيضُ | kiasan bermakna ganda (*tauriyah* / *ma'aridh*) | Ucapan jujur yang makna batinnya berbeda dari makna lahir, dipakai terbatas saat ada hajat syar'i |
+| الْغِيبَةُ / الْبُهْتَانُ / الِاسْتِحْلَالُ | *ghibah* / fitnah dusta (*buhtan*) / meminta kehalalan maaf (*istihlal*) | Membuka aib yang ada, mengada-ada aib yang tidak ada, serta syarat taubat dari ghibah |
+| النَّمِيمَةُ / السِّعَايَةُ / ذُو اللِّسَانَيْنِ | adu domba (*namimah*) / adu domba kepada penguasa (*si'ayah*) / orang bermuka dua | Tiga penyakit lisan yang merusak kepercayaan dan memecah belah masyarakat |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -178,3 +183,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 21 (*Kitab Keajaiban-Keajaiban Hati / Syarh 'Aja'ib al-Qalb*, 32/32) selesai 100%** dengan 95 kutipan Arab *Ithaf* terverifikasi, 108 takhrij diaudit, dan 32 SVG; lulus `cek_mutu.py 21 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-05-Rub-al-Muhlikat-1.html` (2,18 MB) & push checkpoint ke GitHub. Lanjut Kitab 22.
 - 2026-11-29: **Kitab 22 (*Kitab Latihan Jiwa dan Penyucian Akhlak / Riyadhat an-Nafs*, 21/21) selesai 100%** dengan 58 kutipan Arab *Ithaf* terverifikasi, 62 takhrij diaudit, dan 21 SVG; lulus `cek_mutu.py 22 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-05-Rub-al-Muhlikat-1.html` (2,82 MB) & push checkpoint ke GitHub. Lanjut Kitab 23.
 - 2026-11-29: **Kitab 23 (*Kitab Menundukkan Dua Syahwat / Kasr asy-Syahwatain*, 19/19) selesai 100%** dengan 55 kutipan Arab *Ithaf* terverifikasi, 70 takhrij diaudit, dan 19 SVG; lulus `cek_mutu.py 23 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-05-Rub-al-Muhlikat-1.html` (3,43 MB) & push checkpoint ke GitHub. Lanjut Kitab 24.
+- 2026-11-29: **Kitab 24 (*Kitab Bahaya-Bahaya Lisan / Afat al-Lisan*, 38/38) selesai 100%** dengan 99 kutipan Arab *Ithaf* terverifikasi, 267 takhrij diaudit, dan 38 SVG; lulus `cek_mutu.py 24 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-05-Rub-al-Muhlikat-1.html` (4,54 MB) & push checkpoint ke GitHub. Lanjut Kitab 25 (penutup Jilid 5).
