@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 07:01 WIB_
+_Diperbarui build.py, 2026-11-29 07:27 WIB_
 
-- Unit berterjemah: **284 / 1221** · bersyarah: **284**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1369
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit
+- Unit berterjemah: **308 / 1221** · bersyarah: **308**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 1564
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -14,8 +14,8 @@ _Diperbarui build.py, 2026-11-29 07:01 WIB_
 2. **Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10) SELESAI 100%** (120/120 bahasan, 6 `kitab.json`, 641 takhrij diaudit, 322 kutipan *Ithaf*, 97 SVG, 0 issues `--lengkap` & lintas-kitab, `dist/Ihya-02-Rub-al-Ibadat-2.html` **4,46 MB**). Seluruh *Rub' al-'Ibadat* (Kitab 0–10: 272 bahasan) tuntas 100%!
 3. **Sedang berjalan — Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15, total 153 bahasan)**:
    - ~~Kitab 11 (*Adab al-Akl*, 12 bahasan)~~ ✅ SELESAI (12/12, 81 takhrij, 34 kutipan *Ithaf*, 12 SVG)
-   - Kitab 12 (*Adab an-Nikah*, 24 bahasan) — lanjut berikutnya
-   - Kitab 13 (*Adab al-Kasb wal-Ma'asy*, 23 bahasan)
+   - ~~Kitab 12 (*Adab an-Nikah*, 24 bahasan)~~ ✅ SELESAI (24/24, 195 takhrij, 69 kutipan *Ithaf*, 24 SVG)
+   - Kitab 13 (*Adab al-Kasb wal-Ma'asy*, 23 bahasan) — lanjut berikutnya
    - Kitab 14 (*al-Halal wal-Haram*, 53 bahasan)
    - Kitab 15 (*Adab al-Ulfah wal-Ukhuwwah*, 41 bahasan)
 4. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
@@ -70,6 +70,12 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | السُّفْرَةُ | alas makan di lantai (*sufrah*) | Lembaran kulit atau kain yang dihamparkan sebagai alas makan bersama |
 | الْمُرُوءَةُ | keluhuran pekerti (*muru'ah*) | Akhlak terhormat dan kepatutan sikap yang menjaga martabat seorang muslim |
 | الزَّلَّةُ | sisa jamuan yang dibawa pulang (*az-zallah*) | Makanan sisa jamuan yang tidak boleh dibawa pulang tamu tanpa izin jelas tuan rumah |
+| الْبَاءَةُ | kemampuan menikah dan biayanya (*al-ba'ah*) | Kesiapan lahir batin dan nafkah untuk membangun rumah tangga |
+| الْغَيْرَةُ | kecemburuan menjaga kehormatan (*ghirah*) | Sikap melindungi kehormatan keluarga secara terukur tanpa prasangka buruk berlebihan |
+| الْعَزْلُ | senggama terputus (*'azl*) | Menumpahkan mani di luar rahim; dibahas perbedaan hukumnya dan lima niat pelakunya |
+| النُّشُوزُ | pembangkangan dari kewajiban (*nusyuz*) | Sikap melalaikan hak pasangan yang ditangani bertahap: nasihat, pisah ranjang, hingga musyawarah |
+| التَّحْنِيكُ | *tahnik* | Mengoleskan kurma lembut ke langit-langit mulut bayi baru lahir disertai doa |
+| الْإِحْدَادُ | berkabung (*ihdad*) | Menahan diri dari berhias dan wewangian bagi istri yang ditinggal wafat suami selama masa iddah |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -109,3 +115,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 9 (*Kitab Dzikir dan Doa*, 32/32) selesai 100%** termasuk `09-017` dengan 71 kutipan Arab *Ithaf* terverifikasi dan 243 takhrij diaudit; lulus `cek_mutu.py 9 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-02-Rub-al-Ibadat-2.html` (3,83 MB) & push checkpoint ke GitHub. Lanjut Kitab 10 (penutup Jilid 2).
 - 2026-11-29: **JILID 2 SELESAI 100% (Kitab 5–10: 120/120 bahasan; seluruh *Rub' al-'Ibadat* K0–K10: 272/272 bahasan tuntas)** — Kitab 10 (*Kitab Tertib Wirid dan Menghidupkan Malam*, 21/21, 134 takhrij, 61 kutipan *Ithaf*, 21 SVG) tuntas; audit penuh `cek_mutu.py 5..10 --lengkap` & lintas-kitab `05-001..10-021` = **0 issues**, 641 takhrij diaudit, 322 kutipan *Ithaf* terverifikasi, 97 SVG, 0 temuan gaya bahasa/jargon/unit; build final `dist/Ihya-02-Rub-al-Ibadat-2.html` (**4,46 MB**) & push ke GitHub. Siap lanjut Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15).
 - 2026-11-29: **Kitab 11 (*Kitab Adab Makan*, 12/12) selesai 100%** dengan 34 kutipan Arab *Ithaf* terverifikasi, 81 takhrij diaudit, dan 12 SVG; lulus `cek_mutu.py 11 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (1,75 MB) & push checkpoint ke GitHub. Lanjut Kitab 12.
+- 2026-11-29: **Kitab 12 (*Kitab Adab Nikah*, 24/24) selesai 100%** dengan 69 kutipan Arab *Ithaf* terverifikasi, 195 takhrij diaudit, dan 24 SVG; lulus `cek_mutu.py 12 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (2,58 MB) & push checkpoint ke GitHub. Lanjut Kitab 13.
