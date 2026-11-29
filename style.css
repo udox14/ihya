@@ -404,8 +404,6 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
 .secgrid.babs a{align-items:center;gap:12px;padding:12px 14px;height:auto;min-width:0}
 .secgrid.babs .tar{font-size:18.5px}
 .secgrid .cnt{flex:none;font-family:var(--f-ui);font-size:12px;font-weight:600;color:var(--ink-3);background:var(--surface-2);padding:2px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
-.stat{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.stat span{font-family:var(--f-ui);font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--surface-2);color:var(--ink-2)}
 .hide-tk .p-tk,.hide-ta .p-ta{display:none}
 .hit small.ar{font-family:var(--f-ar);font-size:15px;direction:rtl;text-align:right;line-height:1.7}
 @media (max-width:600px){

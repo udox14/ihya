@@ -217,9 +217,7 @@ function render(i,push){
   const x=UNITS[cur],k=KITAB[x.k];let h='',crumb='';curFnMap={};
   const r=rubuOf(k);
   if(x.t==='k'){
-    const done=k.u.filter(hasSyarah).length;
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id):'Muqaddimah'}</p><p class="babttl" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(k.id)}</h1>`+
-      `<div class="stat"><span>${k.u.length} bahasan</span><span>${k.heads.length} bab &amp; pasal</span><span>${done} sudah dibahas</span></div>`+
       (k.intro?pr('p-ex','Pengantar Kitab',k.intro):`<div class="pending">${clock}<div><b>Pengantar kitab menyusul.</b> Kedudukan kitab ini dalam susunan Ihya, peta isi, dan pokok-pokok bahasannya akan ditambahkan bersama penjelasan.</div></div>`)+
       `<section class="part"><h2 class="part-h">Isi kitab</h2><ul class="secgrid babs heads">`+
       (()=>{let s='';const by={};k.u.forEach(u=>{const hh=u.hp==null?'x':u.hp;(by[hh]=by[hh]||[]).push(u);});

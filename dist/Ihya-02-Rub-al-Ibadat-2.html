@@ -409,8 +409,6 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
 .secgrid.babs a{align-items:center;gap:12px;padding:12px 14px;height:auto;min-width:0}
 .secgrid.babs .tar{font-size:18.5px}
 .secgrid .cnt{flex:none;font-family:var(--f-ui);font-size:12px;font-weight:600;color:var(--ink-3);background:var(--surface-2);padding:2px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
-.stat{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.stat span{font-family:var(--f-ui);font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--surface-2);color:var(--ink-2)}
 .hide-tk .p-tk,.hide-ta .p-ta{display:none}
 .hit small.ar{font-family:var(--f-ar);font-size:15px;direction:rtl;text-align:right;line-height:1.7}
 @media (max-width:600px){
@@ -738,9 +736,7 @@ function render(i,push){
   const x=UNITS[cur],k=KITAB[x.k];let h='',crumb='';curFnMap={};
   const r=rubuOf(k);
   if(x.t==='k'){
-    const done=k.u.filter(hasSyarah).length;
     h=`<article class="page"><p class="eyebrow">${r?esc(r.id):'Muqaddimah'}</p><p class="babttl" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(k.id)}</h1>`+
-      `<div class="stat"><span>${k.u.length} bahasan</span><span>${k.heads.length} bab &amp; pasal</span><span>${done} sudah dibahas</span></div>`+
       (k.intro?pr('p-ex','Pengantar Kitab',k.intro):`<div class="pending">${clock}<div><b>Pengantar kitab menyusul.</b> Kedudukan kitab ini dalam susunan Ihya, peta isi, dan pokok-pokok bahasannya akan ditambahkan bersama penjelasan.</div></div>`)+
       `<section class="part"><h2 class="part-h">Isi kitab</h2><ul class="secgrid babs heads">`+
       (()=>{let s='';const by={};k.u.forEach(u=>{const hh=u.hp==null?'x':u.hp;(by[hh]=by[hh]||[]).push(u);});

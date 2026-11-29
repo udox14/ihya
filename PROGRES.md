@@ -1,7 +1,7 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-30 05:20 WIB_
+_Diperbarui build.py, 2026-11-30 06:53 WIB_
 
 - Unit berterjemah: **833 / 1221** · bersyarah: **833**
 - Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3563
