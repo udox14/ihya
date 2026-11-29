@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 10:17 WIB_
+_Diperbarui build.py, 2026-11-29 10:51 WIB_
 
-- Unit berterjemah: **447 / 1221** · bersyarah: **447**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 2104
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit
+- Unit berterjemah: **463 / 1221** · bersyarah: **463**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 2153
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -15,8 +15,8 @@ _Diperbarui build.py, 2026-11-29 10:17 WIB_
 3. **Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15) SELESAI 100%** (153/153 bahasan, 5 `kitab.json`, 776 takhrij diaudit, 401 kutipan *Ithaf*, 153 SVG, 0 issues `--lengkap` & lintas-kitab `11-001..15-041`, `dist/Ihya-03-Rub-al-Adat-1.html` **6,26 MB**).
 4. **Sedang berjalan — Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20, total 118 bahasan)**:
    - ~~Kitab 16 (*Adab al-'Uzlah*, 22 bahasan)~~ ✅ SELESAI (22/22, 40 takhrij, 44 kutipan *Ithaf*, 22 SVG)
-   - Kitab 17 (*Adab as-Safar*, 16 bahasan) — lanjut berikutnya
-   - Kitab 18 (*Adab as-Sama' wal-Wajd*, 26 bahasan; catatan: `18-005` & `18-006` cari manual di *Ithaf*)
+   - ~~Kitab 17 (*Adab as-Safar*, 16 bahasan)~~ ✅ SELESAI (16/16, 49 takhrij, 39 kutipan *Ithaf*, 16 SVG)
+   - Kitab 18 (*Adab as-Sama' wal-Wajd*, 26 bahasan; catatan: `18-005` & `18-006` menumpang rentang *Ithaf* `18-004`) — lanjut berikutnya
    - Kitab 19 (*al-Amr bil-Ma'ruf wan-Nahy 'anil-Munkar*, 39 bahasan)
    - Kitab 20 (*Adab al-Ma'isyah wa Akhlaq an-Nubuwwah*, 15 bahasan)
 5. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
@@ -97,6 +97,10 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْعُزْلَةُ / الْمُخَالَطَةُ | menyendiri (*'uzlah*) / bergaul (*mukhalathah*) | Dua pilihan sikap sosial yang ditimbang menurut maslahat hati, ilmu, dan zaman |
 | الْخُمُولُ | kesahajaan tanpa ketenaran (*khumul*) | Sikap batin menjauhi popularitas meski tetap hadir di tengah masyarakat |
 | مُسَارَقَةُ الطَّبْعِ | pencurian halus oleh watak (*musaraqah ath-thab'*) | Kecenderungan jiwa menyerap sifat teman bergaul secara diam-diam tanpa disadari |
+| الرُّخْصَةُ | keringanan hukum (*rukhshah*) | Kemudahan syariat saat safar seperti mengusap *khuff*, tayamum, qashar, dan jamak |
+| الْمَرْحَلَةُ | *marhalah* | Satuan jarak perjalanan sehari (±40–44 km); dua *marhalah* = batas jarak qashar |
+| الدُّلْجَةُ | perjalanan malam (*duljah*) | Menempuh perjalanan di malam hari yang dianjurkan karena bumi terasa lebih lapang |
+| اسْتِبَاحَةُ الصَّلَاةِ | diperbolehkannya shalat (*istibahat ash-shalah*) | Niat wajib tayamum menurut mazhab Syafi'i (bukan mengangkat hadats) |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -141,3 +145,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 14 (*Kitab Halal dan Haram*, 53/53) selesai 100%** dengan 130 kutipan Arab *Ithaf* terverifikasi, 104 takhrij diaudit, dan 53 SVG; lulus `cek_mutu.py 14 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-03-Rub-al-Adat-1.html` (4,93 MB) & push checkpoint ke GitHub. Lanjut Kitab 15 (penutup Jilid 3).
 - 2026-11-29: **JILID 3 SELESAI 100% (Kitab 11–15: 153/153 bahasan; total kumulatif K0–K15: 425/1.221 bahasan)** — Kitab 15 (*Kitab Adab Kasih Sayang, Persaudaraan, dan Pergaulan*, 41/41, 326 takhrij, 110 kutipan *Ithaf*, 41 SVG) tuntas; audit penuh `cek_mutu.py 15 --lengkap` & lintas-kitab `11-001..15-041` = **0 issues**, total Jilid 3: **776 takhrij diaudit**, **401 kutipan *Ithaf*** terverifikasi, **153 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-03-Rub-al-Adat-1.html` (**6,26 MB**) & push ke GitHub. Siap lanjut Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20).
 - 2026-11-29: **Kitab 16 (*Kitab Adab Menyendiri / 'Uzlah*, 22/22) selesai 100%** dengan 44 kutipan Arab *Ithaf* terverifikasi, 40 takhrij diaudit, dan 22 SVG; lulus `cek_mutu.py 16 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-04-Rub-al-Adat-2.html` (1,68 MB) & push checkpoint ke GitHub. Lanjut Kitab 17.
+- 2026-11-29: **Kitab 17 (*Kitab Adab Bepergian / Safar*, 16/16) selesai 100%** dengan 39 kutipan Arab *Ithaf* terverifikasi, 49 takhrij diaudit, dan 16 SVG; lulus `cek_mutu.py 17 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-04-Rub-al-Adat-2.html` (2,18 MB) & push checkpoint ke GitHub. Lanjut Kitab 18.
