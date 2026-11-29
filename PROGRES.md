@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 15:36 WIB_
+_Diperbarui build.py, 2026-11-29 17:35 WIB_
 
-- Unit berterjemah: **680 / 1221** · bersyarah: **680**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3175
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit
+- Unit berterjemah: **700 / 1221** · bersyarah: **700**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3226
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -15,9 +15,9 @@ _Diperbarui build.py, 2026-11-29 15:36 WIB_
 3. **Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15) SELESAI 100%** (153/153 bahasan, 5 `kitab.json`, 776 takhrij diaudit, 401 kutipan *Ithaf*, 153 SVG, 0 issues `--lengkap` & lintas-kitab `11-001..15-041`, `dist/Ihya-03-Rub-al-Adat-1.html` **6,26 MB**).
 4. **Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20) SELESAI 100%** (118/118 bahasan, 5 `kitab.json`, 492 takhrij diaudit, 275 kutipan *Ithaf*, 118 SVG, 0 issues `--lengkap` & lintas-kitab `16-001..20-015`, `dist/Ihya-04-Rub-al-Adat-2.html` **4,67 MB**). Seluruh *Rub' al-'Adat* (Kitab 11–20: 271 bahasan) dan paruh pertama *Ihya' 'Ulumiddin* (Jilid 1–4, Kitab 0–20: **543/1.221 bahasan**) tuntas 100%!
 5. **Jilid 5 (*Rub' al-Muhlikat* I: Kitab 21–25) SELESAI 100%** (137/137 bahasan, 5 `kitab.json`, 619 takhrij diaudit, 373 kutipan *Ithaf*, 137 SVG, 0 issues `--lengkap` & lintas-kitab `21-001..25-027`, `dist/Ihya-05-Rub-al-Muhlikat-1.html` **5,38 MB**). Total kumulatif K0–K25: **680/1.221 bahasan** (55,7%) & **3.175/4.528 takhrij** diaudit!
-6. **Lanjut Jilid 6 (*Rub' al-Muhlikat* II: Kitab 26–30, total 153 bahasan)**:
-   - Kitab 26 (*Dzamm ad-Dunya*, 20 bahasan)
-   - Kitab 27 (*Dzamm al-Bukhl wa Hubb al-Mal*, 28 bahasan)
+6. **Progres Jilid 6 (*Rub' al-Muhlikat* II: Kitab 26–30, total 153 bahasan)**:
+   - Kitab 26 (*Dzamm ad-Dunya*, 20/20 bahasan) — **SELESAI 100%**
+   - Kitab 27 (*Dzamm al-Bukhl wa Hubb al-Mal*, 28 bahasan) — *berikutnya*
    - Kitab 28 (*Dzamm al-Jah war-Riya'*, 48 bahasan)
    - Kitab 29 (*Dzamm al-Kibr wal-'Ujb*, 31 bahasan)
    - Kitab 30 (*Dzamm al-Ghurur*, 26 bahasan)
@@ -136,6 +136,11 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | كَظْمُ الْغَيْظِ / الْحِلْمُ / الرِّفْقُ | menahan amarah (*kazhm al-ghaizh*) / sifat santun (*hilm*) / lemah lembut (*rifq*) | Tiga derajat keluhuran hati dalam meredam amarah dan menghadapi perlakuan buruk |
 | الْحِقْدُ / الشَّمَاتَةُ | dendam (*hiqd*) / bersorak atas musibah lawan (*syamatah*) | Endapan amarah yang tertahan di dada beserta buah buruknya terhadap sesama |
 | الْحَسَدُ / الْغِبْطَةُ / الْمُنَافَسَةُ | dengki (*hasad*) / iri positif (*ghibthah*) / persaingan sehat (*munafasah*) | Berharap lenyapnya nikmat saudara (haram) versus berharap nikmat serupa dalam kebaikan tanpa merugikan orang lain |
+| الْكَفَافُ / زَادُ الرَّاكِبِ | kecukupan yang pas (*kafaf*) / bekal pengendara (*zad ar-rakib*) | Batas harta secukupnya untuk menopang kebutuhan pokok dan ibadah tanpa kemewahan berlebih maupun meminta-minta |
+| قَصْرُ الْأَمَلِ / ابْنُ وَقْتِهِ | memendekkan angan-angan (*qashr al-amal*) / anak waktunya (*ibn al-waqt*) | Kesadaran atas dekatnya ajal sehingga fokus menunaikan kewajiban waktu sekarang tanpa menunda taubat |
+| الضَّرُورَةُ / الْحَاجَةُ / التَّنَعُّمُ | kebutuhan mendesak (*dharurah*) / kebutuhan wajar (*hajat*) / kemewahan (*tana''um*) | Tiga jenjang pemanfaatan nikmat dunia menurut al-Ghazali untuk membedakan batas aman dan batas melalaikan |
+| الِاسْتِعْفَافُ | menjaga kehormatan diri dari meminta-minta (*isti'faf*) | Niat mulia mencari nafkah halal agar tidak bergantung kepada orang lain sehingga usaha duniawi bernilai ibadah |
+| الدُّنْيَا الظَّاهِرَةُ / الدُّنْيَا الْبَاطِنَةُ | dunia lahir / dunia batin | Pembedaan antara benda materi bumi yang netral versus keterikatan hati (cinta berlebih, gengsi, tamak) yang merusak hamba |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -189,3 +194,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 23 (*Kitab Menundukkan Dua Syahwat / Kasr asy-Syahwatain*, 19/19) selesai 100%** dengan 55 kutipan Arab *Ithaf* terverifikasi, 70 takhrij diaudit, dan 19 SVG; lulus `cek_mutu.py 23 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-05-Rub-al-Muhlikat-1.html` (3,43 MB) & push checkpoint ke GitHub. Lanjut Kitab 24.
 - 2026-11-29: **Kitab 24 (*Kitab Bahaya-Bahaya Lisan / Afat al-Lisan*, 38/38) selesai 100%** dengan 99 kutipan Arab *Ithaf* terverifikasi, 267 takhrij diaudit, dan 38 SVG; lulus `cek_mutu.py 24 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-05-Rub-al-Muhlikat-1.html` (4,54 MB) & push checkpoint ke GitHub. Lanjut Kitab 25 (penutup Jilid 5).
 - 2026-11-29: **JILID 5 SELESAI 100% (Kitab 21–25: 137/137 bahasan; total kumulatif K0–K25: 680/1.221 bahasan tuntas)** — Kitab 25 (*Kitab Celaan Amarah, Dendam, dan Dengki / Dzamm al-Ghadhab wal-Hiqd wal-Hasad*, 27/27, 112 takhrij, 66 kutipan *Ithaf*, 27 SVG) tuntas; audit penuh `cek_mutu.py 25 --lengkap` & lintas-kitab `21-001..25-027` = **0 issues**, total Jilid 5: **619 takhrij diaudit**, **373 kutipan *Ithaf*** terverifikasi, **137 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-05-Rub-al-Muhlikat-1.html` (**5,38 MB**) & push ke GitHub. Siap lanjut Jilid 6 (*Rub' al-Muhlikat* II: Kitab 26–30).
+- 2026-11-29: **Kitab 26 (*Kitab Celaan terhadap Dunia / Dzamm ad-Dunya*, 20/20) selesai 100%** dengan 52 kutipan Arab *Ithaf* terverifikasi, 51 takhrij diaudit, dan 20 SVG; lulus `cek_mutu.py 26 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-06-Rub-al-Muhlikat-2.html` (1,88 MB) & push checkpoint ke GitHub. Lanjut Kitab 27.
