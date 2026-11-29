@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-11-29 12:27 WIB_
+_Diperbarui build.py, 2026-11-29 12:41 WIB_
 
-- Unit berterjemah: **528 / 1221** · bersyarah: **528**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 2267
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit
+- Unit berterjemah: **543 / 1221** · bersyarah: **543**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 2556
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -13,13 +13,14 @@ _Diperbarui build.py, 2026-11-29 12:27 WIB_
 1. **Jilid 1 (*Rub' al-'Ibadat* I: Kitab 0–4) SELESAI 100%** (152/152 bahasan, 5 `kitab.json`, 647 takhrij diaudit, 205 kutipan *Ithaf*, 121 SVG, 0 issues `--lengkap`, `dist/Ihya-01-Rub-al-Ibadat-1.html` 5,39 MB).
 2. **Jilid 2 (*Rub' al-'Ibadat* II: Kitab 5–10) SELESAI 100%** (120/120 bahasan, 6 `kitab.json`, 641 takhrij diaudit, 322 kutipan *Ithaf*, 97 SVG, 0 issues `--lengkap` & lintas-kitab, `dist/Ihya-02-Rub-al-Ibadat-2.html` **4,46 MB**). Seluruh *Rub' al-'Ibadat* (Kitab 0–10: 272 bahasan) tuntas 100%!
 3. **Jilid 3 (*Rub' al-'Adat* I: Kitab 11–15) SELESAI 100%** (153/153 bahasan, 5 `kitab.json`, 776 takhrij diaudit, 401 kutipan *Ithaf*, 153 SVG, 0 issues `--lengkap` & lintas-kitab `11-001..15-041`, `dist/Ihya-03-Rub-al-Adat-1.html` **6,26 MB**).
-4. **Sedang berjalan — Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20, total 118 bahasan)**:
-   - ~~Kitab 16 (*Adab al-'Uzlah*, 22 bahasan)~~ ✅ SELESAI (22/22, 40 takhrij, 44 kutipan *Ithaf*, 22 SVG)
-   - ~~Kitab 17 (*Adab as-Safar*, 16 bahasan)~~ ✅ SELESAI (16/16, 49 takhrij, 39 kutipan *Ithaf*, 16 SVG)
-   - ~~Kitab 18 (*Adab as-Sama' wal-Wajd*, 26 bahasan)~~ ✅ SELESAI (26/26, 57 takhrij, 65 kutipan *Ithaf*, 26 SVG; termasuk `18-005` & `18-006`)
-   - ~~Kitab 19 (*al-Amr bil-Ma'ruf wan-Nahy 'anil-Munkar*, 39 bahasan)~~ ✅ SELESAI (39/39, 57 takhrij, 89 kutipan *Ithaf*, 39 SVG)
-   - Kitab 20 (*Adab al-Ma'isyah wa Akhlaq an-Nubuwwah*, 15 bahasan) — penutup Jilid 4, sedang berjalan
-5. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
+4. **Jilid 4 (*Rub' al-'Adat* II: Kitab 16–20) SELESAI 100%** (118/118 bahasan, 5 `kitab.json`, 492 takhrij diaudit, 275 kutipan *Ithaf*, 118 SVG, 0 issues `--lengkap` & lintas-kitab `16-001..20-015`, `dist/Ihya-04-Rub-al-Adat-2.html` **4,67 MB**). Seluruh *Rub' al-'Adat* (Kitab 11–20: 271 bahasan) dan paruh pertama *Ihya' 'Ulumiddin* (Jilid 1–4, Kitab 0–20: **543/1.221 bahasan**) tuntas 100%!
+5. **Lanjut Jilid 5 (*Rub' al-Muhlikat* I: Kitab 21–25, total 137 bahasan)**:
+   - Kitab 21 (*Syarh 'Aja'ib al-Qalb*, 32 bahasan)
+   - Kitab 22 (*Riyadhat an-Nafs*, 21 bahasan)
+   - Kitab 23 (*Kasr asy-Syahwatain*, 19 bahasan)
+   - Kitab 24 (*Afat al-Lisan*, 38 bahasan)
+   - Kitab 25 (*Dzamm al-Ghadhab wal-Hiqd wal-Hasad*, 27 bahasan)
+6. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
 
@@ -108,6 +109,10 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْحِسْبَةُ / الْمُحْتَسِبُ | pengawasan amar ma'ruf (*hisbah*) / pelakunya (*muhtasib*) | Kewajiban sosial menjaga kebaikan dan mencegah kemungkaran dengan ilmu, wara', dan adab |
 | التَّعْرِيفُ / الْوَعْظُ / التَّعْنِيفُ | pemberitahuan (*ta'rif*) / nasihat (*wa'zh*) / teguran keras (*ta'nif*) | Tahapan lisan bertingkat dalam menegur kemungkaran sebelum langkah fisik |
 | مَظَانُّ الِاجْتِهَادِ | ruang perbedaan ijtihad (*mazhann al-ijtihad*) | Perkara khilaf mazhab yang tidak boleh diingkari dengan paksaan |
+| جَوَامِعُ الْكَلِمِ | kalimat ringkas padat makna (*jawami' al-kalim*) | Keistimewaan tutur kata Rasulullah ﷺ yang singkat namun sarat ilmu |
+| الْإِغْضَاءُ | sikap halus menahan diri (*ighdha'*) | Tidak menegur langsung di muka umum demi menjaga perasaan dan maslahat dakwah |
+| خَاتَمُ النُّبُوَّةِ | tanda kenabian (*khatam an-nubuwwah*) | Tanda mulia di antara kedua belikat Rasulullah ﷺ yang dikenal dalam riwayat *syama'il* |
+| التَّوَاتُرُ الْمَعْنَوِيُّ | *tawatur maknawi* | Kepastian mutlak dari banyaknya riwayat mukjizat yang seluruhnya bersepakat atas kenabian Nabi ﷺ |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -155,3 +160,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-29: **Kitab 17 (*Kitab Adab Bepergian / Safar*, 16/16) selesai 100%** dengan 39 kutipan Arab *Ithaf* terverifikasi, 49 takhrij diaudit, dan 16 SVG; lulus `cek_mutu.py 17 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-04-Rub-al-Adat-2.html` (2,18 MB) & push checkpoint ke GitHub. Lanjut Kitab 18.
 - 2026-11-29: **Kitab 18 (*Kitab Adab Mendengarkan Nyanyian / Sama' dan Getaran Hati / Wajd*, 26/26) selesai 100%** termasuk `18-005` & `18-006` dengan 65 kutipan Arab *Ithaf* terverifikasi, 57 takhrij diaudit, dan 26 SVG; lulus `cek_mutu.py 18 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-04-Rub-al-Adat-2.html` (3,04 MB) & push checkpoint ke GitHub. Lanjut Kitab 19.
 - 2026-11-29: **Kitab 19 (*Kitab Amar Ma'ruf dan Nahi Munkar*, 39/39) selesai 100%** dengan 89 kutipan Arab *Ithaf* terverifikasi, 57 takhrij diaudit, dan 39 SVG; lulus `cek_mutu.py 19 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-04-Rub-al-Adat-2.html` (4,25 MB) & push checkpoint ke GitHub. Lanjut Kitab 20 (penutup Jilid 4).
+- 2026-11-29: **JILID 4 SELESAI 100% (Kitab 16–20: 118/118 bahasan; seluruh *Rub' al-'Adat* K11–K20: 271/271 bahasan; paruh pertama *Ihya'* K0–K20: 543/1.221 bahasan tuntas)** — Kitab 20 (*Kitab Adab Kehidupan dan Akhlak Kenabian*, 15/15, 289 takhrij, 38 kutipan *Ithaf*, 15 SVG) tuntas; audit penuh `cek_mutu.py 20 --lengkap` & lintas-kitab `16-001..20-015` = **0 issues**, total Jilid 4: **492 takhrij diaudit**, **275 kutipan *Ithaf*** terverifikasi, **118 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-04-Rub-al-Adat-2.html` (**4,67 MB**) & push ke GitHub. Siap lanjut Jilid 5 (*Rub' al-Muhlikat* I: Kitab 21–25).
