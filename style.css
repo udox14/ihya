@@ -358,6 +358,7 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
 .kit-b .kgroup:last-child{border-bottom:0}
 .khead .kar{font-size:16.5px}
 .slist .tar{font-family:var(--f-ar);font-size:16px;line-height:1.55;direction:rtl;unicode-bidi:isolate;text-align:right;flex:1;min-width:0}
+.slist a>span:not(.sl):not(.pd){flex:1;min-width:0}
 .slist a{align-items:baseline}
 .slist .pd{flex:none;width:6px;height:6px;border-radius:50%;background:var(--line);margin-top:6px}
 .slist .pd.ok{background:var(--good)}
@@ -398,11 +399,11 @@ details.mfd .tbl{margin:0;border:0;border-top:1px solid var(--line);border-radiu
 .pending b{color:var(--ink-2)}
 
 .babttl{font-family:var(--f-ar);font-size:calc(2rem * var(--scale));line-height:1.7;direction:rtl;text-align:right;margin:4px 0 0;color:var(--ink);font-weight:700}
-.secgrid .tar{font-family:var(--f-ar);font-size:16.5px;line-height:1.6;direction:rtl;text-align:right;flex:1}
+.secgrid .tar{font-family:var(--f-ar);font-size:16.5px;line-height:1.6;direction:rtl;text-align:right;flex:1;min-width:0}
 .secgrid.babs{grid-template-columns:1fr}
-.secgrid.babs a{align-items:center}
-.secgrid.babs .tar{font-size:18px}
-.secgrid .cnt{flex:none;font-size:12px;color:var(--ink-3)}
+.secgrid.babs a{align-items:center;gap:12px;padding:12px 14px;height:auto;min-width:0}
+.secgrid.babs .tar{font-size:18.5px}
+.secgrid .cnt{flex:none;font-family:var(--f-ui);font-size:12px;font-weight:600;color:var(--ink-3);background:var(--surface-2);padding:2px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
 .stat{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .stat span{font-family:var(--f-ui);font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--surface-2);color:var(--ink-2)}
 .hide-tk .p-tk,.hide-ta .p-ta{display:none}
@@ -498,7 +499,23 @@ dialog.fndlg::backdrop{background:rgba(18,12,14,.52);backdrop-filter:blur(2px);-
   .hide-tr .pairs{padding:14px 16px}
 }
 /* kitab: daftar bab/bayan */
-.secgrid.heads .lv2 a{margin-left:18px}
-.secgrid.heads .lv3 a{margin-left:34px}
+.secgrid.heads li{min-width:0}
+.secgrid.heads .htxt{flex:1;min-width:0;display:block}
+.secgrid.heads .htxt .tar{display:block;flex:none;color:var(--ink-2)}
+.secgrid.heads .htxt .tar:only-child{color:var(--ink)}
+.secgrid.heads .htxt .tid{display:block;font-size:14.5px;font-weight:600;line-height:1.45;color:var(--ink);margin-top:3px}
+.secgrid.heads .lv2 .htxt{padding-left:12px;border-left:2px solid var(--line)}
+.secgrid.heads .lv3 .htxt{padding-left:22px;border-left:2px solid var(--line)}
+.secgrid.heads .lv2 .tar,.secgrid.heads .lv3 .tar{font-size:17px}
+.secgrid.heads .lv2 .tid,.secgrid.heads .lv3 .tid{font-weight:500;color:var(--ink-2)}
+.secgrid.heads .un .tid{flex:1;min-width:0;font-weight:600;color:var(--ink)}
 .secgrid .uid{font-family:var(--f-ui);font-size:11.5px;color:var(--ink-3);flex:none;font-variant-numeric:tabular-nums}
+@media (max-width:600px){
+  .secgrid.babs a{padding:10px 12px;gap:10px}
+  .secgrid.babs .tar{font-size:17px}
+  .secgrid.heads .htxt .tid{font-size:13.5px}
+  .secgrid.heads .lv2 .tar,.secgrid.heads .lv3 .tar{font-size:16px}
+  .secgrid.heads .lv2 .htxt{padding-left:10px}
+  .secgrid.heads .lv3 .htxt{padding-left:18px}
+}
 .iraqi-note{font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3);margin:8px 2px 0}

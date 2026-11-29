@@ -223,9 +223,9 @@ function render(i,push){
       (k.intro?pr('p-ex','Pengantar Kitab',k.intro):`<div class="pending">${clock}<div><b>Pengantar kitab menyusul.</b> Kedudukan kitab ini dalam susunan Ihya, peta isi, dan pokok-pokok bahasannya akan ditambahkan bersama penjelasan.</div></div>`)+
       `<section class="part"><h2 class="part-h">Isi kitab</h2><ul class="secgrid babs heads">`+
       (()=>{let s='';const by={};k.u.forEach(u=>{const hh=u.hp==null?'x':u.hp;(by[hh]=by[hh]||[]).push(u);});
-        const li=u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="uid">${u.id.slice(3)}</span>${u.title?`<span>${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`}</a></li>`;
+        const li=u=>`<li class="un"><a href="#${u.id}" data-key="${u.id}"><span class="uid">${u.id.slice(3)}</span>${u.title?`<span class="tid">${esc(u.title)}</span>`:`<span class="tar" lang="ar">${esc(u.tar)}</span>`}</a></li>`;
         (by.x||[]).forEach(u=>s+=li(u));
-        k.heads.forEach(hd=>{s+=`<li class="lv${hd.lv}"><a href="#${(by[hd.i]||[{id:'k'+k.kn}])[0].id}" data-key="${(by[hd.i]||[{id:'k'+k.kn}])[0].id}"><span class="tar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span>${esc(hd.id)}</span>`:''}<span class="cnt">${(by[hd.i]||[]).length||''}</span></a></li>`;});
+        k.heads.forEach(hd=>{const us=by[hd.i]||[];const first=us[0]||k.u.find(u=>u.hp!=null&&u.hp>hd.i);const key=first?first.id:'k'+k.kn;s+=`<li class="lv${hd.lv}"><a href="#${key}" data-key="${key}"><span class="htxt"><span class="tar" lang="ar">${esc(hd.ar)}</span>${hd.id?`<span class="tid">${esc(hd.id)}</span>`:''}</span>${us.length?`<span class="cnt">${us.length}</span>`:''}</a></li>`;});
         return s;})()+`</ul></section>`+
       pr('p-ex p-ks','Kesimpulan Kitab',k.ks)+`</article>`;
     crumb=`<b>${esc(k.id)}</b>`;
