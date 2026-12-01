@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-01 17:50 WIB_
+_Diperbarui build.py, 2026-12-01 18:42 WIB_
 
-- Unit berterjemah: **1039 / 1221** · bersyarah: **1039**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4069
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit
+- Unit berterjemah: **1087 / 1221** · bersyarah: **1087**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4151
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -18,11 +18,11 @@ _Diperbarui build.py, 2026-12-01 17:50 WIB_
 6. **Jilid 6 (*Rub' al-Muhlikat* II: Kitab 26–30) SELESAI 100%** (153/153 bahasan, 5 `kitab.json`, 388 takhrij diaudit, 384 kutipan *Ithaf*, 153 SVG, 0 issues `--lengkap` & lintas-kitab `26-001..30-026`, `dist/Ihya-06-Rub-al-Muhlikat-2.html` **5,81 MB**). Seluruh *Rub' al-Muhlikat* (Kitab 21–30: 290 bahasan) dan tiga perempat *Ihya' 'Ulumiddin* (Jilid 1–6, Kitab 0–30: **833/1.221 bahasan**, 68,2% & **3.563/4.528 takhrij** diaudit) tuntas 100%!
 7. **Jilid 7 (*Rub' al-Munjiyat* I: Kitab 31–35) SELESAI 100%** (206/206 bahasan, 5 `kitab.json`, 506 takhrij diaudit, 560 kutipan *Ithaf*, 207 SVG, 0 issues `--lengkap` & lintas-kitab `31-001..35-035`, `dist/Ihya-07-Rub-al-Munjiyat-1.html` **8,03 MB**). Total kumulatif K0–K35: **1.039/1.221 bahasan** (85,1%) & **4.069/4.528 takhrij** diaudit!
 8. **Lanjut Jilid 8 (*Rub' al-Munjiyat* II: Kitab 36–40, total 182 bahasan — penutup *Ihya' 'Ulumiddin*)**:
-   - Kitab 36 (*Kitab al-Mahabbah wasy-Syauq wal-Uns war-Ridha*)
-   - Kitab 37 (*Kitab an-Niyyah wal-Ikhlash wash-Shidq*)
-   - Kitab 38 (*Kitab al-Muraqabah wal-Muhasabah*)
-   - Kitab 39 (*Kitab at-Tafakkur*)
-   - Kitab 40 (*Kitab Dzikr al-Maut wa ma Ba'dahu*)
+   - ~~Kitab 36 (*Kitab al-Mahabbah wasy-Syauq wal-Uns war-Ridha*)~~ — **SELESAI 100%** (48/48)
+   - Kitab 37 (*Kitab an-Niyyah wal-Ikhlash wash-Shidq*) — 23 bahasan
+   - Kitab 38 (*Kitab al-Muraqabah wal-Muhasabah*) — 22 bahasan
+   - Kitab 39 (*Kitab at-Tafakkur*) — 17 bahasan
+   - Kitab 40 (*Kitab Dzikr al-Maut wa ma Ba'dahu*) — 72 bahasan
 9. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -191,6 +191,11 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْمُعِيلُ / الْمُنْفَرِدُ / الْبَطَّالُ | penanggung keluarga (*mu'il*) / lajang (*munfarid*) / penganggur malas (*baththal*) | Pembedaan hukum tawakal dalam bekerja mencari nafkah; penganggur malas yang tidak beribadah ditolak dari maqam tawakal |
 | الْمَقْطُوعُ بِهِ / الْمَظْنُونُ / الْمَوْهُومُ | sebab pasti (*maqthu' bih*) / dugaan kuat (*mazhnun*) / samar (*mauhum*) | Tiga jenjang sebab dalam menimbang ikhtiar, menyimpan bekal (*iddikhar*), dan pengobatan medis sesuai sunnah |
 | كُنُوزُ الْبِرِّ / إِمْضَاءُ السَّبِيلِ | perbendaharaan kebajikan (*kunuz al-birr*) / meluluskan ikrar (*imdha' as-sabil*) | Adab orang bertawakal menyembunyikan musibah/penyakit bila mampu tanpa keluh kesah dan tidak menarik barang yang telah diikrarkan di jalan Allah |
+| الْمَحَبَّةُ / الشَّوْقُ / الْأُنْسُ / الرِّضَا | cinta (*mahabbah*) / rindu (*syauq*) / rasa akrab (*uns*) / *ridha* | Puncak seluruh *maqamat* dan tiga buah utamanya: kerinduan berjumpa Allah, ketenteraman bersama-Nya, dan kelapangan hati atas takdir |
+| الْحِسُّ السَّادِسُ / الْبَصِيرَةُ الْبَاطِنَةُ | indera keenam / mata batin (*bashirah*) | Daya pengenalan batin di dalam hati yang menangkap keindahan maknawi dan mengenal Allah melampaui jangkauan panca indera |
+| الْمُنَاسَبَةُ الْخَفِيَّةُ / الْخُلَّةُ | keserasian batin (*munasabah khafiyyah*) / *khullah* | Sebab terdalam cinta karena kesesuaian ruh dengan sifat-sifat mulia serta tingkatan cinta terdalam yang tidak menyisakan ruang tandingan |
+| الِانْبِسَاطُ / الْهَيْبَةُ | kelapangan hati (*inbisath*) / rasa takzim (*haibah*) | Sikap batin yang lahir dari kuatnya *uns* yang wajib tetap dipagari adab syariat agar tidak tergelincir pada kelancangan ucapan |
+| اللُّطْفُ / سِرُّ الْقَدَرِ / حِجَابُ النَّفْسِ | kelembutan takdir (*luthf*) / rahasia takdir (*sirr al-qadar*) / tirai ego (*hijab an-nafs*) | Hikmah tersembunyi di balik ketetapan Allah serta penghalang terbesar antara hati hamba dan Tuhannya berupa kesibukan pada ego diri |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -254,3 +259,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-12-01: **Kitab 33 (*Kitab Takut dan Harap / al-Khauf war-Raja'*, 34/34) selesai 100%** dengan 92 kutipan Arab *Ithaf* terverifikasi, 118 takhrij diaudit, dan 34 SVG; lulus `cek_mutu.py 33 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-07-Rub-al-Munjiyat-1.html` (5,76 MB) & push checkpoint ke GitHub. Lanjut Kitab 34.
 - 2026-12-01: **Kitab 34 (*Kitab Kefakiran dan Zuhud / al-Faqr waz-Zuhd*, 38/38) selesai 100%** dengan 108 kutipan Arab *Ithaf* terverifikasi, 151 takhrij diaudit, dan 38 SVG; lulus `cek_mutu.py 34 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-07-Rub-al-Munjiyat-1.html` (6,93 MB; kumulatif menembus 1.004/1.221 bahasan & 4.001 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 35 (penutup Jilid 7).
 - 2026-12-01: **JILID 7 SELESAI 100% (Kitab 31–35: 206/206 bahasan; total kumulatif K0–K35: 1.039/1.221 bahasan tuntas, 85,1%)** — Kitab 35 (*Kitab Tauhid dan Tawakal / at-Tauhid wat-Tawakkul*, 35/35, 68 takhrij, 98 kutipan *Ithaf*, 35 SVG) tuntas; audit penuh `cek_mutu.py 35 --lengkap` & lintas-kitab `31-001..35-035` = **0 issues**, total Jilid 7: **506 takhrij diaudit**, **560 kutipan *Ithaf*** terverifikasi, **207 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-07-Rub-al-Munjiyat-1.html` (**8,03 MB**) & push ke GitHub. Siap lanjut Jilid 8 (*Rub' al-Munjiyat* II: Kitab 36–40, penutup *Ihya' 'Ulumiddin*).
+- 2026-12-01: **Kitab 36 (*Kitab Cinta, Rindu, Rasa Akrab, dan Ridha / al-Mahabbah wasy-Syauq wal-Uns war-Ridha*, 48/48) selesai 100%** dengan 124 kutipan Arab *Ithaf* terverifikasi, 82 takhrij diaudit, dan 48 SVG; lulus `cek_mutu.py 36 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (2,89 MB; kumulatif 1.087/1.221 bahasan & 4.151 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 37.
