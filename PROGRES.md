@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-01 15:38 WIB_
+_Diperbarui build.py, 2026-12-01 16:13 WIB_
 
-- Unit berterjemah: **932 / 1221** · bersyarah: **932**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3732
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit
+- Unit berterjemah: **966 / 1221** · bersyarah: **966**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 3850
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -19,7 +19,7 @@ _Diperbarui build.py, 2026-12-01 15:38 WIB_
 7. **Lanjut Jilid 7 (*Rub' al-Munjiyat* I: Kitab 31–35, total 206 bahasan)**:
    - ~~Kitab 31 (*Kitab at-Taubah*, 40 bahasan)~~ — **SELESAI 100%** (40/40, 106 kutipan *Ithaf*, 40 SVG, 82 takhrij, 0 issues)
    - ~~Kitab 32 (*Kitab ash-Shabr wasy-Syukr*, 59 bahasan)~~ — **SELESAI 100%** (59/59, 156 kutipan *Ithaf*, 60 SVG, 87 takhrij, 0 issues)
-   - Kitab 33 (*Kitab al-Khauf war-Raja'*, 34 bahasan)
+   - ~~Kitab 33 (*Kitab al-Khauf war-Raja'*, 34 bahasan)~~ — **SELESAI 100%** (34/34, 92 kutipan *Ithaf*, 34 SVG, 118 takhrij, 0 issues)
    - Kitab 34 (*Kitab al-Faqr waz-Zuhd*, 38 bahasan)
    - Kitab 35 (*Kitab at-Tauhid wat-Tawakkul*, 35 bahasan)
 8. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
@@ -172,6 +172,12 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | النِّعْمَةُ الْمُطْلَقَةُ وَالْمُقَيَّدَةُ | nikmat mutlak dan nikmat terbatas (*muqayyad*) | Pembedaan kebahagiaan akhirat sebagai nikmat hakiki versus nikmat duniawi yang bernilai bila menolong menuju akhirat |
 | النِّعَمُ الْعَامَّةُ / الْخَاصَّةُ / سِتْرُ اللَّهِ | nikmat umum / nikmat khusus / tutupan aib (*sitrullah*) | Nikmat merata yang sering dilalaikan manusia dibandingkan nikmat pembeda serta karunia tertutupnya aib batin |
 | التَّسْدِيدُ وَالتَّأْيِيدُ / الْعَافِيَةُ | pelurusan langkah (*tasdid*) dan penguatan (*ta'yid*) / afiat (*'afiyah*) | Unsur-unsur taufik Ilahi serta keselamatan lahir-batin (keyakinan adalah afiat hati) |
+| الرَّجَاءُ / الْخَوْفُ / الْقُنُوطُ | harapan sejati (*raja'*) / rasa takut (*khauf*) / putus asa (*qunuth*) | Dua sayap penempuh jalan Allah yang saling mengimbangi (*taqawum*), lawan harap adalah putus asa |
+| حُسْنُ الظَّنِّ بِاللَّهِ / التَّأَلِّي عَلَى اللَّهِ | berbaik sangka kepada Allah (*husnuzhan*) / bersumpah mendahului ketetapan Allah (*ta'alli*) | Penawar utama menjelang wafat versus larangan keras memvonis pendosa pasti tidak diampuni |
+| الْخَوْفُ الْقَاصِرُ / الْمُعْتَدِلُ / الْمُفْرِطُ | rasa takut kurang (*qashir*) / seimbang (*mu'tadil*) / berlebihan (*mufrith*) | Tiga takaran rasa takut; yang terpuji ialah takut yang menggerakkan amal tanpa melumpuhkan jiwa |
+| سُوءُ الْخَاتِمَةِ / السَّابِقَةُ | akhir hayat yang buruk (*su'ul khatimah*) / ketetapan azali (*as-sabiqah*) | Dua tingkatan penutup usia buruk (kufur/ragu dan dominasi cinta dunia) serta sebab-sebab batin pemicunya |
+| الْعِصْمَةُ / الْحِفْظُ | keterjagaan mutlak (*'ishmah*) / penjagaan dari maksiat (*hifzh*) | *'Ishmah* khusus bagi para nabi, sedangkan *hifzh* adalah penjagaan dari dosa yang dimohon setiap mukmin |
+| أُنْسُ الطَّاعَةِ / وَحْشَةُ الْمَعْصِيَةِ | keakraban ketaatan (*uns ath-tha'ah*) / keterasingan maksiat (*wahsyat al-ma'shiyah*) | Ketenangan batin dari ketaatan versus rasa terasing di hati yang menyalakan taubat dan kehati-hatian |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -232,3 +238,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-11-30: **JILID 6 SELESAI 100% (Kitab 26–30: 153/153 bahasan; seluruh *Rub' al-Muhlikat* K21–K30: 290/290 bahasan; total kumulatif K0–K30: 833/1.221 bahasan tuntas)** — Kitab 30 (*Kitab Celaan Tertipu Angan-Angan / Dzamm al-Ghurur*, 26/26, 36 takhrij, 70 kutipan *Ithaf*, 26 SVG) tuntas; audit penuh `cek_mutu.py 30 --lengkap` & lintas-kitab `26-001..30-026` = **0 issues**, total Jilid 6: **388 takhrij diaudit**, **384 kutipan *Ithaf*** terverifikasi, **153 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-06-Rub-al-Muhlikat-2.html` (**5,81 MB**) & push ke GitHub. Siap lanjut Jilid 7 (*Rub' al-Munjiyat* I: Kitab 31–35).
 - 2026-12-01: **Kitab 31 (*Kitab Taubat / at-Taubah*, 40/40) selesai 100%** dengan 106 kutipan Arab *Ithaf* terverifikasi, 82 takhrij diaudit, dan 40 SVG; lulus `cek_mutu.py 31 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-07-Rub-al-Munjiyat-1.html` (2,96 MB) & push checkpoint ke GitHub. Lanjut Kitab 32.
 - 2026-12-01: **Kitab 32 (*Kitab Sabar dan Syukur / ash-Shabr wasy-Syukr*, 59/59) selesai 100%** dengan 156 kutipan Arab *Ithaf* terverifikasi, 87 takhrij diaudit, dan 60 SVG; lulus `cek_mutu.py 32 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-07-Rub-al-Munjiyat-1.html` (4,73 MB) & push checkpoint ke GitHub. Lanjut Kitab 33.
+- 2026-12-01: **Kitab 33 (*Kitab Takut dan Harap / al-Khauf war-Raja'*, 34/34) selesai 100%** dengan 92 kutipan Arab *Ithaf* terverifikasi, 118 takhrij diaudit, dan 34 SVG; lulus `cek_mutu.py 33 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-07-Rub-al-Munjiyat-1.html` (5,76 MB) & push checkpoint ke GitHub. Lanjut Kitab 34.
