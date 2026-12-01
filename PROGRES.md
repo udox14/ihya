@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-01 19:04 WIB_
+_Diperbarui build.py, 2026-12-02 05:21 WIB_
 
-- Unit berterjemah: **1110 / 1221** · bersyarah: **1110**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4213
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit
+- Unit berterjemah: **1132 / 1221** · bersyarah: **1132**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4241
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit, K38: 22 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -20,7 +20,7 @@ _Diperbarui build.py, 2026-12-01 19:04 WIB_
 8. **Lanjut Jilid 8 (*Rub' al-Munjiyat* II: Kitab 36–40, total 182 bahasan — penutup *Ihya' 'Ulumiddin*)**:
    - ~~Kitab 36 (*Kitab al-Mahabbah wasy-Syauq wal-Uns war-Ridha*)~~ — **SELESAI 100%** (48/48)
    - ~~Kitab 37 (*Kitab an-Niyyah wal-Ikhlash wash-Shidq*)~~ — **SELESAI 100%** (23/23)
-   - Kitab 38 (*Kitab al-Muraqabah wal-Muhasabah*) — 22 bahasan
+   - ~~Kitab 38 (*Kitab al-Muraqabah wal-Muhasabah*)~~ — **SELESAI 100%** (22/22)
    - Kitab 39 (*Kitab at-Tafakkur*) — 17 bahasan
    - Kitab 40 (*Kitab Dzikr al-Maut wa ma Ba'dahu*) — 72 bahasan
 9. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
@@ -200,6 +200,9 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْبَاعِثُ / الدَّوَاعِي وَالصَّوَارِفُ | pendorong hati (*ba'its*) / faktor pendorong (*dawa'i*) dan penghalang (*shawarif*) | Daya penggerak batin yang melahirkan niat sehingga niat hanya lurus bila akar cinta dan keyakinan hati dibangun, bukan dipaksa lisan |
 | الشَّوَائِبُ / الْعَمَلُ الْمَشُوبُ / الْإِخْلَاصُ الْحُكْمِيُّ | noda niat (*syawa'ib*) / amal bercampur (*al-'amal al-masyub*) / keikhlasan hukum (*ikhlash hukmi*) | Campuran pamrih dalam ibadah yang ditimbang menurut dorongan terkuat dan batas keikhlasan memadai bagi hamba yang masih berjuang |
 | الْعَزْمُ / الْوَفَاءُ بِالْعَزْمِ / الْحُرِّيَّةُ | tekad bulat (*'azm*) / menepati tekad (*wafa' bil-'azm*) / kemerdekaan batin (*hurriyyah*) | Jenjang kejujuran (*shidq*) yang membebaskan hati dari perbudakan pujian makhluk dan menjaga konsistensi amal saat ujian datang |
+| الْمُرَابَطَةُ / الْمُشَارَطَةُ / الْمُرَاقَبَةُ / الْمُحَاسَبَةُ | penjagaan harian jiwa (*murabathah*) / kesepakatan pagi (*musyarathah*) / pengawasan batin (*muraqabah*) / hisab diri (*muhasabah*) | Empat tangga pertama sistem penjagaan diri harian layaknya mitra dagang menjaga modal umur dan tujuh anggota badan |
+| الْمُعَاقَبَةُ / الْمُعَاتَبَةُ وَالتَّوْبِيخُ | sanksi disiplin jiwa (*mu'aqabah*) / teguran batin (*mu'atabah* dan *taubikh*) | Langkah pemulihan saat jiwa lalai melalui sanksi kebaikan yang terukur serta dialog batin membangunkan hati dari tipuan dunia |
+| التَّثَبُّتُ / الْوَقَّافُ / حَاطِبُ لَيْلٍ | berhenti meneliti (*tatsabbut*) / mukmin yang berhenti menimbang (*waqqaf*) / pencari kayu di gelap malam (*hathib lail*) | Sikap hati-hati menguji lintasan amal dengan tiga pertanyaan (*Mengapa? Bagaimana? Untuk siapa?*) versus beramal serampangan |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -265,3 +268,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-12-01: **JILID 7 SELESAI 100% (Kitab 31–35: 206/206 bahasan; total kumulatif K0–K35: 1.039/1.221 bahasan tuntas, 85,1%)** — Kitab 35 (*Kitab Tauhid dan Tawakal / at-Tauhid wat-Tawakkul*, 35/35, 68 takhrij, 98 kutipan *Ithaf*, 35 SVG) tuntas; audit penuh `cek_mutu.py 35 --lengkap` & lintas-kitab `31-001..35-035` = **0 issues**, total Jilid 7: **506 takhrij diaudit**, **560 kutipan *Ithaf*** terverifikasi, **207 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-07-Rub-al-Munjiyat-1.html` (**8,03 MB**) & push ke GitHub. Siap lanjut Jilid 8 (*Rub' al-Munjiyat* II: Kitab 36–40, penutup *Ihya' 'Ulumiddin*).
 - 2026-12-01: **Kitab 36 (*Kitab Cinta, Rindu, Rasa Akrab, dan Ridha / al-Mahabbah wasy-Syauq wal-Uns war-Ridha*, 48/48) selesai 100%** dengan 124 kutipan Arab *Ithaf* terverifikasi, 82 takhrij diaudit, dan 48 SVG; lulus `cek_mutu.py 36 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (2,89 MB; kumulatif 1.087/1.221 bahasan & 4.151 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 37.
 - 2026-12-01: **Kitab 37 (*Kitab Niat, Ikhlas, dan Jujur / an-Niyyah wal-Ikhlash wash-Shidq*, 23/23) selesai 100%** dengan 57 kutipan Arab *Ithaf* terverifikasi, 62 takhrij diaudit, dan 23 SVG; lulus `cek_mutu.py 37 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (3,54 MB; kumulatif 1.110/1.221 bahasan & 4.213 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 38.
+- 2026-12-02: **Kitab 38 (*Kitab Muraqabah dan Muhasabah / al-Muraqabah wal-Muhasabah*, 22/22) selesai 100%** dengan 50 kutipan Arab *Ithaf* terverifikasi, 28 takhrij diaudit, dan 22 SVG; lulus `cek_mutu.py 38 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,23 MB; kumulatif 1.132/1.221 bahasan & 4.241 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 39.
