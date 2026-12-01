@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-02 05:21 WIB_
+_Diperbarui build.py, 2026-12-02 05:40 WIB_
 
-- Unit berterjemah: **1132 / 1221** · bersyarah: **1132**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4241
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit, K38: 22 unit
+- Unit berterjemah: **1149 / 1221** · bersyarah: **1149**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4256
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit, K38: 22 unit, K39: 17 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -21,8 +21,8 @@ _Diperbarui build.py, 2026-12-02 05:21 WIB_
    - ~~Kitab 36 (*Kitab al-Mahabbah wasy-Syauq wal-Uns war-Ridha*)~~ — **SELESAI 100%** (48/48)
    - ~~Kitab 37 (*Kitab an-Niyyah wal-Ikhlash wash-Shidq*)~~ — **SELESAI 100%** (23/23)
    - ~~Kitab 38 (*Kitab al-Muraqabah wal-Muhasabah*)~~ — **SELESAI 100%** (22/22)
-   - Kitab 39 (*Kitab at-Tafakkur*) — 17 bahasan
-   - Kitab 40 (*Kitab Dzikr al-Maut wa ma Ba'dahu*) — 72 bahasan
+   - ~~Kitab 39 (*Kitab at-Tafakkur*)~~ — **SELESAI 100%** (17/17)
+   - Kitab 40 (*Kitab Dzikr al-Maut wa ma Ba'dahu*) — 72 bahasan (penutup *Ihya' 'Ulumiddin*)
 9. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -203,6 +203,10 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | الْمُرَابَطَةُ / الْمُشَارَطَةُ / الْمُرَاقَبَةُ / الْمُحَاسَبَةُ | penjagaan harian jiwa (*murabathah*) / kesepakatan pagi (*musyarathah*) / pengawasan batin (*muraqabah*) / hisab diri (*muhasabah*) | Empat tangga pertama sistem penjagaan diri harian layaknya mitra dagang menjaga modal umur dan tujuh anggota badan |
 | الْمُعَاقَبَةُ / الْمُعَاتَبَةُ وَالتَّوْبِيخُ | sanksi disiplin jiwa (*mu'aqabah*) / teguran batin (*mu'atabah* dan *taubikh*) | Langkah pemulihan saat jiwa lalai melalui sanksi kebaikan yang terukur serta dialog batin membangunkan hati dari tipuan dunia |
 | التَّثَبُّتُ / الْوَقَّافُ / حَاطِبُ لَيْلٍ | berhenti meneliti (*tatsabbut*) / mukmin yang berhenti menimbang (*waqqaf*) / pencari kayu di gelap malam (*hathib lail*) | Sikap hati-hati menguji lintasan amal dengan tiga pertanyaan (*Mengapa? Bagaimana? Untuk siapa?*) versus beramal serampangan |
+| التَّفَكُّرُ / التَّذَكُّرُ / الِاعْتِبَارُ | *tafakkur* / *tadzakkur* / mengambil pelajaran (*i'tibar*) | Memadukan dua pengetahuan untuk melahirkan kesadaran baru yang menggerakkan hati dan amal, berbeda dari lamunan kosong |
+| مَجَارِي الْفِكْرِ / الْجَرِيدَةُ | jalur-jalur tafakur (*majari al-fikr*) / lembaran audit harian (*jaridah*) | Empat lapangan tafakur agama serta catatan saku audit diri atas ketaatan, maksiat, 10 sifat perusak, dan 10 sifat penyelamat |
+| التَّنْزِيهُ / الِاعْتِرَافُ بِالْعَجْزِ | penyucian Allah dari penyerupaan (*tanzih*) / pengakuan keterbatasan akal (*al-i'tiraf bil-'ajz*) | Adab akidah merenungi keagungan Allah lewat jejak ciptaan-Nya tanpa menerobos hakikat zat-Nya |
+| لِسَانُ الْحَالِ / الْأُنْسُ بِكَثْرَةِ الْمُشَاهَدَةِ | bahasa keadaan (*lisan al-hal*) / tabir kebiasaan rutin (*al-uns bi katsrat al-musyahadah*) | Kesaksian tak bersuara dari keteraturan ciptaan serta sebab tumpulnya rasa takjub manusia terhadap nikmat sehari-hari |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -269,3 +273,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-12-01: **Kitab 36 (*Kitab Cinta, Rindu, Rasa Akrab, dan Ridha / al-Mahabbah wasy-Syauq wal-Uns war-Ridha*, 48/48) selesai 100%** dengan 124 kutipan Arab *Ithaf* terverifikasi, 82 takhrij diaudit, dan 48 SVG; lulus `cek_mutu.py 36 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (2,89 MB; kumulatif 1.087/1.221 bahasan & 4.151 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 37.
 - 2026-12-01: **Kitab 37 (*Kitab Niat, Ikhlas, dan Jujur / an-Niyyah wal-Ikhlash wash-Shidq*, 23/23) selesai 100%** dengan 57 kutipan Arab *Ithaf* terverifikasi, 62 takhrij diaudit, dan 23 SVG; lulus `cek_mutu.py 37 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (3,54 MB; kumulatif 1.110/1.221 bahasan & 4.213 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 38.
 - 2026-12-02: **Kitab 38 (*Kitab Muraqabah dan Muhasabah / al-Muraqabah wal-Muhasabah*, 22/22) selesai 100%** dengan 50 kutipan Arab *Ithaf* terverifikasi, 28 takhrij diaudit, dan 22 SVG; lulus `cek_mutu.py 38 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,23 MB; kumulatif 1.132/1.221 bahasan & 4.241 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 39.
+- 2026-12-02: **Kitab 39 (*Kitab Tafakur / at-Tafakkur*, 17/17) selesai 100%** dengan 48 kutipan Arab *Ithaf* terverifikasi, 15 takhrij diaudit, dan 17 SVG; lulus `cek_mutu.py 39 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,75 MB; kumulatif 1.149/1.221 bahasan & 4.256 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 40 (penutup Jilid 8 dan seluruh *Ihya' 'Ulumiddin*).
