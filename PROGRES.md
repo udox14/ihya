@@ -1,11 +1,11 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-02 05:40 WIB_
+_Diperbarui build.py, 2026-12-02 07:23 WIB_
 
-- Unit berterjemah: **1149 / 1221** · bersyarah: **1149**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4256
-- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit, K38: 22 unit, K39: 17 unit
+- Unit berterjemah: **1221 / 1221** · bersyarah: **1221**
+- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4528
+- File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit, K38: 22 unit, K39: 17 unit, K40: 72 unit
 <!-- OTOMATIS:SELESAI -->
 
 ## Langkah berikutnya
@@ -17,12 +17,7 @@ _Diperbarui build.py, 2026-12-02 05:40 WIB_
 5. **Jilid 5 (*Rub' al-Muhlikat* I: Kitab 21–25) SELESAI 100%** (137/137 bahasan, 5 `kitab.json`, 619 takhrij diaudit, 373 kutipan *Ithaf*, 137 SVG, 0 issues `--lengkap` & lintas-kitab `21-001..25-027`, `dist/Ihya-05-Rub-al-Muhlikat-1.html` **5,38 MB**). Total kumulatif K0–K25: **680/1.221 bahasan** (55,7%) & **3.175/4.528 takhrij** diaudit!
 6. **Jilid 6 (*Rub' al-Muhlikat* II: Kitab 26–30) SELESAI 100%** (153/153 bahasan, 5 `kitab.json`, 388 takhrij diaudit, 384 kutipan *Ithaf*, 153 SVG, 0 issues `--lengkap` & lintas-kitab `26-001..30-026`, `dist/Ihya-06-Rub-al-Muhlikat-2.html` **5,81 MB**). Seluruh *Rub' al-Muhlikat* (Kitab 21–30: 290 bahasan) dan tiga perempat *Ihya' 'Ulumiddin* (Jilid 1–6, Kitab 0–30: **833/1.221 bahasan**, 68,2% & **3.563/4.528 takhrij** diaudit) tuntas 100%!
 7. **Jilid 7 (*Rub' al-Munjiyat* I: Kitab 31–35) SELESAI 100%** (206/206 bahasan, 5 `kitab.json`, 506 takhrij diaudit, 560 kutipan *Ithaf*, 207 SVG, 0 issues `--lengkap` & lintas-kitab `31-001..35-035`, `dist/Ihya-07-Rub-al-Munjiyat-1.html` **8,03 MB**). Total kumulatif K0–K35: **1.039/1.221 bahasan** (85,1%) & **4.069/4.528 takhrij** diaudit!
-8. **Lanjut Jilid 8 (*Rub' al-Munjiyat* II: Kitab 36–40, total 182 bahasan — penutup *Ihya' 'Ulumiddin*)**:
-   - ~~Kitab 36 (*Kitab al-Mahabbah wasy-Syauq wal-Uns war-Ridha*)~~ — **SELESAI 100%** (48/48)
-   - ~~Kitab 37 (*Kitab an-Niyyah wal-Ikhlash wash-Shidq*)~~ — **SELESAI 100%** (23/23)
-   - ~~Kitab 38 (*Kitab al-Muraqabah wal-Muhasabah*)~~ — **SELESAI 100%** (22/22)
-   - ~~Kitab 39 (*Kitab at-Tafakkur*)~~ — **SELESAI 100%** (17/17)
-   - Kitab 40 (*Kitab Dzikr al-Maut wa ma Ba'dahu*) — 72 bahasan (penutup *Ihya' 'Ulumiddin*)
+8. **Jilid 8 (*Rub' al-Munjiyat* II: Kitab 36–40) SELESAI 100%** (182/182 bahasan, 5 `kitab.json`, 459 takhrij diaudit, 457 kutipan *Ithaf*, 182 SVG, 0 issues `--lengkap` & lintas-kitab `36-001..40-072`, `dist/Ihya-08-Rub-al-Munjiyat-2.html` **6,97 MB**). **SELURUH *IHYA' 'ULUMIDDIN* (Jilid 1–8, Kitab 0–40: 1.221/1.221 bahasan, 41 `kitab.json`, 4.528/4.528 takhrij diaudit) TUNTAS 100%!**
 9. Uji sampel nomor halaman Ithaf hasil rekonstruksi terhadap cetakan fisik/PDF (sampel awal `2/43` dan `2/46` di `02-003` bisa dijadikan titik uji).
 
 ## Keputusan yang sudah diambil
@@ -207,6 +202,10 @@ Isi saat istilah pertama kali diterjemahkan, lalu dipakai konsisten.
 | مَجَارِي الْفِكْرِ / الْجَرِيدَةُ | jalur-jalur tafakur (*majari al-fikr*) / lembaran audit harian (*jaridah*) | Empat lapangan tafakur agama serta catatan saku audit diri atas ketaatan, maksiat, 10 sifat perusak, dan 10 sifat penyelamat |
 | التَّنْزِيهُ / الِاعْتِرَافُ بِالْعَجْزِ | penyucian Allah dari penyerupaan (*tanzih*) / pengakuan keterbatasan akal (*al-i'tiraf bil-'ajz*) | Adab akidah merenungi keagungan Allah lewat jejak ciptaan-Nya tanpa menerobos hakikat zat-Nya |
 | لِسَانُ الْحَالِ / الْأُنْسُ بِكَثْرَةِ الْمُشَاهَدَةِ | bahasa keadaan (*lisan al-hal*) / tabir kebiasaan rutin (*al-uns bi katsrat al-musyahadah*) | Kesaksian tak bersuara dari keteraturan ciptaan serta sebab tumpulnya rasa takjub manusia terhadap nikmat sehari-hari |
+| تَغَيُّرُ حَالٍ / الْبَرْزَخُ / التَّلْقِينُ بَعْدَ الدَّفْنِ | perubahan keadaan (*taghayyur hal*) / alam *barzakh* / *talqin* sesudah pemakaman | Hakikat kematian Ahlus Sunnah (bukan ketiadaan mutlak, melainkan perpindahan kondisi ruh), alam penantian kubur, dan tuntunan hujah tauhid bagi mayit |
+| ضَغْطَةُ الْقَبْرِ / فَتَّانَا الْقَبْرِ / الرُّؤْيَا الصَّالِحَةُ | himpitan kubur (*dhaghtat al-qabr*) / dua penguji kubur (*Munkar* & *Nakir*) / mimpi benar (*ru'ya shalihah*) | Persinggahan pertama alam kubur dan penyingkapan keadaan orang wafat melalui mimpi yang menjadi kabar gembira kenabian (*mubasysyirat*) |
+| نَفْخَةُ الصَّعْقِ وَالْبَعْثِ / الْمِيزَانُ / الصِّرَاطُ / الْحَوْضُ | tiupan sangkakala pembinasaan & kebangkitan / timbangan (*Mizan*) / jembatan *Shirath* / Telaga Nabi (*al-Haudh*) | Rangkaian persinggahan agung Hari Kiamat dari kebangkitan Padang Mahsyar hingga qishash hak sesama (*qantharah*) dan syafaat (*Syafaat Kubra*) |
+| الرُّؤْيَةُ / الزِّيَادَةُ وَالْحُسْنَى / التَّفَاؤُلُ وَسَعَةُ الرَّحْمَةِ | memandang wajah Allah (*ru'yatullah*) / balasan terbaik (*al-husna*) & tambahannya (*az-ziyadah*) / harapan baik (*tafa'ul*) & keluasan rahmat | Puncak kenikmatan surga serta bab penutup agung seluruh *Ihya' 'Ulumiddin* tentang luasnya rahmat Allah bagi hamba bertauhid dan bertaubat |
 
 ## Tokoh yang sudah diprofilkan
 
@@ -274,3 +273,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-12-01: **Kitab 37 (*Kitab Niat, Ikhlas, dan Jujur / an-Niyyah wal-Ikhlash wash-Shidq*, 23/23) selesai 100%** dengan 57 kutipan Arab *Ithaf* terverifikasi, 62 takhrij diaudit, dan 23 SVG; lulus `cek_mutu.py 37 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (3,54 MB; kumulatif 1.110/1.221 bahasan & 4.213 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 38.
 - 2026-12-02: **Kitab 38 (*Kitab Muraqabah dan Muhasabah / al-Muraqabah wal-Muhasabah*, 22/22) selesai 100%** dengan 50 kutipan Arab *Ithaf* terverifikasi, 28 takhrij diaudit, dan 22 SVG; lulus `cek_mutu.py 38 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,23 MB; kumulatif 1.132/1.221 bahasan & 4.241 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 39.
 - 2026-12-02: **Kitab 39 (*Kitab Tafakur / at-Tafakkur*, 17/17) selesai 100%** dengan 48 kutipan Arab *Ithaf* terverifikasi, 15 takhrij diaudit, dan 17 SVG; lulus `cek_mutu.py 39 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,75 MB; kumulatif 1.149/1.221 bahasan & 4.256 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 40 (penutup Jilid 8 dan seluruh *Ihya' 'Ulumiddin*).
+- 2026-12-02: **JILID 8 SELESAI 100% & SELURUH *IHYA' 'ULUMIDDIN* TUNTAS 100% (Kitab 36–40: 182/182 bahasan; seluruh *Rub' al-Munjiyat* K31–K40: 388/388 bahasan; total keseluruhan K0–K40: 1.221/1.221 bahasan & 4.528/4.528 takhrij diaudit!)** — Kitab 40 (*Kitab Mengingat Kematian dan Kehidupan Sesudahnya / Dzikr al-Maut wa ma Ba'dahu*, 72/72, 272 takhrij, 178 kutipan *Ithaf*, 72 SVG) tuntas; audit penuh `cek_mutu.py 40 --lengkap` & lintas-kitab `36-001..40-072` = **0 issues**, total Jilid 8: **459 takhrij diaudit**, **457 kutipan *Ithaf*** terverifikasi, **182 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-08-Rub-al-Munjiyat-2.html` (**6,97 MB**) & push final ke GitHub. Alhamdulillah!
