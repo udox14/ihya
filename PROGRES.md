@@ -1,10 +1,10 @@
 # PROGRES Syarah Ihya 'Ulumiddin
 
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-02 07:23 WIB_
+_Diperbarui build.py, 2026-12-02 07:35 WIB_
 
 - Unit berterjemah: **1221 / 1221** · bersyarah: **1221**
-- Takhrij: 4528 hadits · derajat sudah diperiksa (dk): 4528
+- Takhrij: 4530 hadits · derajat sudah diperiksa (dk): 4530
 - File syarah unit: K00: 2 unit, K01: 59 unit, K02: 25 unit, K03: 18 unit, K04: 48 unit, K05: 20 unit, K06: 6 unit, K07: 25 unit, K08: 16 unit, K09: 32 unit, K10: 21 unit, K11: 12 unit, K12: 24 unit, K13: 23 unit, K14: 53 unit, K15: 41 unit, K16: 22 unit, K17: 16 unit, K18: 26 unit, K19: 39 unit, K20: 15 unit, K21: 32 unit, K22: 21 unit, K23: 19 unit, K24: 38 unit, K25: 27 unit, K26: 20 unit, K27: 28 unit, K28: 48 unit, K29: 31 unit, K30: 26 unit, K31: 40 unit, K32: 59 unit, K33: 34 unit, K34: 38 unit, K35: 35 unit, K36: 48 unit, K37: 23 unit, K38: 22 unit, K39: 17 unit, K40: 72 unit
 <!-- OTOMATIS:SELESAI -->
 
@@ -274,3 +274,4 @@ Profil singkat hanya di kemunculan pertama; berikutnya cukup "lihat unit NN-UUU"
 - 2026-12-02: **Kitab 38 (*Kitab Muraqabah dan Muhasabah / al-Muraqabah wal-Muhasabah*, 22/22) selesai 100%** dengan 50 kutipan Arab *Ithaf* terverifikasi, 28 takhrij diaudit, dan 22 SVG; lulus `cek_mutu.py 38 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,23 MB; kumulatif 1.132/1.221 bahasan & 4.241 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 39.
 - 2026-12-02: **Kitab 39 (*Kitab Tafakur / at-Tafakkur*, 17/17) selesai 100%** dengan 48 kutipan Arab *Ithaf* terverifikasi, 15 takhrij diaudit, dan 17 SVG; lulus `cek_mutu.py 39 --lengkap` (0 issues) dan audit gaya bahasa/matan (0 temuan); build `dist/Ihya-08-Rub-al-Munjiyat-2.html` (4,75 MB; kumulatif 1.149/1.221 bahasan & 4.256 takhrij) & push checkpoint ke GitHub. Lanjut Kitab 40 (penutup Jilid 8 dan seluruh *Ihya' 'Ulumiddin*).
 - 2026-12-02: **JILID 8 SELESAI 100% & SELURUH *IHYA' 'ULUMIDDIN* TUNTAS 100% (Kitab 36–40: 182/182 bahasan; seluruh *Rub' al-Munjiyat* K31–K40: 388/388 bahasan; total keseluruhan K0–K40: 1.221/1.221 bahasan & 4.528/4.528 takhrij diaudit!)** — Kitab 40 (*Kitab Mengingat Kematian dan Kehidupan Sesudahnya / Dzikr al-Maut wa ma Ba'dahu*, 72/72, 272 takhrij, 178 kutipan *Ithaf*, 72 SVG) tuntas; audit penuh `cek_mutu.py 40 --lengkap` & lintas-kitab `36-001..40-072` = **0 issues**, total Jilid 8: **459 takhrij diaudit**, **457 kutipan *Ithaf*** terverifikasi, **182 SVG**, 0 temuan gaya bahasa/matan; build final `dist/Ihya-08-Rub-al-Munjiyat-2.html` (**6,97 MB**) & push final ke GitHub. Alhamdulillah!
+- 2026-12-02: **Audit & perbaikan judul bocor lintas seluruh kitab (5 lokasi + 1 awalan nyasar)** — Memperbaiki `sumber/parse.py` (pemecahan otomatis `#` di baris judul Syamilah + dukungan `pisah_judul` & `rapikan_judul` di `sumber/koreksi.json`) lalu regenerasi `data.json` (`--paksa`, tepat 5 unit berubah tanpa menggeser 1.216 unit lainnya): `09-025`, `14-033`, `32-030`, `36-044` (+2 takhrij pulih, total kini **4.530/4.530** takhrij diaudit), dan `40-050`, serta merapikan awalan nyasar `ا ` pada K12 (`head[1]`) dan terjemah judul `09/kitab.json` (`hd[21]`). Seluruh 5 unit lulus `cek_mutu.py` (**0 issues**) dan seluruh 8 jilid HTML di `dist/` telah di-build ulang tanpa galat.

@@ -1,5 +1,5 @@
 {
- "_petunjuk": "Koreksi manual untuk parse.py. 'pisah': takhrij al-'Iraqi di JK yang menelan matan al-Ghazali; 'di' = awal matan yang harus kembali ke matan (spasi bebas). 'bukan_takhrij': segmen yang keliru dianggap takhrij; 'awal' = potongan teksnya. Nomor unit di 'catatan' hanya keterangan (nomor saat koreksi dibuat).",
+ "_petunjuk": "Koreksi manual untuk parse.py. 'pisah': takhrij al-'Iraqi di JK yang menelan matan al-Ghazali; 'di' = awal matan yang harus kembali ke matan (spasi bebas). 'bukan_takhrij': segmen yang keliru dianggap takhrij; 'awal' = potongan teksnya. 'pisah_judul': judul di Syamilah yang menelan paragraf pembuka tanpa tanda '#'; 'awal' = potongan awal judul, 'di' = awal matan yang harus dipisah. 'rapikan_judul': koreksi salah ketik awalan/ejaan judul Syamilah. Nomor unit di 'catatan' hanya keterangan (nomor saat koreksi dibuat).",
  "pisah": [
   {
    "di": "ياأمير المؤمنين من كره الحق",
@@ -82,5 +82,24 @@
    "catatan": "unit 40-036 (2026-11-27)"
   }
  ],
- "bukan_takhrij": []
+ "bukan_takhrij": [],
+ "pisah_judul": [
+  {
+   "awal": "النظر الأول في كيفية التمييز والإخراج",
+   "di": "اعلم أن كل من تاب",
+   "catatan": "unit 14-033: paragraf pembuka menyatu ke baris judul tanpa '#' di ihya-syamilah.txt (2026-12-02)"
+  }
+ ],
+ "rapikan_judul": [
+  {
+   "dari": "ا الترغيب في النكاح",
+   "ke": "الترغيب في النكاح",
+   "catatan": "K12 head[1]: awalan 'ا ' nyasar di ihya-syamilah.txt (2026-12-02)"
+  },
+  {
+   "dari": "ا النظر الأول في كيفية التمييز والإخراج",
+   "ke": "النظر الأول في كيفية التمييز والإخراج",
+   "catatan": "K14 head[16]: awalan 'ا ' nyasar di ihya-syamilah.txt (2026-12-02)"
+  }
+ ]
 }

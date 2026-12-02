@@ -233,10 +233,34 @@ def build_ms(stream):
 
 # ---------------------------------------------------------------- 2. judul Syamilah
 def sham_headings():
+    KOR = load_koreksi()
+    PISAH_J = KOR.get('pisah_judul', [])
+    RAPI_J = {x['dari']: x['ke'] for x in KOR.get('rapikan_judul', [])}
     b = body('ihya-syamilah.txt')
     b = re.sub(r'\n~~', ' ', b)
     b = re.sub(r'\s*\bms\d+\b\s*', ' ', b)
-    lines = b.split('\n')
+    raw_lines = b.split('\n')
+    lines = []
+    for l in raw_lines:
+        m = re.match(r'^(### \|{2,}\s*)(.*)$', l)
+        if not m:
+            lines.append(l); continue
+        pref, rest = m.group(1), m.group(2)
+        extra = None
+        if '#' in rest:
+            rest, extra = rest.split('#', 1)
+        else:
+            for pj in PISAH_J:
+                if pj['awal'] in rest and pj['di'] in rest:
+                    idx = rest.index(pj['di'])
+                    rest, extra = rest[:idx], rest[idx:]
+                    break
+        rest_clean = re.sub(r'PageV\d+P\d+', '', rest).strip()
+        if rest_clean in RAPI_J:
+            rest = RAPI_J[rest_clean]
+        lines.append(pref + rest.strip())
+        if extra is not None and extra.strip():
+            lines.append('# ' + extra.strip())
     H = []
     for i, l in enumerate(lines):
         m = re.match(r'^### (\|+)\s*(.*)$', l)
